@@ -25,7 +25,7 @@ ROADS = {'motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'unclassified'
 DRIVE = {'motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'unclassified', 'residential', 'living_street', 'service', 'road'} | {f'{k}_link' for k in ('motorway', 'trunk', 'primary', 'secondary', 'tertiary')}
 SHUT = {'no', 'private', 'permit'}
 AREAS = {'city': 0, 'town': 0, 'village': 0, 'suburb': 1, 'quarter': 1, 'neighbourhood': 1, 'hamlet': 2}
-# (etiket, değer) → uygulamadaki tür. Listede olmayan adlı yerler 'place' olur.
+# (etiket, değer) → uygulamadaki tür. Listede olmayan adlı yerler 'place', kent, köy ve mahalleler 'town' olur.
 KINDS = {
     'groceries': [('shop', 'supermarket convenience greengrocer grocery butcher bakery deli cheese seafood')],
     'coffee': [('amenity', 'cafe'), ('shop', 'coffee tea')],
@@ -357,7 +357,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     away = set(); near_by = own_area(np.array([a[2] for a in areas]), np.array([a[3] for a in areas])) if own_area and areas else [True] * len(areas)
     for (level, name, la, lo, famous, also), here in zip(areas, near_by):
         if not here: away.add(len(rows))
-        seen.add((name, round(la, 3), round(lo, 3))); rows.append(('place', name, '|', '' if level == 0 else town.find(la, lo), la, lo, famous, also))
+        seen.add((name, round(la, 3), round(lo, 3))); rows.append(('town', name, '|', '' if level == 0 else town.find(la, lo), la, lo, famous, also))
     known, gates = len(rows), {}
     flats = shapely.points([flat(*p) for p in parks]) if parks else np.array([])
     ports = [t for t in terminals if not re.search('kargo|cargo|askeri|military|vip|eski|general', t[0])]
@@ -393,7 +393,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             kind, me, address, near, la, lo, famous, also = rows[i]; have_names = [n for n in also.split('|') if n]
             for other in names:
                 if other and len(have_names) < 6 and re.sub(r'[^a-z0-9]', '', other) not in {re.sub(r'[^a-z0-9]', '', n) for n in (fold(me), *have_names)}: have_names.append(other)
-            rows[i] = (kind, me, f'{named.called[street_name]}|{number}' if street_name and address == '|' and kind != 'place' else address, near, la, lo, famous, '|'.join(have_names))
+            rows[i] = (kind, me, f'{named.called[street_name]}|{number}' if street_name and address == '|' and kind != 'town' else address, near, la, lo, famous, '|'.join(have_names))
         if lists and os.path.isdir(lists):
             # Zincirlerin ve kurumların kendi listeleri, öteki kaynaklardan önce gelir.
             have.next = len(rows); new, met, chains = listed.place(lists, box, named, regions, districts, spoken, overture.windows, types, fold, overture.Doors(named, spoken, types), houses, *ready, [a[1:4] for a in areas if a[0] < 2], have, say)
@@ -437,7 +437,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     for k, g in zip(keys, gate): behind[k[0]].append((k[1], *doors[k], g))
     def line(i, sq):
         kind, name, _, _, la, lo, famous, also = rows[i]; y, x = shift(sq, la, lo)
-        more = within[i] if not (kind == 'place' and famous > 6) and within[i] not in (name, *details[i].split('|')) else ''
+        more = within[i] if not (kind == 'town' and famous > 6) and within[i] not in (name, *details[i].split('|')) else ''
         # Yunan ve Kiril harflerinin aksanını telefondaki dizin atamaz; sadesi de yazılır.
         if foreign(name): also = '|'.join(dict.fromkeys([fold(name).replace('|', ' '), *filter(None, also.split('|'))]))
         if foreign(details[i] + more): more = f'{more} {fold(details[i] + " " + more)}'
@@ -463,7 +463,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             db.executemany('INSERT INTO place VALUES(?,?,?,?,?,?,?,?,?,?)', lines); db.executemany('INSERT INTO house VALUES(?,?,?,?,?)', numbers); db.executemany('INSERT INTO word VALUES(?,?,?)', sorted((w, n, own[w]) for w, n in said.items() if n >= 100))
             db.execute('INSERT INTO about VALUES(?)', (letters(lines),)); db.commit(); db.close(); size += pack(path, f'{out}/places/{sq}-{region}.gz'); os.remove(path); houses += len(numbers)
     # Haritası inmemiş ünlü yerler de aranabilsin. Yerleşimler towns.py'den gelir.
-    json.dump([(rows[i][0], rows[i][1], details[i], round(rows[i][4], 5), round(rows[i][5], 5), rows[i][6], rows[i][7] or None) for i in range(len(rows)) if i not in gone and inside(mine[i]) and rows[i][0] != 'place' and rows[i][6] >= FAMOUS], open(f'{out}/known/{region}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump([(rows[i][0], rows[i][1], details[i], round(rows[i][4], 5), round(rows[i][5], 5), rows[i][6], rows[i][7] or None) for i in range(len(rows)) if i not in gone and inside(mine[i]) and rows[i][0] != 'town' and rows[i][6] >= FAMOUS], open(f'{out}/known/{region}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     return {'squares': len(squares), 'bytes': size, 'places': len(rows) - len(ids) - len(gone), 'streets': len(ids), 'houses': houses}
 
 

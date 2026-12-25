@@ -221,7 +221,7 @@ def strays(ready, rows, fold, regions):
     called = [{m, *(bare(a) for a in also.split('|') if len(a) > 7)} for m, (*_, also) in zip(mine, rows)]
     # Köy ve mahalle adı başka yerde de olur; anıt, müze, havalimanı, üniversite ise tektir.
     for own, m, (kind, _, la, lo, fame, _) in zip(called, mine, rows):
-        if fame > 1 and (kind != 'place' or fame > 4 or SINGLE.search(m)):
+        if fame > 1 and (kind not in ('place', 'town') or fame > 4 or SINGLE.search(m)):
             for n in own:
                 if len(n) > 6: famous[n].append(((la, lo), fame))
     for own, (_, _, la, lo, *_) in zip(called, rows):
