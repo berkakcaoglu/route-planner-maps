@@ -8,14 +8,14 @@
 
 Site: world.json      sürüm: tarih, dizinin adı ve izi, dosyaların adresi. Uygulama önce bunu okur; adresi değişmez.
       index.json.gz   hangi kare hangi dosyanın neresinde: {files: [{name, kind, ids (artışlar), sizes}]}. Dosyada kareler boşluksuz dizilidir, başlangıçları boylarının toplamıdır.
-      r0-0.bin …      yol karoları (kind 0, 1, 2: düzeyleri), p-0.bin …: yer kareleri (kind 3; sınırdaki karede ülke başına bir parça)
+      r0-0.bin …      yol karoları (kind 0, 1, 2: düzeyleri), p-0.bin …: yer kareleri (kind 3; sınırdaki karede bölge başına bir parça, başka dosyada da olabilir)
 Yan yana kareler dosyada da yan yana durur (Morton sırası): bir kent birkaç aralıkta iner.
 """
 import glob, gzip, hashlib, json, os, sqlite3, sys
 
 MOST = 1_900_000_000  # GitHub sürüm dosyası 2 GiB'den küçük olmalı
 COLUMNS = (90, 360, 1440, 1440)
-KNOWN = 100_000  # uygulamanın içinde duran yer sayısı
+KNOWN = 130_000  # uygulamanın içinde duran yer sayısı
 
 
 def morton(n, columns):
@@ -36,10 +36,17 @@ def pour(site, kind, pieces, part=''):
 
 
 def seed(folder, target):
-    """Uygulamanın içinde duran yerler: en bilinenler. Biçimi yer kareleriyle aynıdır; numarası olmayan bir kare gibi eklenir."""
+    """Uygulamanın içinde duran yerler: bütün kentler, ardından en bilinen yerler. Biçimi yer kareleriyle aynıdır; numarası olmayan bir kare gibi eklenir."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from places import fold, tight
     rows = [r for f in folder for path in ([f] if f.endswith('.json') else glob.glob(f'{f}/known/*.json')) for r in json.load(open(path))]
-    rows = sorted(rows, key=lambda r: (-r[5], len(r[1])))[:KNOWN]; path = f'{target}/known.db'
+    kept, seen = [], {}; path = f'{target}/known.db'
+    for r in sorted(rows, key=lambda r: (r[0] != 'town', -r[5], len(r[1]))):
+        # Aynı kent iki kaynaktan, büyük park ya da nehir birkaç parça halinde gelir; biri yeter.
+        reach = .15 if r[0] == 'town' else .03; near = seen.setdefault(fold(r[1]), [])
+        if any(abs(a - r[3]) < reach and abs(o - r[4]) < reach * 1.4 for a, o in near): continue
+        near.append((r[3], r[4])); kept.append(r)
+        if len(kept) == KNOWN: break
+    rows = kept
     if os.path.exists(path): os.remove(path)
     db = sqlite3.connect(path); db.executescript('''PRAGMA page_size=1024; PRAGMA journal_mode=OFF; PRAGMA user_version=1;
         CREATE TABLE place(kind TEXT, name TEXT, detail TEXT, y INTEGER, x INTEGER, gate INTEGER, fame INTEGER, also TEXT, tight TEXT, more TEXT); CREATE TABLE house(street INTEGER, number TEXT, y INTEGER, x INTEGER, gate INTEGER); CREATE TABLE word(term TEXT, told INTEGER, own INTEGER); CREATE TABLE about(letters TEXT); INSERT INTO about VALUES(NULL);''')
@@ -67,13 +74,16 @@ def main():
     if sys.argv[1] == 'known': return json.dump([r for p in sorted(glob.glob(f'{sys.argv[3]}/known/*.json')) for r in json.load(open(p))], open(sys.argv[2], 'w'), ensure_ascii=False, separators=(',', ':'))
     if sys.argv[1] == 'seed': return print('bilinen', seed(sys.argv[3:], sys.argv[2]))
     if sys.argv[1] == 'join':
-        site, date, base, *parts = sys.argv[2:]; os.makedirs(site, exist_ok=True); files = [f for p in sorted(parts) for f in json.load(open(p))]; seen = set()
+        site, date, base, *parts = sys.argv[2:]; os.makedirs(site, exist_ok=True); files = [f for p in sorted(parts) for f in json.load(open(p))]; seen, shared = set(), {}
         for f in files:  # yol karosu tek bir parçadan gelmeli; yer karesi sınırda birkaç parçadan gelir
             n = 0
             for d in f['ids']:
                 n += d
                 if f['kind'] < 3 and (f['kind'], n) in seen: sys.exit(f"{f['name']}: {n} iki parçada birden var")
                 seen.add((f['kind'], n))
+                if f['kind'] == 3: shared[n] = shared.get(n, 0) + 1
+        most = max(shared.values(), default=0); print('sınırda bölünen yer karesi', sum(v > 1 for v in shared.values()), 'en çok', most, 'parça')
+        if most > 8: sys.exit('telefondaki raf bir karede en çok 8 parça tutar')  # app/src/data/shelf.ts içindeki partId
         return print(len(files), 'dosya', len(seen), 'kare', sum(sum(f['sizes']) for f in files) // 1_000_000, 'MB, dizin', index(site, date, files, base))
     site, date, *rest = sys.argv[1:]; base = target = None
     while rest[0].startswith('--'):
