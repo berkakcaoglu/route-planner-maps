@@ -1,0 +1,258 @@
+"""Zincirlerin ve kurumların kendi yayımladığı şube listeleri: Overture ve Foursquare'den önce, asıl kaynak olarak alınır.
+
+    python3 -I listed.py <klasör> tr      AllThePlaces'in (CC0, alltheplaces.xyz) ülke listelerini indirir
+
+OSM çıkarımının yanındaki `<kimlik>.lists/` klasöründe:
+    *.geojson   AllThePlaces taraması; her dosya bir markanın kendi sitesindeki bütün şubeleridir
+    *.jsonl     belediyelerin açık verisinden ya da yerin kendi sitesinden elle derlenmiş yerler:
+                {"name", "kind", "lat", "lon", "street", "number", "address", "town", "also": [..], "source"}; konumu olmayanın adresi haritada aranır
+Konumu yazmayan listelerde (BİM) şube, adresindeki sokağa ve kapı numarasına oturtulur (bkz. Finder); bulunamayan adres tahmin edilmez, atlanır.
+"""
+import glob, json, math, os, re, subprocess, sys
+from collections import Counter, defaultdict
+import numpy as np, shapely
+
+SOURCE = 'https://alltheplaces-data.openaddresses.io/runs'
+# Tarama bazen boş döner; o zaman bir önceki haftanınki alınır.
+RUNS = ('2026-12-19-13-33-01', '2026-11-28-13-32-35')
+LISTS = {'tr': 'bim_tr a101_tr sok_tr migros_tr ekomini_tr ptt_tr ziraat_bankasi_tr garanti_bbva_tr halkbank_tr yapi_kredi_tr turkiye_is_bankasi qnb_tr denizbank_tr vakifbank_tr kuveyt_turk_tr teb_tr vakif_katilim_tr arcelik_global_tr erciyes_anadolu_holding_tr '
+               'turk_telekom_tr gratis_tr rossmann_tr defacto_tr burger_king_tr popeyes_tr mcdonalds_tr tavuk_dunyasi_tr usta_donerci_tr baydoner_tr hd_iskender_tr carls_jr_tr kadoil_tr bpet_tr teco_tr moil_tr lukoil_tr five_sarj_tr pudo_tr '
+               'network_tr beymen_tr desa_tr decathlon_tr ikea_tr bauhaus_tr mazda_tr mitsubishi_tr'}
+
+# Markanın ekranda görünen adı ve insanların yazdığı öteki biçimleri. `whole`: listede bütün şubeleri var; orada olmayan şube kapanmış sayılabilir.
+BRANDS = {'BİM': ('BİM', 'bim|bim market|bim birlesik magazalar', True), 'A101': ('A101', 'a101|a 101|a101 market|yeni magazacilik', True), 'Şok': ('Şok', 'sok|sok market|sok marketler|sok magazasi', True),
+          'Migros': ('Migros', 'migros|m migros|mm migros|mmm migros|migros ticaret', True), 'Migros Jet': ('Migros Jet', 'migros jet|m jet|migrosjet', True), 'Ziraat Bankası': ('Ziraat Bankası', 'ziraat bankasi|ziraat|tc ziraat bankasi|t c ziraat bankasi|ziraat bank', True),
+          'Garanti Bankası': ('Garanti BBVA', 'garanti bbva|garanti bankasi|garanti', True), 'Halkbank': ('Halkbank', 'halkbank|halk bankasi|turkiye halk bankasi|halk bank', True), 'Yapı Kredi': ('Yapı Kredi', 'yapi kredi|yapi kredi bankasi|yapikredi|yapi ve kredi bankasi', True),
+          'Türkiye İş Bankası': ('Türkiye İş Bankası', 'turkiye is bankasi|is bankasi|isbank|isbankasi|t is bankasi', True), 'QNB': ('QNB', 'qnb|qnb finansbank|finansbank|qnb bank', True), 'Denizbank': ('DenizBank', 'denizbank|deniz bank', True),
+          'Vakıfbank': ('VakıfBank', 'vakifbank|vakif bank|vakiflar bankasi|turkiye vakiflar bankasi', True), 'Kuveyt Türk': ('Kuveyt Türk', 'kuveyt turk|kuveyt turk katilim bankasi|kuveytturk', True), 'TEB': ('TEB', 'teb|turk ekonomi bankasi|teb bankasi', True), 'PTT': ('PTT', 'ptt|ptt subesi|postane|ptt kargo', True),
+          'Gratis': ('Gratis', 'gratis', True), 'Burger King': ('Burger King', 'burger king', True), 'Popeyes': ('Popeyes', 'popeyes', True), "McDonald's": ("McDonald's", 'mcdonald s|mcdonalds|mc donalds', True), 'Tavuk Dünyası': ('Tavuk Dünyası', 'tavuk dunyasi', True), 'Lukoil': ('Lukoil', 'lukoil', True)}
+KINDS = {'supermarket': 'groceries', 'convenience': 'groceries', 'wholesale': 'groceries', 'bank': 'bank', 'atm': 'bank', 'post_office': 'post', 'post_depot': 'post', 'parcel_locker': 'post', 'fast_food': 'food', 'restaurant': 'food', 'cafe': 'coffee', 'fuel': 'fuel', 'charging_station': 'fuel',
+         'doityourself': 'hardware', 'furniture': 'shop', 'appliance': 'shop', 'mobile_phone': 'shop', 'clothes': 'shop', 'cosmetics': 'shop', 'chemist': 'shop', 'sports': 'shop', 'car_repair': 'shop', 'car': 'shop'}
+DEALER = {'appliance', 'furniture', 'fuel', 'car_repair', 'car'}  # adı şubenin değil bayinin adıdır: "Erdemli Beyaz Eşya"
+LEGAL = re.compile(r'\b(limited|ltd|anonim|a ?s|as|sirketi|sirket|sti|san|sanayi|sanayii|ve|tic|ticaret|ticareti|paz|pazarlama|ith|ihr|ithalat|ihracat|insaat|ins|nakliyat|nakliye|nak|turizm|tur|tarim|gida|petrol|akaryakit|urunleri|urun|day|tuk|mall?|mamulleri|taah|koll|ort)\b')
+
+
+def download(folder, country):
+    os.makedirs(folder, exist_ok=True)
+    for name in LISTS[country].split():
+        path = f'{folder}/{name}.geojson'
+        for run in RUNS:
+            if os.path.exists(path) and os.path.getsize(path): break
+            subprocess.run(['curl', '-sf', '--max-time', '240', '--retry', '3', '-A', 'map-pack-builder/1.0', '-o', path, f'{SOURCE}/{run}/output/{name}.geojson'])
+        print(name, len(json.load(open(path))['features']) if os.path.exists(path) and os.path.getsize(path) else 'yok')
+
+
+def read(folder, fold):
+    """[{name, kind, brand, atm, la, lo, address, city, also}]; konumu olmayanın la/lo'su None."""
+    out = []; clean = lambda s: re.sub(r'\s+', ' ', re.sub(r'[\W_]+', ' ', fold(s or ''))).strip()
+    for path in sorted(glob.glob(f'{folder}/*.geojson')):
+        for f in json.load(open(path))['features']:
+            p, g = f['properties'], f.get('geometry'); what = p.get('amenity') or p.get('shop'); brand = p.get('brand') or p.get('operator')
+            kind = KINDS.get(what)
+            if not kind and brand == 'PTT': kind = 'post'
+            if not brand or not kind: continue
+            name = BRANDS[brand][0] if brand in BRANDS else brand; label = clean(p.get('branch') or (p.get('name') if fold(p.get('name') or '') != fold(brand) else '')); me = clean(name)
+            if what in DEALER: label = re.sub(r'\s+', ' ', LEGAL.sub(' ', label)).strip(); also = [label] if len(label) > 4 else []
+            elif kind == 'groceries' or what in ('atm', 'parcel_locker') or not label: also = []  # marketin şube adı iç koddur, kimse öyle aramaz
+            else: also = [f'{me} {label}' if me not in label else label]
+            if what == 'atm': name += ' ATM'
+            address = p.get('addr:street_address') or p.get('addr:full') or p.get('addr:street') or ''; number = p.get('addr:housenumber') or ''
+            if number and re.search(r'\d', number) and number.lower() not in address.lower(): address += f' No:{re.sub("(?i)^no[:. ]*", "", number)}'
+            la, lo = (g['coordinates'][1], g['coordinates'][0]) if g and g.get('type') == 'Point' else (None, None)
+            if la is not None and (abs(la) < 1 or abs(lo) < 1): la = lo = None
+            out.append(dict(name=name, kind=kind, brand=brand, atm=what == 'atm', la=la, lo=lo, address=address, full=' '.join(filter(None, (address, p.get('addr:full') if p.get('addr:full') != address else '', p.get('branch') if brand == 'BİM' else ''))), city=p.get('addr:state') or p.get('addr:city') or '', also=[a[:60] for a in also if a != me], fame=0))
+    for path in sorted(glob.glob(f'{folder}/*.jsonl')):
+        for line in open(path):
+            if not line.strip(): continue
+            p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
+            out.append(dict(name=p['name'], kind=p['kind'], brand=None, atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0)))
+    return out
+
+
+class Chains:
+    """Listesi elimizde olan markaların şubeleri. Öteki kaynaktaki şube 300 metre içindeki listeli şubedir; yanında öyle bir şube yoksa kapanmış ya da yanlış yere atılmıştır."""
+    def __init__(self, fold, rows):
+        self.fold, self.at, self.placed, self.lost = fold, defaultdict(list), Counter(), Counter(); self.heads = defaultdict(list)
+        for shown, forms, _ in BRANDS.values():
+            for f in forms.split('|'): w = tuple(f.split()); self.heads[w[0]].append((w, shown))
+        for v in self.heads.values(): v.sort(key=lambda e: -len(e[0]))
+        self.whole = {shown for shown, _, whole in BRANDS.values() if whole}; self.kinds, self.total = defaultdict(set), Counter()
+        for r in rows:
+            if r['brand']: self.kinds[r['name'].removesuffix(' ATM')].add(r['kind']); self.total[r['name']] += 1
+
+    def add(self, name, kind, la, lo, ref):
+        self.placed[name] += 1; self.at[name, int(la * 200), int(lo * 150)].append((la, lo, ref))
+
+    def of(self, name, kind):
+        """(marka, ATM mi) ya da None: "Ziraat Bankası Garajlar Şubesi" → Ziraat Bankası."""
+        words = tuple(re.findall(r'[^\W_]+', self.fold(name)))
+        for form, shown in self.heads.get(words[0], ()) if words else ():
+            if words[:len(form)] == form and kind in self.kinds.get(shown, ()):
+                rest = words[len(form):]
+                # Tek sözcüklük kısa adlar başka işletmelerde de geçer ("Şok Döner", "Garanti Emlak"): kalanı şube bilgisi olmalı.
+                if len(form) == 1 and rest and kind != 'bank' and not set(rest) & {'market', 'marketi', 'subesi', 'sube', 'magazasi', 'mah', 'mahallesi', 'cad', 'caddesi', 'sokak', 'avm', 'express', 'indirim', 'birlesik'}: continue
+                return shown, 'atm' in rest or 'bankamatik' in rest
+        return None
+
+    def twin(self, brand, atm, la, lo, reach=300):
+        """En yakın listeli şube: (uzaklık, satır) ya da None. ATM ile şube birbirinin yerine geçer: kaynakların çoğu ayırmaz."""
+        k = math.cos(math.radians(la)); a, b = int(la * 200), int(lo * 150)
+        near = [(math.hypot(e[0] - la, (e[1] - lo) * k) * 111195 + (n.endswith(' ATM') != atm) * 60, e[2]) for n in (brand, f'{brand} ATM') for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for e in self.at.get((n, i, j), ())]
+        best = min(near, default=None); return best if best and best[0] < reach else None
+
+    def complete(self, brand, atm):
+        name = f'{brand} ATM' if atm else brand; return brand in self.whole and self.total[name] >= 100 and self.lost[name] < .03 * self.total[name]
+
+
+# ---------------------------------------------------------------- adresi haritada bulmak
+NUM = re.compile(r'(\d{1,4})\s*[-/ ]?\s*([a-z])?')
+def metres(a, b, c, d): return math.hypot(a - c, (b - d) * math.cos(math.radians(a))) * 111195
+
+
+class Finder:
+    """Yazıyla verilmiş adresin haritadaki yeri. Sokak, yazılan ilçenin (ya da mahallenin) içinde aranır; kapı numarası haritadan ve o sokaktaki adresi doğrulanmış işletmelerden bilinir.
+    roads: adı olan bütün yollar (Roads); provinces, districts: sınırlar (Regions); words: adresin sözcükleri; doors: [(sokağın bitişik adı, numara, enlem, boylam)]; told: [(adres sözcükleri, enlem, boylam)] mahallelerin yeri bunlardan öğrenilir."""
+    def __init__(self, roads, provinces, districts, words, windows, types, fold, doors, told, hoods=()):
+        self.roads, self.words, self.windows, self.types, self.fold = roads, words, windows, types, fold
+        mid = shapely.line_interpolate_point(roads.lines, .5, normalized=True); x, y = shapely.get_x(mid), shapely.get_y(mid); self.la, self.lo = np.degrees(2 * np.arctan(np.exp(y / 6378137.0)) - np.pi / 2), np.degrees(x / 6378137.0)
+        self.shapes = districts.shapes; self.area = self.locate(self.la, self.lo); self.by = {k: np.array(v) for k, v in roads.by.items()}
+        bare = lambda n: re.sub(r'[\W_]', '', fold(n)); inside = [shapely.point_on_surface(s) for s in districts.shapes]; home = provinces.find(np.array([p.y for p in inside]), np.array([p.x for p in inside])) if inside else []
+        self.province = [bare(n) for n in home]; self.districts = defaultdict(list); self.provinces = defaultdict(list)
+        for i, n in enumerate(districts.names):
+            own = bare(n); self.provinces[self.province[i]].append(i)
+            for form in {own, own.removesuffix('merkez') or own, 'merkez' if own in (self.province[i], f'{self.province[i]}merkez', f'merkez{self.province[i]}') else own}: self.districts[form].append(i)
+        # Kapı numaraları: (sokak, ilçe) → [(numara, harf, enlem, boylam)]
+        self.doors = defaultdict(list); spots = self.locate(np.array([d[2] for d in doors]), np.array([d[3] for d in doors])) if doors else []
+        for (street, number, la, lo), a in zip(doors, spots):
+            m = NUM.match(self.fold(str(number)))
+            if m and a >= 0: self.doors[street, int(a)].append((int(m[1]), m[2] or '', la, lo))
+        # Mahallenin yeri: adresinde adı geçen yerlerin ortancası; hiç yoksa haritadaki adı
+        seen = defaultdict(list); where = self.locate(np.array([t[1] for t in told]), np.array([t[2] for t in told])) if told else []
+        for (tokens, la, lo), a in zip(told, where):
+            if a >= 0 and (h := self.hood(tokens)): seen[h, int(a)].append((la, lo))
+        self.hoods = {}
+        for key, at in seen.items():
+            if len(at) < 3: continue
+            la, lo = np.median([p[0] for p in at]), np.median([p[1] for p in at]); far = sorted(metres(la, lo, *p) for p in at); self.hoods[key] = (float(la), float(lo), min(3000, max(600, far[int(len(far) * .8)] * 1.3)))
+        named = self.locate(np.array([h[1] for h in hoods]), np.array([h[2] for h in hoods])) if hoods else []
+        for (name, la, lo), a in zip(hoods, named): self.hoods.setdefault((''.join(w for w in words(name) if w not in ('mahallesi', 'koyu')), int(a)), (la, lo, 1500))
+
+    def locate(self, la, lo):
+        """Noktaların ilçesi (sıra numarası), yoksa -1."""
+        out = np.full(len(la), -1)
+        for i, shape in enumerate(self.shapes):
+            w, s, e, n = shape.bounds; near = np.flatnonzero((lo >= w) & (lo <= e) & (la >= s) & (la <= n))
+            if len(near): shapely.prepare(shape); out[near[shapely.contains_xy(shape, lo[near], la[near])]] = i
+        return out
+
+    @staticmethod
+    def hood(tokens):
+        """Adresteki mahalle: "mesrutiyet mahallesi …" → mesrutiyet."""
+        for i, w in enumerate(tokens[:7]):
+            if w in ('mahallesi', 'koyu') and i: return ''.join(tokens[:i])
+        return ''
+
+    def within(self, city, tail):
+        """Adresin ilçeleri: yazan ilçe, yoksa ilin bütün ilçeleri."""
+        bare = lambda n: re.sub(r'[\W_]', '', self.fold(n)); c = bare(city); last = tail[-7:]
+        names = [''.join(last[i:j]) for i in range(len(last)) for j in range(i + 1, min(len(last), i + 3) + 1)]; provinces = {n for n in [c, *names] if n and n in self.provinces}
+        if c and c in self.provinces: provinces = {c}
+        if len(provinces) > 1: provinces = {next(n for n in reversed(names) if n in provinces)}
+        found = [i for n in [c, *reversed(names)] if n for i in self.districts.get(n, ()) if not provinces or self.province[i] in provinces]
+        own = [i for i in found if i not in self.districts.get(next(iter(provinces), ''), ())] if provinces else found
+        if own: return {own[0]} if provinces else set(own)
+        return {i for p in provinces for i in self.provinces[p]} if provinces else set(found)
+
+    def find(self, address, city='', full='', pins=None):
+        """(derece, enlem, boylam, sokak, numara) ya da None. A: kapı numarası biliniyor, B: iki yanındaki kapıdan, C: kısa sokağın ortası, P: `pins` içindeki iğne (öteki kaynağın aynı markaya koyduğu) adresteki sokağın üstünde."""
+        tokens = self.words(address); areas = self.within(city, self.words(full or address)); self.why = 'ilçe yok'
+        if not tokens or not areas: return None
+        self.why = 'sokak haritada yok'
+        mahalle = self.hood(tokens); start = next((i + 1 for i, w in enumerate(tokens[:7]) if w in ('mahallesi', 'koyu')), 0)
+        names = {}
+        for name, end in self.windows(tokens[start:] or tokens):
+            if len(name) > 4 and name not in self.types and name in self.by and name != mahalle: names.setdefault(name, end)
+        for name, end in sorted(names.items(), key=lambda e: (-len(e[0]), e[1])):
+            lines = self.by[name]; lines = lines[np.isin(self.area[lines], list(areas))]
+            if not len(lines): self.why = 'sokak bu ilçede yok'; continue
+            spots = {a: self.hoods[mahalle, a] for a in areas if (mahalle, a) in self.hoods} if mahalle else {}
+            if spots:
+                keep = np.zeros(len(lines), bool)
+                for a, (la, lo, r) in spots.items(): keep |= (self.area[lines] == a) & (np.hypot(self.la[lines] - la, (self.lo[lines] - lo) * math.cos(math.radians(la))) * 111195 < r + 500)
+                if not keep.any(): self.why = 'sokak başka mahallede'; continue
+                lines = lines[keep]
+            elif len(lines) > 1:
+                la, lo = self.la[lines], self.lo[lines]; far = np.hypot(la - np.median(la), (lo - np.median(lo)) * math.cos(math.radians(la[0]))) * 111195
+                if far.max() > (2500 if len(areas) == 1 else 700): self.why = 'aynı adlı birkaç sokak'; continue  # hangisi olduğu yazmıyor
+            got = self.on(name, lines, (tokens[start:] or tokens)[end:], pins)
+            if got: return (*got[:3], name, got[3])
+            self.why = 'numara bilinmiyor, sokak uzun'
+        return None
+
+    def on(self, name, lines, rest, pins):
+        while rest and rest[0] in ('no', 'n', 'nr', 'numara', 'kapi', 'dis'): rest = rest[1:]
+        m = re.match(r'(?:no?)?(\d{1,4})([a-z]?)$', rest[0]) if rest else None; mine = shapely.union_all(self.roads.lines[lines]); grow = 1 / math.cos(math.radians(self.la[lines[0]]))
+        if m:
+            n = int(m[1]); letter = m[2] or (rest[1] if len(rest) > 1 and re.fullmatch('[a-z]', rest[1]) else ''); label = f'{n}/{letter}'.upper() if letter else str(n)
+            doors = [d for a in {int(a) for a in self.area[lines]} for d in self.doors.get((name, a), ())]
+            if doors:
+                pts = shapely.points([self.roads.flat(d[2], d[3]) for d in doors]); near = shapely.distance(pts, mine) < 90 * grow; doors = [d for d, ok in zip(doors, near) if ok]
+            same = [d for d in doors if d[0] == n]; same = [d for d in same if d[1] == letter] or same
+            if same:
+                la, lo = np.median([d[2] for d in same]), np.median([d[3] for d in same]); d = min(same, key=lambda d: metres(la, lo, d[2], d[3])); wide = max(metres(d[2], d[3], e[2], e[3]) for e in same)
+                if wide < 150 or sum(metres(d[2], d[3], e[2], e[3]) < 80 for e in same) * 3 >= len(same) * 2: return 'A', d[2], d[3], label
+                return None
+            side = [d for d in doors if d[0] % 2 == n % 2]; low = max((d for d in side if d[0] < n), default=None, key=lambda d: d[0]); high = min((d for d in side if d[0] > n), default=None, key=lambda d: d[0])
+            if low and high and high[0] - low[0] <= 40 and metres(*low[2:], *high[2:]) < 260:
+                t = (n - low[0]) / (high[0] - low[0]); return 'B', low[2] + (high[2] - low[2]) * t, low[3] + (high[3] - low[3]) * t, label
+            close = sorted((d for d in doors if abs(d[0] - n) <= 8), key=lambda d: abs(d[0] - n))
+            if len(close) > 1 and abs(close[0][0] - n) <= 4 and all(metres(*close[0][2:], *d[2:]) < 120 for d in close[1:3]): return 'B', close[0][2], close[0][3], label
+        else: label = ''
+        if pins is not None and len(pins):
+            la, lo = self.la[lines], self.lo[lines]; k = math.cos(math.radians(la[0])); near = pins[(pins[:, 0] > la.min() - .02) & (pins[:, 0] < la.max() + .02) & (pins[:, 1] > lo.min() - .02 / k) & (pins[:, 1] < lo.max() + .02 / k)]
+            if len(near):
+                near = near[shapely.distance(shapely.points([self.roads.flat(*p) for p in near]), mine) < 60 * grow]
+                if len(near) and max(metres(*near[0], *p) for p in near) < 90: return 'P', float(near[0][0]), float(near[0][1]), label
+        if shapely.length(mine) / grow <= 220 or shapely.minimum_bounding_radius(mine) / grow <= 90:
+            p = shapely.get_point(shapely.shortest_line(mine, mine.centroid), 0); x, y = p.x, p.y; return 'C', math.degrees(2 * math.atan(math.exp(y / 6378137.0)) - math.pi / 2), math.degrees(x / 6378137.0), label
+        return None
+
+
+def place(folder, box, roads, provinces, districts, words, windows, types, fold, judge, houses, ready, checks, hoods, known, say=lambda *_: None):
+    """Listelerdeki yerler haritaya konur: (yeni yerler [(tür, ad, sokak, numara, enlem, boylam, ün, kent, öteki adlar)], haritada zaten olanlar [(satır, ad, sokak, numara, öteki adlar)], Chains).
+    houses: haritadaki kapılar [(sokak, numara, enlem, boylam)]; ready, checks: overture.gather'ın sonucu; hoods: [(mahalle, enlem, boylam)]; known: haritadaki yerler (overture.Known)."""
+    rows = read(folder, fold); chains = Chains(fold, rows); w, s, e, n = box; count = Counter(); plain = lambda name: ''.join(words(name)); finder = None
+    def look(r):
+        nonlocal finder
+        if finder is None:
+            doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60]
+            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2]], hoods)
+        return finder.find(r['address'], r['city'], r['full'], pins.get(r['name']))
+    # Konumu olmayan listenin markası öteki kaynaklarda da iğnelenmiştir; adresindeki sokağın üstünde duran iğne onun yeridir.
+    bare = {r['name'] for r in rows if r['la'] is None and r['brand']}; pins = defaultdict(list)
+    for r in ready:
+        if bare and (mark := chains.of(r[1], r[0])) and mark[0] in bare: pins[mark[0]].append((r[3], r[4]))
+    pins = {k: np.array(v) for k, v in pins.items()}
+    inside = [r for r in rows if r['la'] is None or (w <= r['lo'] <= e and s <= r['la'] <= n)]; ok = judge.check([(r['address'], r['la'], r['lo']) if r['la'] is not None else (None, (s + n) / 2, (w + e) / 2) for r in inside], False)
+    stack = Counter((r['brand'], round(r['la'], 5), round(r['lo'], 5)) for r in inside if r['la'] is not None and not r['atm']); fresh, merged, used = [], [], {}
+    for r, c in zip(inside, ok):
+        name, kind, la, lo = r['name'], r['kind'], r['la'], r['lo']; street = number = ''; level = r['fame']
+        doubt = la is None or (c and c[1] > 400) or (r['brand'] and not r['atm'] and stack[r['brand'], round(la, 5), round(lo, 5)] > 2)
+        if doubt:
+            got = look(r)
+            if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'AP' else -1)
+            elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: chains.lost[name] += 1; count['yeri bulunamadı'] += 1; continue
+            else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
+            if not (w <= lo <= e and s <= la <= n): continue
+        elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''
+        twin = known.find(name, kind, la, lo, '', True); ref = twin[4] if twin else None
+        # Haritadaki bir yer, listenin iki şubesinin birden karşılığı olamaz.
+        if twin and ref in used and metres(la, lo, *used[ref]) > 60: twin = None
+        if twin:
+            if ref not in used: merged.append((ref, name, street, number, r['also'])); used[ref] = (la, lo); chains.add(name, kind, *twin[2:4], ref)
+            count['zaten var'] += 1; continue
+        ref = known.next + len(fresh); fresh.append((kind, name, street, number, la, lo, level, r['city'], r['also'])); known.add(name, kind, la, lo, '', ref, level); used[ref] = (la, lo); chains.add(name, kind, la, lo, ref); count['eklenen'] += 1
+    say('listeler', len(rows), dict(count)); return fresh, merged, chains
+
+
+if __name__ == '__main__': download(sys.argv[1], sys.argv[2])

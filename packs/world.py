@@ -2,6 +2,8 @@
 
     python3 -I world.py <site klasörü> <veri tarihi> [--base <adres/>] [--seed <app/assets/maps>] <çıktı klasörü> [klasör2 …]
     python3 -I world.py part <site klasörü> <parçanın adı> <çıktı klasörü>              yalnız dosyaları ve <ad>.json'u yazar
+    python3 -I world.py known <dosya.json> <çıktı klasörü>                              bölgenin herkesçe bilinen yerlerini tek dosyada toplar
+    python3 -I world.py seed <app/assets/maps> <bilinenler.json> …                      uygulamanın içinde duran yerleri yazar
     python3 -I world.py join <site klasörü> <veri tarihi> <kök adres/> <ad>.json …      parçaların dizinini birleştirir
 
 Site: world.json      sürüm: tarih, dizinin adı ve izi, dosyaların adresi. Uygulama önce bunu okur; adresi değişmez.
@@ -36,7 +38,7 @@ def pour(site, kind, pieces, part=''):
 def seed(folder, target):
     """Uygulamanın içinde duran yerler: en bilinenler. Biçimi yer kareleriyle aynıdır; numarası olmayan bir kare gibi eklenir."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from places import fold, tight
-    rows = [r for f in folder for path in glob.glob(f'{f}/known/*.json') for r in json.load(open(path))]
+    rows = [r for f in folder for path in ([f] if f.endswith('.json') else glob.glob(f'{f}/known/*.json')) for r in json.load(open(path))]
     rows = sorted(rows, key=lambda r: (-r[5], len(r[1])))[:KNOWN]; path = f'{target}/known.db'
     if os.path.exists(path): os.remove(path)
     db = sqlite3.connect(path); db.executescript('''PRAGMA page_size=1024; PRAGMA journal_mode=OFF; PRAGMA user_version=1;
@@ -62,6 +64,8 @@ def main():
     if sys.argv[1] == 'part':
         site, name, *folders = sys.argv[2:]; os.makedirs(site, exist_ok=True); files = collect(site, folders, name); json.dump(files, open(f'{site}/{name}.json', 'w'), separators=(',', ':'))
         return print({f['name']: (len(f['ids']), sum(f['sizes'])) for f in files}, flush=True)
+    if sys.argv[1] == 'known': return json.dump([r for p in sorted(glob.glob(f'{sys.argv[3]}/known/*.json')) for r in json.load(open(p))], open(sys.argv[2], 'w'), ensure_ascii=False, separators=(',', ':'))
+    if sys.argv[1] == 'seed': return print('bilinen', seed(sys.argv[3:], sys.argv[2]))
     if sys.argv[1] == 'join':
         site, date, base, *parts = sys.argv[2:]; os.makedirs(site, exist_ok=True); files = [f for p in sorted(parts) for f in json.load(open(p))]; seen = set()
         for f in files:  # yol karosu tek bir parçadan gelmeli; yer karesi sınırda birkaç parçadan gelir

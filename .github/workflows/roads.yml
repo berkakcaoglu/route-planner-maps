@@ -28,7 +28,7 @@ jobs:
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 355
-    strategy: { fail-fast: false, matrix: { block: '${{ fromJson(needs.plan.outputs.blocks) }}' } }
+    strategy: { fail-fast: false, max-parallel: 10, matrix: { block: '${{ fromJson(needs.plan.outputs.blocks) }}' } }
     name: ${{ matrix.block.name }}
     env: { NAME: '${{ matrix.block.name }}', BOX: '${{ matrix.block.box }}', CUTS: '${{ matrix.block.cuts }}' }
     steps:

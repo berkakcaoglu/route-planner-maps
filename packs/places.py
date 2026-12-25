@@ -1,22 +1,23 @@
 """Bir OSM çıkarımındaki (.osm.pbf) yerleri, sokakları ve kapı numaralarını telefona inen karelere böler.
 
-    python3 -I places.py <ülke kodu> <dosya.osm.pbf> <çıktı klasörü> [batı,güney,doğu,kuzey]
+    python3 -I places.py <ülke kodu> <dosya.osm.pbf> <çıktı klasörü> [batı,güney,doğu,kuzey | <areas.json.gz>:<bölge>]
 
-Kutu verilirse yalnız içindeki kareler yazılır (komşu ülkeyle birlikte kesilmiş dosyalarda).
-OSM dosyasının yanında `<ad>.overture.parquet` ve `<ad>.foursquare.parquet` varsa (bkz. overture.py, foursquare.py) oradaki yerler de katılır.
+Kutu verilirse yalnız içindeki kareler, bölge verilirse yalnız o bölgenin kendi yerleri yazılır (bkz. regions.own): komşu bölgelerin dosyaları sınırda üst üste biner, her yer tek bir bölgeden gelir.
+OSM dosyasının yanında `<ad>.overture.parquet` ve `<ad>.foursquare.parquet` varsa (bkz. overture.py, foursquare.py) oradaki yerler, `<ad>.lists/` varsa (bkz. listed.py) zincirlerin ve kurumların kendi listeleri de katılır.
 
-Çıktı: <klasör>/places/<kare>-<ülke>.gz  0,25 derecelik kare: sıkıştırılmış SQLite, yalnız satırlar. Arama dizinini telefon kurar; dizinle birlikte inseydi iki buçuk kat büyük olurdu.
-       <klasör>/known/<ülke>.json        herkesin bildiği yerler: uygulamanın içinde durur, haritası inmemişken de aranabilsin diye
+Çıktı: <klasör>/places/<kare>-<bölge>.gz  0,25 derecelik kare: sıkıştırılmış SQLite, yalnız satırlar. Arama dizinini telefon kurar; dizinle birlikte inseydi iki buçuk kat büyük olurdu.
+       <klasör>/known/<bölge>.json       herkesin bildiği yerler: uygulamanın içinde durur, haritası inmemişken de aranabilsin diye
 
 Gerekenler: pip install osmium shapely duckdb
 """
-import gzip, json, math, os, re, sqlite3, sys, tempfile, unicodedata
+import gzip, itertools, json, math, os, re, sqlite3, subprocess, sys, tempfile, time, unicodedata
 from array import array
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import numpy as np, osmium, shapely
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import overture
+import listed, overture
 
 # Kapı numarası sokağın önüne yazılan ülkeler: "1200 Fillmore St" / "Hauptstraße 12"
 FIRST = {'us', 'ca', 'gb', 'ie', 'fr', 'lu', 'mt', 'gi', 'im', 'je', 'gg', 'mc'}
@@ -57,6 +58,7 @@ OTHERS = {
     'landuse': ('place', {'residential': 'place', 'cemetery': 'place', 'military': 'place', 'industrial': 'office', 'commercial': 'shop', 'retail': 'shop'}),
     'man_made': ('sight', {'works': 'office'}), 'natural': ('park', {'beach': 'park'}), 'boundary': (None, {'national_park': 'park', 'protected_area': 'park'}), 'place': ('place', {'square': 'place'}),
 }
+NOT_HOOD = re.compile(r'\b(Historic District|Mobile Home|Trailer Park|Housing|Apartments|Condominiums?|Subdivision|City of|Town of|Census|Industrial Park)\b')  # ABD'de mahalle diye işaretlenmiş, kimsenin mahalle demediği adlar
 BLOCK = re.compile(r'(blok|block|bina|no)?[ .-]*[a-z]?[ .-]*\d{0,4}[ .-]*[a-z]?[ .-]*(blok|block|bina|binasi)?')  # "A Blok", "B-3": tek başına bir yer adı değildir
 # Zincir dükkânların ansiklopedi kaydı şubenin değil markanındır; ünlü sayılmazlar.
 PLAIN = {'groceries', 'coffee', 'food', 'fuel', 'pharmacy', 'bank', 'laundry', 'hardware', 'garden', 'post', 'parking'}
@@ -68,6 +70,15 @@ CALLED = [('railway', 'station', '{} Garı|{} Tren İstasyonu|{} Train Station')
 BASES, COACH, LOCAL = re.compile(r'\b(us|ussu|uss?un?un?|komutanligi|askeri|air base|air force)\b'), re.compile(r'otogar|terminal|sehirler ?arasi|garaj|coach'), re.compile(r'dolmus|minibus|peron|hareket|aktarma|servis|durag?k?i?\b')
 # Haritaya şaka ya da hakaret diye yazılmış adlar alınmaz.
 JUNK = re.compile(r'(asd|qwe)+\w{0,3}|deneme|xxx+|.*(isletmelere hayir|gotunde).*')
+# Tabelasında yalnız markası yazan yerler: şarj istasyonu, benzinlik, bankamatik. Haritada adları boş, markaları doludur.
+SIGN = {('amenity', v) for v in 'fuel charging_station bank atm post_office car_rental pharmacy fast_food cafe restaurant parcel_locker cinema'.split()} | {('shop', v) for v in 'supermarket convenience bakery car car_repair chemist clothes electronics mobile_phone hardware doityourself furniture beauty department_store variety_store'.split()}
+def signed(tags):
+    if any((k, tags.get(k)) in SIGN for k in ('amenity', 'shop')):
+        name = (tags.get('brand') or tags.get('network') or tags.get('operator') or '').split(';')[0].strip()
+        if 1 < len(name) <= 48: return name + (' ATM' if tags.get('amenity') == 'atm' and 'atm' not in name.lower() else '')
+    return None
+
+
 FOLD = str.maketrans({'ı': 'i', 'İ': 'i', 'ß': 'ss', 'ø': 'o', 'Ø': 'o', 'æ': 'ae', 'Æ': 'ae', 'œ': 'oe', 'Œ': 'oe', 'ł': 'l', 'Ł': 'l', 'đ': 'd', 'Đ': 'd', 'ð': 'd', 'Ð': 'd', 'þ': 'th', 'Þ': 'th', 'ħ': 'h', 'Ħ': 'h', '’': "'"})
 
 
@@ -178,8 +189,13 @@ class Roads:
         if len(parks): cost = cost + 0.7 * np.min(shapely.distance(spots[:, None], parks[None, :]), axis=1)
         best = spots[int(np.argmin(cost))]; la, lo = round_again(shapely.get_x(best), shapely.get_y(best)); return float(la), float(lo)
 
-    def gates(self, spots, reach=100):
-        """spots: [(sokak adı, enlem, boylam)]. En yakın yol zaten o sokaksa ya da sokak yakında yoksa None, değilse sokağın üstündeki nokta."""
+    def gates(self, spots, reach=100, step=150_000):
+        """spots: [(sokak adı, enlem, boylam)], sırayla. En yakın yol zaten o sokaksa ya da sokak yakında yoksa None, değilse sokağın üstündeki nokta. Milyonlarca kapı olabilir; parça parça bakılır."""
+        out, spots = [], iter(spots)
+        while some := list(itertools.islice(spots, step)): out += self.gates_of(some, reach)
+        return out
+
+    def gates_of(self, spots, reach):
         out = [None] * len(spots)
         if not len(spots): return out
         pts = shapely.points([flat(la, lo) for _, la, lo in spots]); grow = np.array([1 / math.cos(math.radians(la)) for _, la, _ in spots]); first = [('', math.inf)] * len(spots)
@@ -216,12 +232,12 @@ def ring(area):
 
 
 def read(pbf):
-    places, streets, houses, areas, cities, roads, named, terminals, parks = [], defaultdict(list), [], [], [], Roads(), Roads(), [], []  # `named`: yaya sokakları dahil adı olan bütün yollar
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], []  # `named`: yaya sokakları dahil adı olan bütün yollar
     some = osmium.filter.KeyFilter(*NAMED, 'building', 'natural', 'boundary', 'landuse', 'man_made'); keys = osmium.filter.KeyFilter(*NAMED, *OTHERS, 'highway', 'addr:housenumber')
     for o in osmium.FileProcessor(pbf).with_areas(osmium.filter.KeyFilter('name'), some, osmium.filter.TagFilter(('type', 'multipolygon'), ('boundary', 'national_park'), ('boundary', 'protected_area'))).with_filter(keys):
         # Üniversite, AVM, havalimanı gibi parçalı alanlar ilişki olarak çizilir; düz alanlar zaten yol olarak gelir.
         if o.is_relation() or (o.is_area() and o.from_way()): continue
-        t = o.tags; name = t.get('name')
+        t = o.tags; name = t.get('name') or signed(t)
         if name and JUNK.fullmatch(fold(name)): name = None  # yolun kendisi kalır, adı söylenmez
         if o.is_way() and (way := t.get('highway')):
             pts = [(n.lat, n.lon) for n in o.nodes if n.location.valid()]
@@ -233,6 +249,7 @@ def read(pbf):
         if not shape: continue
         at = sum(p[0] for p in shape) / len(shape), sum(p[1] for p in shape) / len(shape)
         if t.get('amenity') == 'parking': parks.append(at)
+        if t.get('shop') == 'mall': malls.append(shapely.Polygon([flat(*p) for p in shape]) if len(shape) > 3 else shapely.Point(flat(*at)).buffer(90))
         if t.get('aeroway') == 'terminal': terminals.append((fold(name or ''), at, max(math.dist(p, q) for p in shape for q in shape[::4])))
         if name and o.is_node() and t.get('place') in AREAS:
             areas.append((AREAS[t['place']], name, *at, fame(t), called(t, name, 0)))
@@ -243,7 +260,7 @@ def read(pbf):
             houses.extend((street, n.strip(), *at) for n in re.split('[,;]', number) if 0 < len(n.strip()) <= 12)
         kind = name and kind_of(t)
         if kind: famous = fame(t, kind); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
-    return places, streets, houses, areas, cities, roads, named, terminals, parks
+    return places, streets, houses, areas, cities, roads, named, terminals, parks, malls
 
 
 class Nearest:
@@ -266,14 +283,17 @@ class Nearest:
 
 
 class Regions:
-    """İl ya da eyalet sınırları (`level` 6: Türkiye'de ilçe). Kesilmiş haritalarda sınır tamamlanmaz; o zaman boş döner."""
-    def __init__(self, pbf, level='4'):
-        wkb, shapes, self.names = osmium.geom.WKBFactory(), [], []
-        for o in osmium.FileProcessor(pbf).with_areas(osmium.filter.TagFilter(('admin_level', level))).with_filter(osmium.filter.TagFilter(('admin_level', level))):
+    """İl ya da eyalet sınırları (`levels` 6: Türkiye'de ilçe). Kesilmiş haritalarda sınır tamamlanmaz; o zaman boş döner. Birkaç düzey verilirse nokta, en ince sınırın adını alır."""
+    def __init__(self, pbf, *levels):
+        some = osmium.filter.TagFilter(*(('admin_level', l) for l in levels or '4')); wkb, found = osmium.geom.WKBFactory(), []
+        for o in osmium.FileProcessor(pbf).with_areas(some).with_filter(some):
             if not o.is_area() or o.tags.get('boundary') != 'administrative' or not o.tags.get('name'): continue
-            try: shapes.append(shapely.from_wkb(wkb.create_multipolygon(o))); self.names.append(o.tags['name'])
+            try: found.append((o.tags['admin_level'], o.tags['name'], shapely.from_wkb(wkb.create_multipolygon(o))))
             except RuntimeError: continue
-        self.shapes = shapes
+        found.sort(key=lambda f: f[0]); self.levels, self.names, self.shapes = [f[0] for f in found], [f[1] for f in found], [f[2] for f in found]
+    def only(self, level):
+        """Yalnız bir düzeyin sınırları."""
+        out = object.__new__(Regions); some = [i for i, l in enumerate(self.levels) if l == level]; out.levels, out.names, out.shapes = ([v[i] for i in some] for v in (self.levels, self.names, self.shapes)); return out
     def find(self, la, lo):
         """Bütün noktaların ili, tek seferde."""
         out = np.full(len(la), '', dtype=object)
@@ -301,10 +321,22 @@ def tight(names):
     return ' '.join(dict.fromkeys(out))
 
 
-def write_places(pbf, out, country, extra=None, more=None, only=None):
-    turkish, mark = country == 'tr', '<' if country in FIRST else ''
-    places, streets, houses, areas, cities, roads, named, terminals, parks = read(pbf); roads.build(); regions = Regions(pbf); districts = Regions(pbf, '6') if turkish else None
-    town = Nearest([a[1:4] for a in areas if a[0] == 0], .1); hood = Nearest([a[1:4] for a in areas if a[0] < 2]); city = Nearest(cities, .5); rows, ids = [], {}
+# Yerin altında yazan ikinci ad: Türkiye'de il; ötekilerde belediye, o da semtle aynıysa ili (ABD'de eyalet, Fransa'da departman). Listede olmayan ülkede dördüncü düzey ildir.
+UPPER = {'fr': '6', 'it': '6', 'es': '6', 'gb': '6', 'ie': '6', 'be': '6', 'fi': '6', 'cz': '6', 'hu': '6', 'hr': '6', 'pt': '6', 'gr': '5', 'rs': '6', 'lt': '4', 'lv': '5', 'ee': '6'}
+
+
+def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None, region=None):
+    """only: (batı, güney, doğu, kuzey) ya da bölgenin kendi alanı (regions.Area)."""
+    turkish, mark, own_area = country == 'tr', '<' if country in FIRST else '', only if callable(only) else None; region = region or country; start = time.time(); say = lambda *a: print(f'[{time.time() - start:5.0f} sn]', *a, flush=True)
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
+    if turkish: regions, districts = Regions(pbf), Regions(pbf, '6')
+    else: every = Regions(pbf, '4', '5', '6', '7', '8'); regions, districts = every.only(UPPER.get(country, '4')), every
+    if own_area:
+        # Komşu bölgeyle ortak şeritte her şeyin tek sahibi olsun; sınırı geçen sokak iki yanda da kendi parçasıyla yazılır.
+        def mine_of(items, la, lo): keep = own_area(np.fromiter((la(x) for x in items), float, len(items)), np.fromiter((lo(x) for x in items), float, len(items))) if items else (); return [x for x, k in zip(items, keep) if k]
+        flat_streets = mine_of([(name, *p) for name, pts in streets.items() for p in pts], lambda x: x[1], lambda x: x[2]); streets = defaultdict(list); [streets[name].append((la, lo)) for name, la, lo in flat_streets]
+        houses = mine_of(houses, lambda x: x[2], lambda x: x[3]); places = mine_of(places, lambda x: x[3], lambda x: x[4])
+    town = Nearest([a[1:4] for a in areas if a[0] == 0], .1); hood = Nearest([a[1:4] for a in areas if a[0] < 2 and not NOT_HOOD.search(a[1])]); city = Nearest(cities, .5); rows, ids = [], {}
     # Her satır: tür, ad, "sokak|numara", semt, enlem, boylam, ün, öteki adlar
 
     def street(name, la, lo):
@@ -318,9 +350,13 @@ def write_places(pbf, out, country, extra=None, more=None, only=None):
         for group in groups.values(): street(name, *group[len(group) // 2])
     doors = {}
     for name, number, la, lo in houses: doors.setdefault((street(name, la, lo), number), (la, lo))
+    if not (lists and os.path.isdir(lists)): del houses  # milyonlarca olabilir
     seen = set()
     # Kent, ilçe, mahalle ve köy adları da aranır. Aynı adda çok yer olduğu için altında ili (mahallede en yakın ilçe de) yazar.
-    for level, name, la, lo, famous, also in areas:
+    # Komşu bölgenin yerleşimleri semt adı bulmaya yarar ama yazılmaz.
+    away = set(); near_by = own_area(np.array([a[2] for a in areas]), np.array([a[3] for a in areas])) if own_area and areas else [True] * len(areas)
+    for (level, name, la, lo, famous, also), here in zip(areas, near_by):
+        if not here: away.add(len(rows))
         seen.add((name, round(la, 3), round(lo, 3))); rows.append(('place', name, '|', '' if level == 0 else town.find(la, lo), la, lo, famous, also))
     known, gates = len(rows), {}
     flats = shapely.points([flat(*p) for p in parks]) if parks else np.array([])
@@ -336,27 +372,38 @@ def write_places(pbf, out, country, extra=None, more=None, only=None):
             if near or air == 'terminal': gates[len(rows)] = roads.front((la, lo), flats[shapely.dwithin(flats, shapely.Point(flat(la, lo)), 1500 / k)] if len(flats) else flats)
         rows.append((kind, name, address, hood.find(la, lo), la, lo, famous, also))
 
-    told, gone = {}, set()  # adresinde yazan kent; il sınırı bilinmiyorsa kullanılır
+    told, gone = {}, set(away)  # adresinde yazan kent; il sınırı bilinmiyorsa kullanılır
     if extra and os.path.exists(extra):
         # İşletmelerin çoğu OSM'de yok. Aynı yer iki kez çıkmasın diye önce haritadakiler tanıtılır.
         have = overture.Known(fold); [have.add(r[1], r[0], r[4], r[5], r[3], i, r[6]) for i, r in enumerate(rows) if r[0] != 'street']
         named.build(); town_doors = defaultdict(list)
-        for (s, number), spot in doors.items(): town_doors[plain(rows[s][1]), number.upper()].append(spot)
         def door(street, number, la, lo, reach):
             near = min(((math.hypot(a - la, (o - lo) * math.cos(math.radians(la))), (a, o)) for a, o in town_doors.get((street, number), ())), default=None)
             return near[1] if near and near[0] * 111195 < reach else None
         some = [(r[4], r[5]) for r in rows]; b = osmium.io.Reader(pbf).header().box()  # kesilmiş haritanın kenarından taşan yolların ucunda yol ağı yoktur
-        box = (b.bottom_left.lon, b.bottom_left.lat, b.top_right.lon, b.top_right.lat) if b.valid() else (min(p[1] for p in some), min(p[0] for p in some), max(p[1] for p in some), max(p[0] for p in some))
+        box = own_area.shape.bounds if own_area else (b.bottom_left.lon, b.bottom_left.lat, b.top_right.lon, b.top_right.lat) if b.valid() else (min(p[1] for p in some), min(p[0] for p in some), max(p[1] for p in some), max(p[0] for p in some))
         types = set(SHORT.values()) | set(SHORT) | {'sokak', 'yolu', 'mevkii', 'merkez', 'turkiye'} | {plain(a[1]) for a in areas}
-        spots = defaultdict(list); own = [i for i, r in enumerate(rows) if r[0] != 'street']; fresh, merged, models = overture.places(extra, box, named, have, door, fold, spoken, types, JUNK, say=lambda *a: print(*a, flush=True), more=more if more and os.path.exists(more) else None, regions=regions, rows=[(rows[i][0], rows[i][1], *rows[i][4:]) for i in own]); first = len(rows); gone = {own[i] for i in models}
+        spots = defaultdict(list); own = [i for i, r in enumerate(rows) if r[0] != 'street']; count = overture.Count(); chains = None
+        ready = overture.gather(extra, box, named, fold, spoken, types, JUNK, count, overture.near_countries(country), say, more if more and os.path.exists(more) else None, own_area); say('kaynaklar', dict(count)); wanted = {(c[0], c[2]) for c in ready[1] if c and c[2]}; street_of = lru_cache(1 << 18)(lambda s: plain(rows[s][1]))
+        for (s, number), spot in doors.items():
+            if (key := (street_of(s), number.upper())) in wanted: town_doors[key].append(spot)
+        hall = shapely.STRtree([m.buffer(40) for m in malls]) if malls else None; in_mall = lambda la, lo: hall is not None and len(hall.query(shapely.Point(flat(la, lo)), 'intersects')) > 0
+        def also_called(i, names, street_name='', number=''):
+            """Aynı yerin öteki kaynaktaki adı da aranır; adresi yoksa oradan alınır."""
+            kind, me, address, near, la, lo, famous, also = rows[i]; have_names = [n for n in also.split('|') if n]
+            for other in names:
+                if other and len(have_names) < 6 and re.sub(r'[^a-z0-9]', '', other) not in {re.sub(r'[^a-z0-9]', '', n) for n in (fold(me), *have_names)}: have_names.append(other)
+            rows[i] = (kind, me, f'{named.called[street_name]}|{number}' if street_name and address == '|' and kind != 'place' else address, near, la, lo, famous, '|'.join(have_names))
+        if lists and os.path.isdir(lists):
+            # Zincirlerin ve kurumların kendi listeleri, öteki kaynaklardan önce gelir.
+            have.next = len(rows); new, met, chains = listed.place(lists, box, named, regions, districts, spoken, overture.windows, types, fold, overture.Doors(named, spoken, types), houses, *ready, [a[1:4] for a in areas if a[0] < 2], have, say)
+            for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(dict.fromkeys([*also, *filter(None, [mall(name) if kind == 'shop' else ''])]))))
+            for ref, name, street_name, number, also in met: also_called(ref, [fold(name).strip(), *also], street_name, number)
+        fresh, merged, models = overture.places(extra, box, named, have, door, fold, spoken, types, JUNK, say=say, ready=ready, regions=regions, rows=[(rows[i][0], rows[i][1], *rows[i][4:]) for i in own], chains=chains, halls=in_mall); first = len(rows); gone = away | {own[i] for i in models}
         for kind, name, street_name, number, la, lo, level, locality in fresh:
             if level == 0 and re.match(r'\d', number): spots[street_name, number].append((la, lo))
             told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, mall(name) if kind == 'shop' else ''))
-        # Aynı yerin öteki kaynaktaki adı da aranır; adresi yoksa oradan alınır.
-        for ref, name, street_name, number in merged:
-            i = ref if ref >= 0 else first - 1 - ref; kind, own, address, near, la, lo, famous, also = rows[i]; names = [n for n in also.split('|') if n]; other = fold(name).strip().replace('|', ' ')
-            if len(names) < 6 and re.sub(r'[^a-z0-9]', '', other) not in {re.sub(r'[^a-z0-9]', '', n) for n in (fold(own), *names)}: names.append(other)
-            rows[i] = (kind, own, f'{named.called[street_name]}|{number}' if street_name and address == '|' and kind != 'place' else address, near, la, lo, famous, '|'.join(names))
+        for ref, name, street_name, number in merged: also_called(ref if ref >= 0 else first - 1 - ref, [fold(name).strip().replace('|', ' ')], street_name, number)
 
         # OSM'de olmayan kapı numaraları, o adresteki işletmelerden öğrenilir. Aynı numara iki ayrı yerdeyse hangisinin doğru olduğu bilinmez, alınmaz.
         learnt = 0
@@ -366,23 +413,24 @@ def write_places(pbf, out, country, extra=None, more=None, only=None):
                 if max(math.hypot(p[0] - la, (p[1] - lo) * math.cos(math.radians(la))) for p in mine) * 111195 > 120: continue
                 key = (street(named.called[street_name], la, lo), number.split('/')[0].lower())
                 if key not in doors: doors[key] = (la, lo); learnt += 1
-        print('işletmelerden öğrenilen kapı', learnt, flush=True)
+        say('işletmelerden öğrenilen kapı', learnt)
 
     # Her yer, karesinin ortasına göre tam sayıyla yazılır; kapı noktası da yazılan yere göredir.
     mine = [square(r[4], r[5]) for r in rows]
     def shift(sq, la, lo): m = middle(sq); return round((la - m[0]) * FINE), round((lo - m[1]) * FINE)
     def spot(sq, y, x): m = middle(sq); return m[0] + y / FINE, m[1] + x / FINE
-    keys = list(doors); gate = roads.gates([(rows[k[0]][1], *doors[k]) for k in keys])
-    some = [i for i in range(known, len(rows)) if rows[i][2][0] != '|' and i not in gates]; gates.update(zip(some, roads.gates([(rows[i][2].split('|')[0], *rows[i][4:6]) for i in some])))
+    keys = list(doors); gate = roads.gates((rows[k[0]][1], *doors[k]) for k in keys); say('kapı noktaları')
+    some = [i for i in range(known, len(rows)) if rows[i][2][0] != '|' and i not in gates]; gates.update(zip(some, roads.gates((rows[i][2].split('|')[0], *rows[i][4:6]) for i in some)))
     # Haritada bütün ülke olabilir: her yerin ili de yazılır. Ayrıntı "sokak|numara|semt|il" olur, adla aynı olan parça boş kalır. Numarası sokağın önüne yazılan ülkede numara "<" ile başlar.
-    at = np.array([r[4] for r in rows]), np.array([r[5] for r in rows]); region, details = regions.find(*at), []
+    at = np.array([r[4] for r in rows]), np.array([r[5] for r in rows]); upper, details = regions.find(*at), []
     # İlçe ekranda yazmaz ama aranır: "migros çiftlikköy". Sınırı bilinmiyorsa en yakın ilçe merkezi.
-    district = districts.find(*at) if districts else [''] * len(rows); within = [d or town.find(r[4], r[5]) for d, r in zip(district, rows)]
-    for i, ((kind, name, address, near, la, lo, *_), area) in enumerate(zip(rows, region)):
+    district = districts.find(*at); within = [d or town.find(r[4], r[5]) for d, r in zip(district, rows)]
+    for i, ((kind, name, address, near, la, lo, *_), area) in enumerate(zip(rows, upper)):
+        if not turkish and within[i] and within[i] not in (name, near): area, within[i] = within[i], area or within[i]
         area = area or told.get(i) or city.find(la, lo); street_name, number = address.split('|', 1)
         details.append(f"{street_name}|{mark if number or kind == 'street' else ''}{number}|{'' if near == name else near}|{'' if area in (name, near) else area}")
 
-    words = lru_cache(1 << 20)(lambda text: frozenset(re.findall(r'[^\W_]+', fold(text)))); squares = defaultdict(list); inside = lambda sq: not only or (only[0] <= middle(sq)[1] < only[2] and only[1] <= middle(sq)[0] < only[3])
+    words = lru_cache(1 << 20)(lambda text: frozenset(re.findall(r'[^\W_]+', fold(text)))); squares = defaultdict(list); inside = lambda sq: not only or own_area or (only[0] <= middle(sq)[1] < only[2] and only[1] <= middle(sq)[0] < only[3])
     for i, sq in enumerate(mine):
         if i not in gone and inside(sq): squares[sq].append(i)
     behind = defaultdict(list)
@@ -413,9 +461,9 @@ def write_places(pbf, out, country, extra=None, more=None, only=None):
                 CREATE TABLE word(term TEXT, told INTEGER, own INTEGER);
                 CREATE TABLE about(letters TEXT);''')
             db.executemany('INSERT INTO place VALUES(?,?,?,?,?,?,?,?,?,?)', lines); db.executemany('INSERT INTO house VALUES(?,?,?,?,?)', numbers); db.executemany('INSERT INTO word VALUES(?,?,?)', sorted((w, n, own[w]) for w, n in said.items() if n >= 100))
-            db.execute('INSERT INTO about VALUES(?)', (letters(lines),)); db.commit(); db.close(); size += pack(path, f'{out}/places/{sq}-{country}.gz'); os.remove(path); houses += len(numbers)
+            db.execute('INSERT INTO about VALUES(?)', (letters(lines),)); db.commit(); db.close(); size += pack(path, f'{out}/places/{sq}-{region}.gz'); os.remove(path); houses += len(numbers)
     # Haritası inmemiş ünlü yerler de aranabilsin. Yerleşimler towns.py'den gelir.
-    json.dump([(rows[i][0], rows[i][1], details[i], round(rows[i][4], 5), round(rows[i][5], 5), rows[i][6], rows[i][7] or None) for i in range(len(rows)) if i not in gone and inside(mine[i]) and rows[i][0] != 'place' and rows[i][6] >= FAMOUS], open(f'{out}/known/{country}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump([(rows[i][0], rows[i][1], details[i], round(rows[i][4], 5), round(rows[i][5], 5), rows[i][6], rows[i][7] or None) for i in range(len(rows)) if i not in gone and inside(mine[i]) and rows[i][0] != 'place' and rows[i][6] >= FAMOUS], open(f'{out}/known/{region}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     return {'squares': len(squares), 'bytes': size, 'places': len(rows) - len(ids) - len(gone), 'streets': len(ids), 'houses': houses}
 
 
@@ -423,9 +471,29 @@ def pack(src, dst):
     with open(src, 'rb') as f, open(dst, 'wb') as g: g.write(data := gzip.compress(f.read(), 9, mtime=0)); return len(data)
 
 
+MOST = int(os.environ.get('MOST', 450_000))  # bir seferde işlenen işletme kaydı; bu kadarı (ABD'de 2 milyon kapı numarasıyla) 6 GB bellek tutar
+
+
+def parts(path, region, extra):
+    """Büyük bölgenin parçaları."""
+    import duckdb; from regions import Area
+    spots = duckdb.connect().execute(f"SELECT lat, lon FROM '{extra}'").fetchnumpy(); boxes = Area(path, region).split(spots['lat'], spots['lon'], MOST)
+    return [f"{region}@{','.join(f'{v:g}' for v in b)}" for b in boxes] if len(boxes) > 1 else [region]
+
+
 def main():
-    country, pbf, out = sys.argv[1:4]; only = tuple(map(float, sys.argv[4].split(','))) if len(sys.argv) > 4 else None; beside = re.sub(r'\.osm\.pbf$', '', pbf)
-    print(country, write_places(pbf, out, country, beside + '.overture.parquet', beside + '.foursquare.parquet', only), flush=True)
+    country, pbf, out = sys.argv[1:4]; beside = re.sub(r'\.osm\.pbf$', '', pbf); only = region = None; extra, more = beside + '.overture.parquet', beside + '.foursquare.parquet'
+    if len(sys.argv) > 4:
+        if '.json.gz:' in sys.argv[4]:
+            from regions import Area; path, region = sys.argv[4].rsplit(':', 1)
+            if '@' not in region and os.path.exists(extra) and len(each := parts(path, region, extra)) > 1:
+                # Her parça ayrı süreçte kurulur; aynı anda belleğin yettiği kadarı.
+                room = os.sysconf('SC_PAGE_SIZE') * os.sysconf('SC_PHYS_PAGES') / 2 ** 30; print(region, len(each), 'parça', each, flush=True)
+                with ThreadPoolExecutor(max(1, min(int(room / 7.5), (os.cpu_count() or 2) // 2))) as pool: done = list(pool.map(lambda p: subprocess.run([sys.executable, '-I', os.path.abspath(__file__), *sys.argv[1:4], f'{path}:{p}']).returncode, each))
+                sys.exit(any(done))
+            only = Area(path, region); region = region.replace('@', '.').replace(',', '_')
+        else: only = tuple(map(float, sys.argv[4].split(',')))
+    print(country, write_places(pbf, out, country, extra, more, only, beside + '.lists', region), flush=True)
 
 
 if __name__ == '__main__': main()

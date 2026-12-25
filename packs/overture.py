@@ -1,6 +1,7 @@
 """OpenStreetMap'te olmayan işletmeleri Overture Maps'in açık "places" verisinden alır.
 
     python3 -I overture.py <dosya.parquet> <batı> <güney> <doğu> <kuzey>      veriyi indirir
+    python3 -I overture.py <dosya.parquet> <areas.json.gz>:<bölge>            bölgenin kutusundakileri indirir
 
 `places.py` bu dosyayı OSM çıkarımının yanında `<kimlik>.overture.parquet` adıyla bulursa pakete katar.
 Kaynaklar ve lisanslar: Meta, Microsoft ve ötekiler CDLA-Permissive-2.0, Foursquare Apache-2.0, AllThePlaces CC0 (docs.overturemaps.org/attribution).
@@ -8,7 +9,7 @@ Kaynaklar ve lisanslar: Meta, Microsoft ve ötekiler CDLA-Permissive-2.0, Foursq
 Gerekenler: pip install duckdb
 """
 import math, os, re, sys, unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 import numpy as np, shapely
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import foursquare
@@ -28,36 +29,36 @@ KINDS = {k: kind for kind, names in {
     'pharmacy': 'pharmacy_and_drug_store',
     'health': 'hospital dental_clinic outpatient_care_facility behavioral_or_mental_health_clinic diagnostics_imaging_or_lab_service health_care physical_medicine_and_rehabilitation medical_service specialized_health_care surgery emergency_department '
               'vision_or_eye_care_clinic complementary_and_alternative_medicine reproductive_perinatal_and_womens_care primary_care_or_general_clinic emergency_or_urgent_care_facility specialized_medical_facility pediatric_clinic urgent_care_clinic specialty_hospital',
-    'post': 'shipping_or_delivery_service', 'bank': 'atm bank_or_credit_union', 'laundry': 'laundry_service', 'library': 'library', 'parking': 'parking',
+    'post': 'shipping_or_delivery_service', 'bank': 'atm bank_or_credit_union', 'laundry': 'laundry_service', 'library': 'library', 'parking': 'parking parking_garage parking_lot',
     'school': 'elementary_school high_school middle_school preschool college_university campus_building place_of_learning education specialty_school educational_service educational_facility tutoring_service',
     'hotel': 'hotel lodging resort bed_and_breakfast inn private_lodging',
-    'sight': 'museum castle monument art_gallery zoo aquarium amusement_park lighthouse fort sculpture_statue amusement_attraction animal_attraction planetarium science_attraction waterfall memorial_site religious_landmark hot_springs',
-    'park': 'park garden national_park nature_reserve playground dog_park beach forest',
-    'sport': 'gym sport_or_fitness_facility fitness_studio stadium_arena swimming_pool sport_field sport_court skating_rink skate_park golf_course sports_and_recreation sport_or_recreation_club',
+    'sight': 'museum castle monument art_gallery zoo aquarium amusement_park lighthouse fort sculpture_statue amusement_attraction animal_attraction planetarium science_attraction waterfall memorial_site religious_landmark hot_springs public_fountain street_art',
+    'park': 'park garden national_park nature_reserve playground dog_park beach forest recreational_trail_or_path',
+    'sport': 'gym sport_or_fitness_facility fitness_studio stadium_arena swimming_pool sport_field sport_court skating_rink skate_park golf_course sports_and_recreation sport_or_recreation_club sport_league sports_complex',
     'transit': 'airport train_station public_transit_facility_or_service pier rail_facility_or_service ferry_service',
-    'shop': 'fashion_and_apparel_store electronics_store shopping shopping_mall auto_dealer vehicle_dealer vehicle_parts_store department_store sporting_goods_store second_hand_store specialty_store animal_and_pet_store toys_and_games_store office_supply_store '
+    'shop': 'kiosk fashion_and_apparel_store electronics_store shopping shopping_mall auto_dealer vehicle_dealer vehicle_parts_store department_store sporting_goods_store second_hand_store specialty_store animal_and_pet_store toys_and_games_store office_supply_store '
             'personal_care_and_beauty_store arts_crafts_and_hobby_store discount_store musical_instrument_and_pro_audio_store personal_or_beauty_service wellness_service automotive_service vehicle_service hardware_home_and_garden_store flowers_and_gifts_store books_music_and_video_store',
     'office': 'real_estate_service professional_service event_or_party_service home_service manufacturer travel_service building_or_construction_service corporate_or_business_office government_office financial_service b2b_service technical_service printing_service '
               'media_service attorney_or_law_firm design_service rental_service storage_facility supplier_or_distributor legal_service housing_or_property_service b2b_transportation_and_storage_service agricultural_service b2b_industrial_and_machine_service family_service '
               'b2b_office_and_professional_service b2b_energy_and_utility_service public_utility wholesaler research_institute b2b_science_and_technology_service electric_utility_provider environmental_or_ecological_service radio_station television_station embassy '
-              'water_utility_provider security_service government_department telecommunications_service industrial_facility_or_service recreational_equipment_rental food_service travel_and_transportation air_transport_facility_or_service animal_or_pet_service',
+              'water_utility_provider political_organization labor_union services_and_business ticket_office_or_booth school_district_office natural_gas_utility_provider security_service government_department telecommunications_service industrial_facility_or_service recreational_equipment_rental food_service travel_and_transportation air_transport_facility_or_service animal_or_pet_service',
     'place': 'muslim_place_of_worship christian_place_of_worship jewish_place_of_worship buddhist_place_of_worship hindu_place_of_worship place_of_worship religious_organization arts_and_entertainment social_or_community_service community_and_government public_plaza '
              'arcade music_venue condominium community_center senior_living_facility military_site military_base campground rv_park civic_organization police_station event_venue cultural_center movie_theater courthouse theatre_venue historic_site farm dance_club '
-             'nightlife_venue comedy_club marina fire_station jail_or_prison fairgrounds performing_arts_venue gaming_venue social_club casino arts_and_crafts_space youth_organization taxi_or_ride_share_service cemetery apartment food_bank rest_stop country_club festival_venue public_restroom',
+             'nightlife_venue comedy_club marina fire_station jail_or_prison fairgrounds performing_arts_venue gaming_venue social_club casino arts_and_crafts_space youth_organization taxi_or_ride_share_service cemetery apartment food_bank rest_stop country_club festival_venue public_restroom bridge makerspace civic_center',
 }.items() for k in names.split()}
 # İnce tür kabasından farklı bir yere gidiyorsa.
 FINE = {'hardware_store': 'hardware', 'building_supply_store': 'hardware', 'home_improvement_store': 'hardware', 'lighting_store': 'hardware', 'lumber_store': 'hardware', 'nursery_and_gardening_store': 'garden', 'florist': 'garden', 'bookstore': 'library', 'used_bookstore': 'library',
         'academic_bookstore': 'library', 'comic_books_store': 'library', 'veterinarian': 'health', 'emergency_pet_hospital': 'health', 'pet_groomer': 'shop', 'town_hall': 'place', 'tobacco_shop': 'shop', 'dry_cleaning': 'laundry', 'laundromat': 'laundry', 'currency_exchange': 'bank'}
 
 
-def download(path, box):
+def download(path, boxes):
     import duckdb
-    w, s, e, n = box; db = duckdb.connect()
+    db = duckdb.connect(); there = ' OR '.join(f'(bbox.xmin BETWEEN {w} AND {e} AND bbox.ymin BETWEEN {s} AND {n})' for w, s, e, n in boxes)
     db.execute("INSTALL httpfs; LOAD httpfs; SET s3_region='us-west-2'; SET memory_limit='5GB'; SET http_retries=6; SET http_timeout=60000")
     db.execute(f"""COPY (SELECT id, names.primary AS name, basic_category AS basic, taxonomy.primary AS cat, confidence, operating_status AS status, (bbox.xmin + bbox.xmax) / 2 AS lon, (bbox.ymin + bbox.ymax) / 2 AS lat,
           addresses[1].freeform AS address, addresses[1].locality AS locality, addresses[1].country AS country, brand.names.primary AS brand, list_distinct(list_transform(sources, lambda x: x.dataset)) AS sources
         FROM read_parquet('s3://overturemaps-us-west-2/release/{RELEASE}/theme=places/type=place/*')
-        WHERE bbox.xmin BETWEEN {w} AND {e} AND bbox.ymin BETWEEN {s} AND {n}) TO '{path}' (FORMAT parquet, COMPRESSION zstd)""")
+        WHERE {there}) TO '{path}' (FORMAT parquet, COMPRESSION zstd)""")
     print(db.execute(f"SELECT count(*) FROM '{path}'").fetchone()[0], 'yer')
 
 
@@ -65,17 +66,19 @@ def download(path, box):
 PHONE, POSTCODE, URL = re.compile(r'\d[\d ()-]{8,}\d'), re.compile(r',.*\b\d{5}\b|\b\d{5}\b.*,'), re.compile(r'https?://|www\.', re.I)
 TAIL = re.compile(r'\s+(?:[|•·]|::|//)\s*.*$')
 LOWER_TR = str.maketrans({'I': 'ı', 'İ': 'i'})
+FIRM = re.compile(r'\b(?:Llc|Pllc|Lp|Llp|Dds|Dmd|Gmbh)\b')  # şirket sicili her sözcüğün yalnız baş harfini büyük yazıyor
 SMALL = {'ve', 'ile', 'and', 'of', 'the', 'de', 'la', 'le', 'by', 'at', 'in', 'for'}
 ENGLISH = {'ice', 'in', 'inn', 'ink', 'island', 'it', 'is', 'international', 'interior', 'india', 'indian', 'italian', 'irish', 'iron', 'idea', 'icon', 'image', 'inside', 'i', 'iphone'}
 
 
-def tidy(name, turkish):
-    """Adı ekranda gösterilecek hale getirir; ad değilse (telefon, adres, süs) None."""
+def tidy(name, turkish, brands={}):
+    """Adı ekranda gösterilecek hale getirir; ad değilse (telefon, adres, süs) None. `brands`: harfi az markalar ("A101", "76"), sadeleştirilmiş yazılışından."""
     s = unicodedata.normalize('NFKC', name or '').replace('_', ' ')
     s = ''.join(c if unicodedata.category(c)[0] in 'LNPZ' or c in '+&°$€£|' or unicodedata.category(c) == 'Mn' else ' ' for c in s)
     s = re.sub(r'\s+', ' ', s).strip(' -–—|·•:;,._*/\\"\'“”')
     if len(s) > 34: s = TAIL.sub('', s).strip(' -–—|')
     letters = [c for c in s if c.isalpha()]
+    if len(letters) < 3 and (brand := brands.get(re.sub(r'[\W_]', '', s).lower())): return brand
     if len(letters) < 2 or len(s) > 64 or PHONE.search(s) or POSTCODE.search(s) or URL.search(s): return None
     # Haritanın dili Latin, Yunan ve Kiril harfli; yalnız başka alfabeyle yazılmış ad aranamaz.
     if sum(unicodedata.name(c, '').split(' ')[0] in ('LATIN', 'GREEK', 'CYRILLIC') for c in letters) * 2 < len(letters): return None
@@ -85,7 +88,7 @@ def tidy(name, turkish):
         s = ' '.join(w if len(w) < 3 or any(ch.isdigit() for ch in w) or '.' in w[:-1] else w[0] + low(w[1:]) for w in words)
     elif s.lower() == s and '.' not in s:  # "hidden back": özensiz yazılmış, adın baş harfleri büyük gösterilir
         s = ' '.join(w if i and w in SMALL else ('İ' if turkish and w[0] == 'i' and w not in ENGLISH else w[0].upper()) + w[1:] for i, w in enumerate(words))
-    return s
+    return FIRM.sub(lambda m: {'llc': 'LLC', 'pllc': 'PLLC', 'lp': 'LP', 'llp': 'LLP', 'dds': 'DDS', 'dmd': 'DMD', 'gmbh': 'GmbH'}[m[0].lower()], s)
 
 
 # ---------------------------------------------------------------- adresler
@@ -274,22 +277,39 @@ class Count(defaultdict):
 metres = lambda p, q: math.hypot(p[0] - q[0], (p[1] - q[1]) * math.cos(math.radians(p[0]))) * 111195
 
 
-def gather(path, bounds, roads, fold, words, types, junk, count, countries=None, say=lambda *_: None, more=None):
+# Bölgenin dosyasında adresi geçebilecek ülkeler; başka ülke yazan kayıt yanlış yere atılmıştır.
+def near_countries(country):
+    from regions import ALLIES
+    return {country.upper(), *ALLIES.get(country, '').split()}
+
+
+def gather(path, bounds, roads, fold, words, types, junk, count, countries=None, say=lambda *_: None, more=None, own=None):
     """Adı ve türü işe yarayan kayıtlar ve adreslerinin yol ağıyla karşılaştırması: [(tür, ad, adres, enlem, boylam, güven, kent, aynı noktadaki yer sayısı, ülke, Foursquare'den mi)], [Doors.check sonucu]."""
     ready, stack, names, some = [], defaultdict(list), Known(fold), []
-    raw = read(path, bounds); count['alınan'] = len(raw)
+    raw = read(path, bounds)
+    if own and raw: raw = [r for r, k in zip(raw, own(np.array([r[4] for r in raw]), np.array([r[5] for r in raw]))) if k]  # bölgenin kendi yerleri
+    count['alınan'] = len(raw)
+    told = Counter(r[9] for r in raw if r[9]); brands = {re.sub(r'[\W_]', '', b).lower(): b for b, n in told.items() if n >= 10 and 0 < sum(c.isalpha() for c in b) < 3 and any(c.isdigit() for c in b)}
     for name, basic, cat, sure, la, lo, address, town, country, brand, sources in raw:
         stack[round(la, 5), round(lo, 5)].append(name)
         if countries and country and country not in countries: count['başka ülke'] += 1; continue
-        if set(sources) <= {'Overture', 'Overture-signals', 'BrightQuery'}: count['şirket sicili'] += 1; continue  # tabelası olmayan tüzel kişiler
-        kind = FINE.get(cat) or KINDS.get(basic) or (None if basic or sure < .8 else 'place')
+        # Yalnız şirket sicilinden gelen kaydın çoğu tabelasız bir tüzel kişidir. Güveni yüksek olanı ise Meta'nınki kadar gerçek: OSM'deki lokanta, otel ve eczanelerle karşılaştırıldı (Berlin %51'e %51, Paris %55'e %55, Utrecht %65'e %69).
+        if set(sources) <= {'Overture', 'Overture-signals', 'BrightQuery'}:
+            if sure < .8: count['şirket sicili'] += 1; continue
+            sure = .6
+        kind, vague = FINE.get(cat) or KINDS.get(basic), False
+        if not kind and not basic and sure >= OPEN: kind, vague = foursquare.guess(name, fold), sure < .8  # türü yazmıyor: adresi haritada doğrulanırsa alınır (bkz. places)
         if not kind: count['tür dışı'] += 1; continue
         # Zincirlerin listesinde ad şubenin yeridir ("Yeni Köyiçi Dalyan"); aranan, markadır.
         if brand and 'AllThePlaces' in sources and fold(brand) not in fold(name): name = brand
-        some.append((kind, name, address, la, lo, sure, town, country, basic == 'atm', False))
+        some.append((kind, name, address, la, lo, sure, town, country, basic == 'atm', 'türsüz' if vague else False))
     if more:
-        extra = foursquare.read(more, bounds, fold); count["Foursquare'den"] = len(extra)
-        for kind, name, address, la, lo, sure, town, country in extra: stack[round(la, 5), round(lo, 5)].append(name); some.append((kind, name, address, la, lo, sure, town, country, False, True))
+        extra = foursquare.read(more, bounds, fold)
+        if own and extra: extra = [r for r, k in zip(extra, own(np.array([r[3] for r in extra]), np.array([r[4] for r in extra]))) if k]
+        count["Foursquare'den"] = len(extra)
+        for kind, name, address, la, lo, sure, town, country in extra:
+            if countries and country and country not in countries: count['başka ülke'] += 1; continue
+            stack[round(la, 5), round(lo, 5)].append(name); some.append((kind, name, address, la, lo, sure, town, country, False, True))
     def crowd(at):
         """Aynı noktadaki ayrı yerlerin sayısı; bir yerin iki kaydı bir sayılır."""
         here = stack[at]
@@ -300,7 +320,7 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
             here = stack[at] = 1 if len(here) == 1 else len(cores)
         return here
     for kind, name, address, la, lo, sure, town, country, atm, loose in some:
-        name = tidy(name, country == 'TR')
+        name = tidy(name, country == 'TR', brands)
         if not name or junk.fullmatch(fold(name)): count['ad değil'] += 1; continue
         if atm and 'atm' not in fold(name): name += ' ATM'
         ready.append((kind, name, address, la, lo, sure, town or '', crowd((round(la, 5), round(lo, 5))), country, loose))
@@ -314,20 +334,29 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
     return ready, checks
 
 
-def places(path, bounds, roads, known, doors, fold, words, types, junk, countries=None, say=lambda *_: None, trace=None, ready=None, more=None, regions=None, rows=()):
+def places(path, bounds, roads, known, doors, fold, words, types, junk, countries=None, say=lambda *_: None, trace=None, ready=None, more=None, regions=None, rows=(), chains=None, halls=None):
     """(OSM'de olmayan yerler: [(tür, ad, sokak, numara, enlem, boylam, ün, kent)], zaten olanlara eklenecekler: [(satır, ad, sokak, numara)], `rows` içinde çıkarılması gereken maketler).
-    `regions` ve `rows` verilirse yanlış yere atılmış ünlü adlar da ayıklanır (bkz. strays). `doors(sokak, numara, enlem, boylam, metre)`: o kadar yakındaki OSM kapısının yeri ya da None. `known`: haritadaki yerler (Known); buradan eklenenlerin satırı -1, -2 … olur."""
+    `regions` ve `rows` verilirse yanlış yere atılmış ünlü adlar da ayıklanır (bkz. strays). `doors(sokak, numara, enlem, boylam, metre)`: o kadar yakındaki OSM kapısının yeri ya da None. `known`: haritadaki yerler (Known); buradan eklenenlerin satırı -1, -2 … olur.
+    `chains`: şube listesi elimizde olan zincirler (bkz. listed.Chains). `halls(enlem, boylam)`: nokta bir alışveriş merkezinin içinde mi."""
     count = Count(trace); ready, checks = ready or gather(path, bounds, roads, fold, words, types, junk, count, countries, say, more); out, merged, mates = [], [], defaultdict(list)
     for (_, _, _, la, lo, *_), c in zip(ready, checks):
         if c and c[2] and c[1] <= 60: mates[c[0], c[2]].append((la, lo))
     lost, models = strays(ready, rows, fold, regions) if regions else ({}, set())
     # Buradaki sınırlar, ülkede tek olan 27 bin adı OSM'deki yeriyle karşılaştırarak seçildi (Aralık 2026, Türkiye).
-    for i, ((kind, name, address, la, lo, sure, town, stacked, _, loose), c) in enumerate(zip(ready, checks)):
+    for i, ((kind, name, address, la, lo, sure, town, stacked, country, loose), c) in enumerate(zip(ready, checks)):
         if i in lost: count.note(f'yanlış yerde: {lost[i]}', name, address, (la, lo)); continue
+        # Zincirin kendi listesi elimizdeyse şubenin yeri de adresi de oradan gelir; o listede olmayan şube kapanmış ya da yanlış yere atılmıştır.
+        mark = chains and chains.of(name, kind)
+        if mark and chains.twin(*mark, la, lo): count.note('listede var', name, address, (la, lo)); continue
         street, number, level = '', '', 0 if sure >= SURE else -1 if sure >= OPEN else CLOSED; near = c is not None and c[1] <= 150
-        # Kent ortasına toplu atılmış iğneler: aynı noktada üç ayrı yer varsa onda dokuzu 200 metreden çok yanlış; iki yer varsa ve adres noktayı doğrulamıyorsa yarısı.
-        if stacked > 2 or (stacked == 2 and not near): count.note('yığılmış iğne', name, address, (la, lo), stacked); continue
-        if stacked == 2: level = min(level, -1)
+        if mark and chains.complete(*mark): level = CLOSED
+        if loose == 'türsüz' and not near: count.note('türü ve yeri belirsiz', name, address, (la, lo)); continue
+        if stacked > 1 and not (halls and halls(la, lo)):  # alışveriş merkezindeki dükkânların iğnesi aynı noktada olabilir
+            # Kent ortasına toplu atılmış iğneler. Türkiye'de aynı noktada üç ayrı yer varsa onda dokuzu 200 metreden çok yanlış, iki yer varsa ve adres noktayı doğrulamıyorsa yarısı;
+            # Avrupa'da ve ABD'de ise adresi doğrulanan yığının %8'i, adressizin %10-20'si yanlış (12 kentte OSM'deki yeriyle karşılaştırıldı).
+            sound = near if country != 'TR' or stacked == 2 else near and c[2] and c[1] <= 60 and any(5 < metres((la, lo), p) < 60 for p in mates[c[0], c[2]])
+            if not sound and (country == 'TR' or c or stacked > 4): count.note('yığılmış iğne', name, address, (la, lo), stacked); continue
+            level = min(level, -1)
         if c:
             street, far, number = c; house = doors(street, number, la, lo, 150) if number and far <= 60 else None
             # Sokağında duran iğne, haritadaki kapısı biraz ötedeyse oraya konur. Daha uzaktaki kapı iğneden güvenilir değildir; komşular iğneyi doğruluyorsa da iğne kalır.
@@ -343,4 +372,6 @@ def places(path, bounds, roads, known, doors, fold, words, types, junk, countrie
     say(dict(count), 'maket', len(models)); return out, merged, models
 
 
-if __name__ == '__main__': download(sys.argv[1], [float(v) for v in sys.argv[2:6]])
+if __name__ == '__main__':
+    from regions import boxes
+    download(sys.argv[1], boxes(sys.argv[2:]))

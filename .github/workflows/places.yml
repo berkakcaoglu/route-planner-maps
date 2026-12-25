@@ -1,0 +1,29 @@
+name: 3 · build place lists
+on:
+  workflow_dispatch:
+    inputs:
+      day: { description: 'Geofabrik day, e.g. 261224', required: true }
+      only: { description: 'region ids (empty: all)', default: '' }
+      most: { description: 'most raw MB per job', default: '600' }
+permissions: { contents: write }
+env: { GH_TOKEN: '${{ github.token }}', DAY: '${{ inputs.day }}', ONLY: '${{ inputs.only }}', MOST: '${{ inputs.most }}' }
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs: { jobs: '${{ steps.list.outputs.jobs }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        run: echo "jobs=$(python3 -I packs/regions.py jobs regions.json "$MOST" $ONLY)" >> "$GITHUB_OUTPUT"
+  places:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, max-parallel: 8, matrix: { regions: '${{ fromJson(needs.list.outputs.jobs) }}' } }
+    env: { REGIONS: '${{ matrix.regions }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.14' }
+      - run: pip install -q -r requirements.txt
+      - run: bash packs/place.sh "$DAY" $REGIONS

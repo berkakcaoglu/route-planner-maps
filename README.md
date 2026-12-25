@@ -16,3 +16,16 @@ The files are attached to the [releases](../../releases). An app reads `world.js
 | Places | [Foursquare OS Places](https://docs.foursquare.com/data-products/docs/open-source-places-license) © Foursquare Labs, Inc. | Apache 2.0 |
 
 The road tiles are built with [Valhalla](https://github.com/valhalla/valhalla). The data files in the releases are databases derived from OpenStreetMap and are available under the ODbL 1.0.
+
+Branches of shops and banks in Türkiye come from [All the Places](https://www.alltheplaces.xyz) (CC0 1.0).
+
+## How the files are made
+
+Four GitHub Actions workflows, run in this order with the same Geofabrik day:
+
+1. `cut` keeps only the roads of each region (release `cut-<day>`)
+2. `roads` builds the routing tiles in blocks of 4 degrees
+3. `places` builds the place, street and house number lists of each region
+4. `join` checks that neighbouring blocks fit together, writes the index and publishes `maps-<day>`
+
+`areas.json.gz` gives every region its own area, so each place comes from exactly one region. The scripts are in `packs/`; their comments are in Turkish.

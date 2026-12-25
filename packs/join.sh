@@ -1,0 +1,21 @@
+#!/bin/bash
+# join.sh <gün>   Bütün parçalar hazırsa birleştirir: karoların sınırları karşılaştırılır, dizin yazılır, sürüm "son sürüm" olur.
+set -euo pipefail
+day=$1; base=https://github.com/$GITHUB_REPOSITORY/releases/download/maps-$day/; mkdir -p parts cuts site
+gh release download "parts-$day" --pattern '*.json' --dir parts; gh release download "cut-$day" --pattern 'cut-*.json' --dir cuts
+missing=0
+for id in $(python3 -I packs/regions.py ids regions.json america) $(python3 -I packs/regions.py ids regions.json europe); do [ -f "parts/p-$id.json" ] || { echo "yeri eksik bölge: $id"; missing=1; }; [ -f "cuts/cut-$id.json" ] || { echo "yolu kesilmemiş bölge: $id"; missing=1; }; done
+for block in ${BLOCKS:-}; do [ -f "parts/$block.json" ] || { echo "eksik yol parçası: $block"; missing=1; }; done
+(( missing == 0 )) || [ "${PARTIAL:-}" = yes ] || exit 1
+python3 -I packs/roads.py seams parts/seams-*.json
+files=(); for f in parts/*.json; do case $(basename "$f") in seams-*|known-*) ;; *) files+=("$f");; esac; done
+python3 -I packs/world.py join site "20${day:0:2}-${day:2:2}-${day:4:2}" "$base" "${files[@]}"
+# Dizinde adı geçen her dosya gerçekten yüklenmiş ve boyu tutuyor mu?
+gh release view "maps-$day" --json assets --jq '.assets[] | "\(.name) \(.size)"' > assets.txt
+python3 -I - <<'PY'
+import gzip, json, sys
+there = dict(l.split() for l in open('assets.txt')); wrong = [f['name'] for f in json.load(gzip.open('site/index.json.gz'))['files'] if int(there.get(f['name'], -1)) != sum(f['sizes'])]
+print('yüklenmemiş ya da boyu tutmayan dosya:', wrong or 'yok'); sys.exit(bool(wrong))
+PY
+gh release upload "maps-$day" site/index.json.gz site/world.json --clobber
+if [ "${PARTIAL:-}" != yes ]; then gh release edit "maps-$day" --prerelease=false --latest; fi
