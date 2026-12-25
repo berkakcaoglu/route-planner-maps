@@ -150,6 +150,7 @@ FILLER = {'cafe', 'kafe', 'coffee', 'kahve', 'restaurant', 'restoran', 'lokantas
 
 
 INSTITUTION = {'health', 'school', 'transit', 'sight', 'park', 'library'}
+MOSQUE = {'camii', 'cami', 'mescidi', 'mescit'}
 # Adın ya da türün söylediği iş: "Fatih Otel" ile "Fatih Eczanesi"nin ayırt edici sözcüğü aynıdır ama ikisi ayrı yerdir.
 TRADE = {w: t for t, names in dict(eat='cafe kafe coffee kahve restaurant restoran lokantasi bar pub bistro roastery kebap pide firin pastanesi', shop='market marketi magazasi shop store', stay='hotel otel oteli motel pansiyon', drugs='eczanesi eczane pharmacy', cash='atm',
                                    hair='kuafor kuaforu berber', faith='cami camii mescidi church', learn='okulu ilkokulu ortaokulu lisesi anaokulu school').items() for w in names.split()}
@@ -158,7 +159,7 @@ WORK = dict(food='eat', coffee='eat', groceries='shop', shop='shop', hardware='s
 
 class Known:
     """Haritada zaten olan yerler. Aynı ad, bir iki sözcük fark etse de yakındaysa aynı yerdir. `ref`: yerin satırı; aynı yer yeniden gelirse öteki adı ve adresi ona eklenir."""
-    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous, self.holy = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
 
     def shape(self, name, town=''):
         """(bitişik yazılışı, ayırt edici sözcükler): "Hidden Back Coffee Yalova" → {hidden, back}."""
@@ -170,6 +171,7 @@ class Known:
         for key in {tight, ''.join(sorted(core))}: self.same[at, key].append(me)
         for w in core: self.word[at, w].append(me)
         if core: self.first[at, min(core)].append(me)
+        if MOSQUE & set(re.findall(r'[^\W_]+', self.fold(name))): self.holy[at].append(me)
         if ref is not None and ref >= 0:  # haritadaki yer: herkesin bildiği yer ülkede, kurum ise kentinde o adla tektir
             if fame > 1 and len(tight) > 6: self.famous[tight].append((me, 120000))
             elif kind in INSTITUTION and len(tight) > 11: self.famous[tight].append((me, 15000))
@@ -199,6 +201,10 @@ class Known:
             for w in core:
                 for e in self.first.get((at, w), ()):
                     if e[0] <= core and part(e[0], e): return e
+        # Bir binada iki cami olmaz: listedeki adı haritadakinden farklıysa ("Merkez Camii", "Akharem Camii") öteki adıdır.
+        if loose and MOSQUE & set(re.findall(r'[^\W_]+', self.fold(name))):
+            around_me = [(math.hypot(e[2] - la, (e[3] - lo) * k) * 111195, n, e) for n, at in enumerate(around) for e in self.holy.get(at, ())]
+            if around_me and min(around_me, key=lambda x: x[:2])[0] < 60: return min(around_me, key=lambda x: x[:2])[2]
         # Aynı adlı uzak iğnesi başka bir yer değildir: 20 km ötedeki "Galata Kulesi", kentin öbür ucundaki "Sinop Devlet Hastanesi".
         for e, reach in self.famous.get(tight, ()):
             if near(e, reach) and (e[1] == kind or kind in ('place', 'sight', 'transit', 'park', 'office') or len(tight) > 11): return e

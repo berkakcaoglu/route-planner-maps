@@ -19,6 +19,8 @@ The road tiles are built with [Valhalla](https://github.com/valhalla/valhalla). 
 
 Branches of shops and banks in Türkiye come from [All the Places](https://www.alltheplaces.xyz) (CC0 1.0).
 
+Public places in Bursa, Türkiye (`lists/tr/`) come from the open data portals of [Bursa Metropolitan Municipality](https://acikyesil.bursa.bel.tr) (mosques, markets, museums, culture centres; Ulusal Akıllı Şehir Açık Veri Platformu licence) and [Nilüfer Municipality](https://acikveri.nilufer.bel.tr) (parks, sports and social centres; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names shortened and addresses placed on the map), and from the service point pages of [BUSKİ](https://www.buski.gov.tr) and [BURFAŞ](https://www.burfas.com.tr). Each row names its source.
+
 ## How the files are made
 
 Four GitHub Actions workflows, run in this order with the same Geofabrik day:
