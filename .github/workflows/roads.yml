@@ -5,7 +5,7 @@ on:
     inputs:
       day: { description: 'the day used in step 1', required: true }
       continent: { description: 'america or europe', required: true, type: choice, options: [europe, america] }
-      limit: { description: 'most way nodes per block, margins included', default: '1.2e8' }
+      limit: { description: 'most way nodes per block, margins included', default: '3.5e8' }
       only: { description: 'block names (empty: all)', default: '' }
 permissions: { contents: write }
 env: { GH_TOKEN: '${{ github.token }}', DAY: '${{ inputs.day }}', CONTINENT: '${{ inputs.continent }}', LIMIT: '${{ inputs.limit }}', ONLY: '${{ inputs.only }}' }
@@ -29,7 +29,7 @@ jobs:
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 355
-    strategy: { fail-fast: false, max-parallel: 10, matrix: { block: '${{ fromJson(needs.plan.outputs.blocks) }}' } }
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { block: '${{ fromJson(needs.plan.outputs.blocks) }}' } }
     name: ${{ matrix.block.name }}
     env: { NAME: '${{ matrix.block.name }}', BOX: '${{ matrix.block.box }}', CUTS: '${{ matrix.block.cuts }}' }
     steps:

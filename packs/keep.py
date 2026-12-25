@@ -6,7 +6,7 @@ Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyas
 """
 import json, re, subprocess, sys, tempfile
 
-LIMIT = '1.2e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
+LIMIT = '3.5e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
 TRIES = 30  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir
 LIVE = {'queued', 'in_progress', 'waiting', 'requested', 'pending'}
 

@@ -5,9 +5,10 @@
     python3 -I roads.py build <çıktı> <batı,güney,doğu,kuzey> <sınırlar.osm.pbf> <kesik.osm.pbf> …
     python3 -I roads.py export <çıktı> <kutu> <hazır karo klasörü>
 
-Kutu 4 derecelik karolara oturur; yalnız içindeki karolar yazılır. Kesikler, kutunun her yanından bir karo (4 derece) taşan alanı kaplamalıdır:
-karolar birbirine düğüm numarasıyla bağlıdır, komşusu eksik verilerle kurulan karo öteki parçadaki eşine uymaz. Böyle kesildiğinde ayrı ayrı kurulan bölgeler
-tek seferde kurulanla aynı çıkar (Aralık 2026: 237 karoda ölçüldü); yine de her parça, komşu karoların düğüm izini de yazar ve hepsi bitince karşılaştırılır (`seams`).
+Kutu 4 derecelik karolara oturur; yalnız içindeki karolar yazılır. Kesikler, kutunun her yanından bir karo ve biraz fazlası (4 + 1 derece) taşan alanı kaplamalıdır:
+karolar birbirine düğüm numarasıyla bağlıdır, komşusu eksik verilerle kurulan karo öteki parçadaki eşine uymaz. Pay tam 4 dereceyken otoyol karolarının üçte biri birkaç
+düğüm kayıyordu: karonun dış kenarında yarım kalan bağlantı yolu ve vapur iskelesi, çevresindeki yolların sınıfını değiştirir. Her parça, komşu karoların düğüm izini de
+yazar; hepsi bitince karşılaştırılır (`seams`).
 Bir kıta aynı günün verisinden kurulur; ayrı günlerin karoları karıştırılmaz.
 
 Çıktı: <klasör>/roads/<düzey>/<numara>.gz   düzey 0: 4 derece, otoyollar; 1: 1 derece, ana yollar; 2: 0,25 derece, sokaklar
@@ -22,6 +23,7 @@ from concurrent.futures import ProcessPoolExecutor
 BIN = os.path.dirname(sys.executable)
 ENV = {**os.environ, 'PATH': BIN + os.pathsep + os.environ.get('PATH', '')}  # araçlar birbirini PATH üzerinden arıyor
 SIZE = (4, 1, .25)
+RIM, NORTH = 1, 2.5  # komşu karonun da dışına taşan pay, derece; boylamların sıklaştığı kuzeyde doğu ve batıya
 CORES = os.cpu_count() if os.environ.get('CI') else max(2, os.cpu_count() - 4)
 START = time.time()
 
@@ -29,6 +31,12 @@ START = time.time()
 def say(*a): print(f'[{time.time() - START:6.0f} sn]', *a, flush=True)
 def is_road(t): return 'highway' in t or t.get('route') in ('ferry', 'shuttle_train') or t.get('man_made') == 'pier'
 def is_rule(t): return t.get('type', '').startswith(('restriction', 'connectivity')) or (t.get('type') == 'route' and t.get('route') in ('road', 'bicycle', 'mtb'))
+
+
+def wide(box):
+    """Kutu, çevresindeki 4 derecelik karolar ve onların kenarında yolların yarım kalmaması için biraz fazlası."""
+    w, s, e, n = box; side = SIZE[0] + (NORTH if n > 56 else RIM); up = SIZE[0] + RIM
+    return max(-180, w - side), max(-90, s - up), min(180, e + side), min(90, n + up)
 
 
 def trim(src, out, box=None):
@@ -75,20 +83,20 @@ def plan(limit, files):
         for part in min(cuts, key=cost): yield from split(*part)
     blocks = []
     for a, b, c, d, own, whole in split(0, 0, 90, 45):
-        box = a * 4 - 180, b * 4 - 90, c * 4 - 180, d * 4 - 90; near = set()
+        box = a * 4 - 180, b * 4 - 90, c * 4 - 180, d * 4 - 90; near = set(); w, s, e, n = wide(box)
         for (x, y), names in whose.items():
-            if box[0] - 5 <= x < box[2] + 5 and box[1] - 5 <= y < box[3] + 5: near |= names
+            if w - 1 <= x < e + 1 and s - 1 <= y < n + 1: near |= names
         blocks.append({'name': f"{'w' if box[0] < 0 else 'e'}{abs(box[0])}{'s' if box[1] < 0 else 'n'}{abs(box[1])}", 'box': ','.join(map(str, box)), 'own': own, 'load': whole, 'cuts': sorted(near)})
     return sorted(blocks, key=lambda b: -b['load'])
 
 
 def gather(files, box, work):
     """Kutunun ve kenar payının yolları tek dosyada."""
-    wide = box[0] - SIZE[0], box[1] - SIZE[0], box[2] + SIZE[0], box[3] + SIZE[0]; cuts, whole, tool = [], f'{work}/all.osm.pbf', shutil.which('osmium')
+    area = wide(box); cuts, whole, tool = [], f'{work}/all.osm.pbf', shutil.which('osmium')
     for i, f in enumerate(files):
         cuts.append(f'{work}/{i}.osm.pbf')
-        if tool: subprocess.run([tool, 'extract', '--strategy', 'complete_ways', '--bbox', ','.join(map(str, wide)), '--overwrite', '-o', cuts[-1], f], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        else: trim(f, cuts[-1], wide)
+        if tool: subprocess.run([tool, 'extract', '--strategy', 'complete_ways', '--bbox', ','.join(map(str, area)), '--overwrite', '-o', cuts[-1], f], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        else: trim(f, cuts[-1], area)
         if os.environ.get('CI'): os.remove(f)  # disk dar
     if len(cuts) == 1: return cuts[0]
     # Komşu bölgelerin dosyaları sınırda üst üste biner; aynı yol iki kez girmesin.
