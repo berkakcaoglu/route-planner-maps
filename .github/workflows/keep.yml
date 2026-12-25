@@ -1,0 +1,14 @@
+name: 0 · keep going until every map is there
+on:
+  schedule: [{ cron: '11,41 * * * *' }]
+  workflow_dispatch:
+permissions: { contents: write, actions: write }
+concurrency: keep
+env: { GH_TOKEN: '${{ github.token }}', PYTHONUNBUFFERED: '1' }
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -I packs/keep.py "$(cat day.txt)"

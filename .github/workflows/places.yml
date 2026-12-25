@@ -1,4 +1,5 @@
 name: 3 · build place lists
+run-name: "places ${{ inputs.only && '(some regions)' || '(all regions)' }}"
 on:
   workflow_dispatch:
     inputs:

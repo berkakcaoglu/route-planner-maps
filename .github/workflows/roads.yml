@@ -1,4 +1,5 @@
 name: 2 · build road tiles
+run-name: "roads of ${{ inputs.continent }}"
 on:
   workflow_dispatch:
     inputs:

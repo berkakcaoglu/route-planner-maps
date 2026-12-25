@@ -1,4 +1,5 @@
 name: 4 · join and publish
+run-name: "join ${{ inputs.partial == 'yes' && '(partial index)' || '(whole)' }}"
 on:
   workflow_dispatch:
     inputs:
