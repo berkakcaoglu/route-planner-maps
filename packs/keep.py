@@ -4,10 +4,10 @@
 
 Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyasını silmek yeter: w8n38.json ya da p-turkey.json.
 """
-import json, os, subprocess, sys, tempfile
+import json, re, subprocess, sys, tempfile
 
 LIMIT = '1.2e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
-TRIES = 14  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir
+TRIES = 30  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir
 LIVE = {'queued', 'in_progress', 'waiting', 'requested', 'pending'}
 
 
@@ -25,8 +25,23 @@ def blocks(day, continent, folder):
 def main(day):
     parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); gh('release', 'download', f'cut-{day}', '--pattern', 'cut-*.json', '--dir', folder)
     runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
-    busy = lambda flow, word='': any(r['status'] in LIVE and (word in r['displayTitle'] or r['displayTitle'] == r['workflowName']) for r in mine(flow))
     whole, left, stuck = [], 0, False
+
+    def idle(flow, lacking):
+        """Eksiklerden, kimsenin üstünde olmadığı parçalar. Süren bir çalışma varken yalnız hata verdiği görülenler: uzun iş adları kısaltılır, içindekilerin hepsi okunamaz."""
+        if not lacking: return []
+        live, failed, going = set(), set(), False
+        for r in mine(flow)[:12]:
+            jobs = [j for j in json.loads(gh('run', 'view', str(r['databaseId']), '--json', 'jobs'))['jobs'] if j['name'] not in ('plan', 'list')]
+            if r['status'] in LIVE:
+                if not jobs: return []
+                going = True
+            for j in jobs:
+                names = set(re.sub(r'^places \((.*)\)$', r'\1', j['name']).split())
+                if j['status'] != 'completed': live |= names
+                elif j['conclusion'] != 'success': failed |= names
+        there = assets(f'parts-{day}')  # biz bakarken bitmiş olabilir
+        return [n for n in lacking if n not in live and (n in failed or not going) and f"{'p-' if flow == '3' else ''}{n}.json" not in there]
 
     def start(file, flow, lacking, **inputs):
         nonlocal stuck
@@ -35,10 +50,12 @@ def main(day):
 
     for continent in ('europe', 'america'):
         names = blocks(day, continent, folder); whole += names; lacking = [n for n in names if f'{n}.json' not in parts]; left += len(lacking); print(f'{continent}: yol {len(names) - len(lacking)}/{len(names)}, eksik {" ".join(lacking)}')
-        if lacking and not busy('2', continent): start('roads.yml', '2', lacking, continent=continent)
+        again = idle('2', lacking)
+        if again: start('roads.yml', '2', again, continent=continent)
     regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]; lacking = [i for i in regions if f'p-{i}.json' not in parts]; left += len(lacking); print(f'yer {len(regions) - len(lacking)}/{len(regions)}, eksik {" ".join(lacking)}')
-    if lacking and not busy('3'): start('places.yml', '3', lacking)
-    if not left and not busy('4'):
+    again = idle('3', lacking)
+    if again: start('places.yml', '3', again)
+    if not left and not any(r['status'] in LIVE for r in mine('4')):
         done = [r for r in mine('4') if r['conclusion'] == 'success' and 'whole' in r['displayTitle']]
         if done: print('hepsi yayımlandı'); gh('workflow', 'disable', 'keep.yml')
         else: gh('workflow', 'run', 'join.yml', '-f', f'day={day}', '-f', f'blocks={" ".join(whole)}'); print('  birleştirme açıldı')
