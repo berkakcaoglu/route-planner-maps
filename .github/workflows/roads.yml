@@ -1,0 +1,39 @@
+name: 2 · build road tiles
+on:
+  workflow_dispatch:
+    inputs:
+      day: { description: 'the day used in step 1', required: true }
+      continent: { description: 'america or europe', required: true, type: choice, options: [europe, america] }
+      limit: { description: 'most way nodes per block, margins included', default: '1.2e8' }
+      only: { description: 'block names (empty: all)', default: '' }
+permissions: { contents: write }
+env: { GH_TOKEN: '${{ github.token }}', DAY: '${{ inputs.day }}', CONTINENT: '${{ inputs.continent }}', LIMIT: '${{ inputs.limit }}', ONLY: '${{ inputs.only }}' }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { blocks: '${{ steps.plan.outputs.blocks }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - id: plan
+        run: |
+          gh release download "cut-$DAY" --pattern 'cut-*.json' --dir cuts; files=()
+          for id in $(python3 -I packs/regions.py ids regions.json "$CONTINENT"); do files+=("cuts/cut-$id.json"); done
+          python3 -I packs/roads.py plan "$LIMIT" "${files[@]}" > plan.json
+          python3 -I -c "
+          import json, os
+          blocks = [b for b in json.load(open('plan.json')) if not os.environ['ONLY'] or b['name'] in os.environ['ONLY'].split()]
+          for b in blocks: print(b['name'], b['box'], round(b['own'] / 1e6), round(b['load'] / 1e6), 'M,', len(b['cuts']), 'files')
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('blocks=' + json.dumps([{**b, 'cuts': ' '.join(b['cuts'])} for b in blocks]) + '\n')"
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy: { fail-fast: false, matrix: { block: '${{ fromJson(needs.plan.outputs.blocks) }}' } }
+    name: ${{ matrix.block.name }}
+    env: { NAME: '${{ matrix.block.name }}', BOX: '${{ matrix.block.box }}', CUTS: '${{ matrix.block.cuts }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.14' }
+      - run: pip install -q -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
+      - run: bash packs/block.sh "$DAY" "$NAME" "$BOX" $CUTS

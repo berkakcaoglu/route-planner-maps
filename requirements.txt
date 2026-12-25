@@ -1,0 +1,5 @@
+osmium==4.4.0
+pyvalhalla==3.9.3
+numpy==2.5.5
+shapely==2.2.0
+duckdb==2.0.1
