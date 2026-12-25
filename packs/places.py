@@ -471,7 +471,7 @@ def pack(src, dst):
     with open(src, 'rb') as f, open(dst, 'wb') as g: g.write(data := gzip.compress(f.read(), 9, mtime=0)); return len(data)
 
 
-MOST = int(os.environ.get('MOST', 450_000))  # bir seferde işlenen işletme kaydı; bu kadarı (ABD'de 2 milyon kapı numarasıyla) 6 GB bellek tutar
+MOST = int(os.environ.get('ROWS', 450_000))  # bir seferde işlenen işletme kaydı; bu kadarı (ABD'de 2 milyon kapı numarasıyla) 6 GB bellek tutar
 
 
 def parts(path, region, extra):
