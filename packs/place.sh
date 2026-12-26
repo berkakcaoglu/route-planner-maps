@@ -1,10 +1,9 @@
 #!/bin/bash
 # place.sh <gün> <bölge> …   Bölgenin yerleri: OSM, Overture ve Foursquare iner, kareler kurulur, sürüme yüklenir.
 set -euo pipefail
-day=$1; shift; have=$(gh release view "parts-$day" --json assets --jq '.assets[].name')
-put() { for try in 1 2 3 4 5; do gh release upload "$1" "$2" --clobber && return; sleep $((try * 15)); done; return 1; }
+day=$1; shift; source packs/hub.sh
 for id in "$@"; do
-  if grep -qx "p-$id.json" <<< "$have"; then echo "$id hazır"; continue; fi
+  if has "parts-$day" "p-$id.json"; then echo "$id hazır"; continue; fi
   echo "== $id"; rm -rf raw* out site; country=$(python3 -I packs/regions.py country regions.json "$id"); area=areas.json.gz:$id
   bash packs/fetch.sh "$day" "$id" raw.osm.pbf
   python3 -I packs/overture.py raw.overture.parquet "$area"; python3 -I packs/foursquare.py raw.foursquare.parquet "$country" "$area"

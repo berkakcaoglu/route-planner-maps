@@ -23,7 +23,8 @@ def blocks(day, continent, folder):
 
 
 def main(day):
-    parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); gh('release', 'download', f'cut-{day}', '--pattern', 'cut-*.json', '--dir', folder)
+    parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]
+    subprocess.run(['bash', '-c', 'source packs/hub.sh; take "cut-$0" "$1"', day, folder], input='\n'.join(f'cut-{i}.json' for i in regions), text=True, check=True)
     runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
     whole, left, stuck = [], 0, False
 
@@ -52,7 +53,7 @@ def main(day):
         names = blocks(day, continent, folder); whole += names; lacking = [n for n in names if f'{n}.json' not in parts]; left += len(lacking); print(f'{continent}: yol {len(names) - len(lacking)}/{len(names)}, eksik {" ".join(lacking)}')
         again = idle('2', lacking)
         if again: start('roads.yml', '2', again, continent=continent)
-    regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]; lacking = [i for i in regions if f'p-{i}.json' not in parts]; left += len(lacking); print(f'yer {len(regions) - len(lacking)}/{len(regions)}, eksik {" ".join(lacking)}')
+    lacking = [i for i in regions if f'p-{i}.json' not in parts]; left += len(lacking); print(f'yer {len(regions) - len(lacking)}/{len(regions)}, eksik {" ".join(lacking)}')
     again = idle('3', lacking)
     if again: start('places.yml', '3', again)
     if not left and not any(r['status'] in LIVE for r in mine('4')):

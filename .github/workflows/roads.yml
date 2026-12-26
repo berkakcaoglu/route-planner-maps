@@ -17,8 +17,8 @@ jobs:
       - uses: actions/checkout@v7
       - id: plan
         run: |
-          gh release download "cut-$DAY" --pattern 'cut-*.json' --dir cuts; files=()
-          for id in $(python3 -I packs/regions.py ids regions.json "$CONTINENT"); do files+=("cuts/cut-$id.json"); done
+          source packs/hub.sh; ids=$(python3 -I packs/regions.py ids regions.json "$CONTINENT"); printf 'cut-%s.json\n' $ids | take "cut-$DAY" cuts; files=()
+          for id in $ids; do files+=("cuts/cut-$id.json"); done
           python3 -I packs/roads.py plan "$LIMIT" "${files[@]}" > plan.json
           python3 -I -c "
           import json, os
