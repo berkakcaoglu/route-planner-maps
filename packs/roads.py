@@ -122,9 +122,9 @@ def build(pbf, borders, work):
     cfg = json.loads(run(f'{BIN}/valhalla_build_config', '--mjolnir-tile-dir', f'{work}/tiles', '--mjolnir-tile-extract', '')); m = cfg['mjolnir']
     [m.pop(k, None) for k in ('timezone', 'landmarks', 'traffic_extract', 'transit_dir', 'transit_feeds_dir', 'tile_extract')]; m.update(concurrency=CORES, admin=f'{work}/admins.sqlite')
     conf = f'{work}/valhalla.json'; json.dump(cfg, open(conf, 'w')); run(f'{BIN}/valhalla_build_admins', '-c', conf, borders); say('sınırlar hazır')
-    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-e', 'enhance', pbf); say('karolar zengin')
+    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-e', 'hierarchy', pbf); say('karolar zengin')  # yolun çevresi (kır, kasaba, kent) kenarlara bu aşamada yazılır
     say(speeds.write(f'{work}/tiles', CORES))  # otoyol kısayolları bundan sonra, yeni hızlarla kurulur
-    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-s', 'filter', pbf); return f'{work}/tiles'
+    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-s', 'shortcuts', pbf); return f'{work}/tiles'
 
 
 def nodes(tile):
