@@ -19,6 +19,7 @@ Gerekenler: pip install osmium pyvalhalla numpy; varsa osmium-tool (büyük par�
 import gzip, hashlib, json, math, os, shutil, subprocess, sys, tempfile, time
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 BIN = os.path.dirname(sys.executable)
 ENV = {**os.environ, 'PATH': BIN + os.pathsep + os.environ.get('PATH', '')}  # araçlar birbirini PATH üzerinden arıyor
@@ -116,10 +117,13 @@ def run(*cmd):
 
 
 def build(pbf, borders, work):
+    import speeds
     cfg = json.loads(run(f'{BIN}/valhalla_build_config', '--mjolnir-tile-dir', f'{work}/tiles', '--mjolnir-tile-extract', '')); m = cfg['mjolnir']
     [m.pop(k, None) for k in ('timezone', 'landmarks', 'traffic_extract', 'transit_dir', 'transit_feeds_dir', 'tile_extract')]; m.update(concurrency=CORES, admin=f'{work}/admins.sqlite')
     conf = f'{work}/valhalla.json'; json.dump(cfg, open(conf, 'w')); run(f'{BIN}/valhalla_build_admins', '-c', conf, borders); say('sınırlar hazır')
-    run(f'{BIN}/valhalla_build_tiles', '-c', conf, pbf); return f'{work}/tiles'
+    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-e', 'enhance', pbf); say('karolar zengin')
+    say(speeds.write(f'{work}/tiles', CORES))  # otoyol kısayolları bundan sonra, yeni hızlarla kurulur
+    run(f'{BIN}/valhalla_build_tiles', '-c', conf, '-s', 'filter', pbf); return f'{work}/tiles'
 
 
 def nodes(tile):
