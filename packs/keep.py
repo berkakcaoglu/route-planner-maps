@@ -2,7 +2,8 @@
 
     python3 -I packs/keep.py <gün>
 
-Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyasını silmek yeter: w8n38.json ya da p-turkey.json.
+Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyasını silmek yeter: w8n38.json ya da p-turkey.json. Kesitler için `cut-<gün>` sürümünden cut-turkey.json; yollar bütün
+kesitler tamamlanınca kurulmaya başlar.
 """
 import json, re, subprocess, sys, tempfile
 
@@ -24,11 +25,10 @@ def blocks(day, continent, folder):
 
 def main(day):
     parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]
-    subprocess.run(['bash', '-c', 'source packs/hub.sh; take "cut-$0" "$1"', day, folder], input='\n'.join(f'cut-{i}.json' for i in regions), text=True, check=True)
     runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
     whole, left, stuck = [], 0, False
 
-    def idle(flow, lacking):
+    def idle(flow, lacking, tag=f'parts-{day}', mark=''):
         """Eksiklerden, kimsenin üstünde olmadığı parçalar. Süren bir çalışma varken yalnız hata verdiği görülenler: uzun iş adları kısaltılır, içindekilerin hepsi okunamaz."""
         if not lacking: return []
         live, failed, going = set(), set(), False
@@ -37,23 +37,28 @@ def main(day):
             if r['status'] in LIVE and not jobs: return []
             going |= any(j['status'] != 'completed' for j in jobs)
             for j in jobs:
-                names = set(re.sub(r'^places \((.*)\)$', r'\1', j['name']).split())
+                names = set(re.sub(r'^(?:places|cut) \((.*)\)$', r'\1', j['name']).split())
                 if j['status'] != 'completed': live |= names
                 elif j['conclusion'] != 'success': failed |= names
-        there = assets(f'parts-{day}')  # biz bakarken bitmiş olabilir
-        return [n for n in lacking if n not in live and (n in failed or not going) and f"{'p-' if flow == '3' else ''}{n}.json" not in there]
+        there = assets(tag)  # biz bakarken bitmiş olabilir
+        return [n for n in lacking if n not in live and (n in failed or not going) and f'{mark}{n}.json' not in there]
 
     def start(file, flow, lacking, **inputs):
         nonlocal stuck
         if len(mine(flow)) >= TRIES * (2 if flow == '2' else 1): stuck = True; return print(f'  {file}: çok denendi, durdu')
         gh('workflow', 'run', file, *(x for k, v in {'day': day, 'only': ' '.join(lacking), **inputs}.items() for x in ('-f', f'{k}={v}'))); print(f'  {file} yeniden açıldı')
 
-    for continent in ('europe', 'america'):
+    cuts = assets(f'cut-{day}'); uncut = [i for i in regions if f'cut-{i}.json' not in cuts]; left += len(uncut); print(f'kesit {len(regions) - len(uncut)}/{len(regions)}, eksik {" ".join(uncut)}')
+    if uncut:
+        again = idle('1', uncut, f'cut-{day}', 'cut-')
+        if again: start('cut.yml', '1', again)
+    else: subprocess.run(['bash', '-c', 'source packs/hub.sh; take "cut-$0" "$1"', day, folder], input='\n'.join(f'cut-{i}.json' for i in regions), text=True, check=True)
+    for continent in () if uncut else ('europe', 'america'):
         names = blocks(day, continent, folder); whole += names; lacking = [n for n in names if f'{n}.json' not in parts]; left += len(lacking); print(f'{continent}: yol {len(names) - len(lacking)}/{len(names)}, eksik {" ".join(lacking)}')
         again = idle('2', lacking)
         if again: start('roads.yml', '2', again, continent=continent)
     lacking = [i for i in regions if f'p-{i}.json' not in parts]; left += len(lacking); print(f'yer {len(regions) - len(lacking)}/{len(regions)}, eksik {" ".join(lacking)}')
-    again = idle('3', lacking)
+    again = idle('3', lacking, mark='p-')
     if again: start('places.yml', '3', again)
     if not left and not any(r['status'] in LIVE for r in mine('4')):
         done = [r for r in mine('4') if r['conclusion'] == 'success' and 'whole' in r['displayTitle']]

@@ -49,7 +49,8 @@ def trim(src, out, box=None):
         for o in osmium.FileProcessor(src, BITS.NODE | BITS.WAY).with_locations().with_filter(osmium.filter.EntityFilter(BITS.WAY)).with_filter(keys):
             if is_road(o.tags) and any(p.location.valid() and w <= p.location.lon <= e and s <= p.location.lat <= n for p in o.nodes): ways.add(o.id)
     else: ways.update(o.id for o in osmium.FileProcessor(src, BITS.WAY).with_filter(keys) if is_road(o.tags))
-    with osmium.BackReferenceWriter(out, ref_src=src, overwrite=True, relation_depth=0) as put:
+    # Noktaların etiketleri kalmalı: trafik ışığı, dur levhası, bariyer, kapı, gişe ve çıkış numarası noktalarda yazar.
+    with osmium.BackReferenceWriter(out, ref_src=src, overwrite=True, remove_tags=False, relation_depth=0) as put:
         for o in osmium.FileProcessor(src, BITS.WAY | BITS.RELATION).with_filter(osmium.filter.KeyFilter('highway', 'route', 'man_made', 'restriction', 'type')):
             if o.id in ways if o.is_way() else is_rule(o.tags) and any(m.type == 'w' and m.ref in ways for m in o.members): put.add(o)
     return len(ways)

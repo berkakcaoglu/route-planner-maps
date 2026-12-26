@@ -26,3 +26,12 @@ jobs:
         with: { python-version: '3.14' }
       - run: pip install -q -r requirements.txt
       - run: bash packs/cut.sh "$DAY" $REGIONS
+  # Kesitler tamamlanınca yolların kurulması kendiliğinden başlar, eksik kalan varsa yeniden denenir.
+  next:
+    needs: cut
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps:
+      - run: '[ "$RESULT" = success ] || sleep 300; gh workflow run keep.yml -R "$GITHUB_REPOSITORY"'
+        env: { RESULT: '${{ needs.cut.result }}' }
