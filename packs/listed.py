@@ -5,8 +5,9 @@
 OSM çıkarımının yanındaki `<kimlik>.lists/` klasöründe:
     *.geojson   AllThePlaces taraması; her dosya bir markanın kendi sitesindeki bütün şubeleridir
     *.jsonl     belediyelerin açık verisinden ya da yerin kendi sitesinden elle derlenmiş yerler:
-                {"name", "kind", "lat", "lon", "street", "number", "address", "town", "also": [..], "source"}; konumu olmayanın adresi haritada aranır
-Konumu yazmayan listelerde (BİM) şube, adresindeki sokağa ve kapı numarasına oturtulur (bkz. Finder); bulunamayan adres tahmin edilmez, atlanır.
+                {"name", "kind", "lat", "lon", "street", "number", "address", "town", "brand", "also": [..], "source"}; konumu olmayanın adresi haritada aranır,
+                `brand` yazılıysa satır, markanın kendi listesindeki şube sayılır
+Konumu yazmayan listelerde (BİM, tapu ve vergi daireleri) şube, adresindeki sokağa ve kapı numarasına (bkz. Finder), "Hükümet Konağı" gibi yalnız binası yazanlar o binaya (bkz. Seats) oturtulur; bulunamayan adres tahmin edilmez, atlanır.
 """
 import glob, json, math, os, re, subprocess, sys
 from collections import Counter, defaultdict
@@ -25,7 +26,8 @@ BRANDS = {'BİM': ('BİM', 'bim|bim market|bim birlesik magazalar', True), 'A101
           'Garanti Bankası': ('Garanti BBVA', 'garanti bbva|garanti bankasi|garanti', True), 'Halkbank': ('Halkbank', 'halkbank|halk bankasi|turkiye halk bankasi|halk bank', True), 'Yapı Kredi': ('Yapı Kredi', 'yapi kredi|yapi kredi bankasi|yapikredi|yapi ve kredi bankasi', True),
           'Türkiye İş Bankası': ('Türkiye İş Bankası', 'turkiye is bankasi|is bankasi|isbank|isbankasi|t is bankasi', True), 'QNB': ('QNB', 'qnb|qnb finansbank|finansbank|qnb bank', True), 'Denizbank': ('DenizBank', 'denizbank|deniz bank', True),
           'Vakıfbank': ('VakıfBank', 'vakifbank|vakif bank|vakiflar bankasi|turkiye vakiflar bankasi', True), 'Kuveyt Türk': ('Kuveyt Türk', 'kuveyt turk|kuveyt turk katilim bankasi|kuveytturk', True), 'TEB': ('TEB', 'teb|turk ekonomi bankasi|teb bankasi', True), 'PTT': ('PTT', 'ptt|ptt subesi|postane|ptt kargo', True),
-          'Gratis': ('Gratis', 'gratis', True), 'Burger King': ('Burger King', 'burger king', True), 'Popeyes': ('Popeyes', 'popeyes', True), "McDonald's": ("McDonald's", 'mcdonald s|mcdonalds|mc donalds', True), 'Tavuk Dünyası': ('Tavuk Dünyası', 'tavuk dunyasi', True), 'Lukoil': ('Lukoil', 'lukoil', True)}
+          'Gratis': ('Gratis', 'gratis', True), 'Burger King': ('Burger King', 'burger king', True), 'Popeyes': ('Popeyes', 'popeyes', True), "McDonald's": ("McDonald's", 'mcdonald s|mcdonalds|mc donalds', True), 'Tavuk Dünyası': ('Tavuk Dünyası', 'tavuk dunyasi', True), 'Lukoil': ('Lukoil', 'lukoil', True), 'Petrol Ofisi': ('Petrol Ofisi', 'petrol ofisi|po petrol ofisi', True), 'TP': ('TP', 'tp|tp petrol|turkiye petrolleri', False),
+          'Vestel': ('Vestel', 'vestel|vestel magazasi|vestel bayi|vestel yetkili satici', False), 'Vodafone': ('Vodafone', 'vodafone|vodafone shop|vodafone magazasi|vodafone cep merkezi|vodafone bayi', False), 'Aras Kargo': ('Aras Kargo', 'aras kargo|aras cargo', True)}
 KINDS = {'supermarket': 'groceries', 'convenience': 'groceries', 'wholesale': 'groceries', 'bank': 'bank', 'atm': 'bank', 'post_office': 'post', 'post_depot': 'post', 'parcel_locker': 'post', 'fast_food': 'food', 'restaurant': 'food', 'cafe': 'coffee', 'fuel': 'fuel', 'charging_station': 'fuel',
          'doityourself': 'hardware', 'furniture': 'shop', 'appliance': 'shop', 'mobile_phone': 'shop', 'clothes': 'shop', 'cosmetics': 'shop', 'chemist': 'shop', 'sports': 'shop', 'car_repair': 'shop', 'car': 'shop'}
 DEALER = {'appliance', 'furniture', 'fuel', 'car_repair', 'car'}  # adı şubenin değil bayinin adıdır: "Erdemli Beyaz Eşya"
@@ -65,7 +67,7 @@ def read(folder, fold):
         for line in open(path):
             if not line.strip(): continue
             p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
-            out.append(dict(name=p['name'], kind=p['kind'], brand=None, atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0)))
+            out.append(dict(name=p['name'], kind=p['kind'], brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0)))
     return out
 
 
@@ -218,16 +220,42 @@ class Finder:
         return None
 
 
+# Kapısı değil binası yazılmış adres: "Hükümet Konağı Kat:2 Keles". Binanın yeri, o ilçede bu adı taşıyan yerlerden bilinir.
+SEATS = [(re.compile(a), re.compile(b)) for a, b in ((r'\bvalilik\b|\bvaliligi\b', r'valiligi$|hukumetkonagi$'), (r'\bhukumet (konagi|binasi|kon)\b|\bkaymakamlik\b|\bkaymakamligi\b', r'kaymakamligi$|hukumetkonagi$|hukumetbinasi$'),
+         (r'\badliye(si)?\b|\badalet sarayi\b', r'adliyesi$|adaletsarayi$|adliyebinasi$'), (r'\bbelediye(si)? (hizmet )?(binasi|sarayi)\b', r'(?<!buyuksehir)belediyesi$|belediyebinasi$|belediyesarayi$|belediyehizmetbinasi$'))]
+
+
+class Seats:
+    """Bir ilçedeki hükümet konağı, adliye, belediye binası. Haritadaki yer üç, öteki kaynaklardaki iğne bir oy sayılır; oylar 150 metre içinde toplanır, en az iki oy gerekir."""
+    def __init__(self, finder, known, ready):
+        self.finder, tight = finder, lambda name: ''.join(re.findall(r'[^\W_]+', finder.fold(name)))
+        spots = {(e[6], e[2], e[3]): 3 for near in known.same.values() for e in near if e[4] is not None and any(b.search(e[6]) for _, b in SEATS)}
+        for r in ready:
+            if any(b.search(t := tight(r[1])) for _, b in SEATS): spots.setdefault((t, r[3], r[4]), 1)
+        self.at = defaultdict(list); keys = list(spots); where = finder.locate(np.array([k[1] for k in keys]), np.array([k[2] for k in keys])) if keys else []
+        for k, a in zip(keys, where): self.at[int(a)].append((*k, spots[k]))
+
+    def find(self, address, city, full):
+        text = ' '.join(re.findall(r'[^\W_]+', self.finder.fold(address))); areas = self.finder.within(city, self.finder.words(full or address))
+        if len(areas) != 1: return None
+        for wanted, named in SEATS:
+            if not wanted.search(text): continue
+            mine = [s for s in self.at[next(iter(areas))] if named.search(s[0])]; score = lambda s: sum(o[3] for o in mine if metres(s[1], s[2], o[1], o[2]) < 150)
+            best = max(mine, key=lambda s: (score(s), s[3]), default=None)
+            if best and score(best) > 1: return 'K' if best[3] > 1 else 'k', best[1], best[2], '', ''
+        return None
+
+
 def place(folder, box, roads, provinces, districts, words, windows, types, fold, judge, houses, ready, checks, hoods, known, say=lambda *_: None):
     """Listelerdeki yerler haritaya konur: (yeni yerler [(tür, ad, sokak, numara, enlem, boylam, ün, kent, öteki adlar)], haritada zaten olanlar [(satır, ad, sokak, numara, öteki adlar)], Chains).
     houses: haritadaki kapılar [(sokak, numara, enlem, boylam)]; ready, checks: overture.gather'ın sonucu; hoods: [(mahalle, enlem, boylam)]; known: haritadaki yerler (overture.Known)."""
-    rows = read(folder, fold); chains = Chains(fold, rows); w, s, e, n = box; count = Counter(); plain = lambda name: ''.join(words(name)); finder = None
+    rows = read(folder, fold); chains = Chains(fold, rows); w, s, e, n = box; count = Counter(); plain = lambda name: ''.join(words(name)); finder = seats = None
     def look(r):
-        nonlocal finder
+        nonlocal finder, seats
         if finder is None:
             doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60]
-            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2]], hoods)
-        return finder.find(r['address'], r['city'], r['full'], pins.get(r['name']))
+            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2]], hoods); seats = Seats(finder, known, ready)
+        return finder.find(r['address'], r['city'], r['full'], pins.get(r['name'])) or (None if r['brand'] else seats.find(r['address'], r['city'], r['full']))
     # Konumu olmayan listenin markası öteki kaynaklarda da iğnelenmiştir; adresindeki sokağın üstünde duran iğne onun yeridir.
     bare = {r['name'] for r in rows if r['la'] is None and r['brand']}; pins = defaultdict(list)
     for r in ready:
@@ -240,8 +268,8 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
         doubt = la is None or (c and c[1] > 400) or (r['brand'] and not r['atm'] and stack[r['brand'], round(la, 5), round(lo, 5)] > 2)
         if doubt:
             got = look(r)
-            if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'AP' else -1)
-            elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: chains.lost[name] += 1; count['yeri bulunamadı'] += 1; continue
+            if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'APK' else -1)
+            elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: chains.lost[name] += 1; count[f'bulunamadı: {finder.why}'] += 1; continue
             else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
             if not (w <= lo <= e and s <= la <= n): continue
         elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''

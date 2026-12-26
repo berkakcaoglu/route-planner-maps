@@ -289,7 +289,7 @@ def near_countries(country):
     return {country.upper(), *ALLIES.get(country, '').split()}
 
 
-def gather(path, bounds, roads, fold, words, types, junk, count, countries=None, say=lambda *_: None, more=None, own=None):
+def gather(path, bounds, roads, fold, words, types, junk, count, countries=None, say=lambda *_: None, more=None, own=None, wide=()):
     """Adı ve türü işe yarayan kayıtlar ve adreslerinin yol ağıyla karşılaştırması: [(tür, ad, adres, enlem, boylam, güven, kent, aynı noktadaki yer sayısı, ülke, Foursquare'den mi)], [Doors.check sonucu]."""
     ready, stack, names, some = [], defaultdict(list), Known(fold), []
     raw = read(path, bounds)
@@ -328,6 +328,9 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
     for kind, name, address, la, lo, sure, town, country, atm, loose in some:
         name = tidy(name, country == 'TR', brands)
         if not name or junk.fullmatch(fold(name)): count['ad değil'] += 1; continue
+        # Adı yalnız kendi kentinin adı olan kayıt ("Bursa", "Paris") bir yer değil, kentin kendisine açılmış sayfadır; istasyonlar ise öyle anılır.
+        # `wide`: illerin ve ülkenin adları; lokanta, otel ve dükkân onları gerçekten ad edinir ("Antalya", "Ankara").
+        if kind != 'transit' and not atm and ((town and fold(name) == fold(town)) or (kind not in ('food', 'coffee', 'hotel', 'shop') and fold(name) in wide)): count['kent adı'] += 1; continue
         if atm and 'atm' not in fold(name): name += ' ATM'
         ready.append((kind, name, address, la, lo, sure, town or '', crowd((round(la, 5), round(lo, 5))), country, loose))
     say('hazır', len(ready))

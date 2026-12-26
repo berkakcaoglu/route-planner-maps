@@ -1,0 +1,659 @@
+{"name": "Atatürk Halı Saha", "kind": "sport", "lat": 39.770386, "lon": 28.888542, "town": "Büyükorhan", "also": ["Hocahasan Atatürk Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Büyükorhan Belediye Parkı", "kind": "park", "lat": 39.77502, "lon": 28.886069, "town": "Büyükorhan", "also": ["Orhan Büyükorhan Belediye Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenice Meydanı", "kind": "place", "lat": 39.761107, "lon": 28.908168, "town": "Büyükorhan", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hasanağa Gençlik Kampı", "kind": "park", "lat": 40.454375, "lon": 29.122622, "town": "Gemlik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Parkı", "kind": "park", "lat": 40.431721, "lon": 29.153991, "town": "Gemlik", "also": ["Demirsubaşı Atatürk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Stadyumu", "kind": "sport", "lat": 40.426386, "lon": 29.166521, "town": "Gemlik", "also": ["Dr. Ziya Kaya Atatürk Stadyumu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Eren Bülbül Parkı", "kind": "park", "lat": 40.429038, "lon": 29.180007, "town": "Gemlik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Savcı Mehmet Selim Kiraz Parkı ve Sosyal Yaşam Merkezi", "kind": "park", "lat": 40.430046, "lon": 29.165221, "town": "Gemlik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kuşkonmaz Parkı", "kind": "park", "lat": 40.419722, "lon": 29.153728, "town": "Gemlik", "also": ["Hisar Kuşkonmaz Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Celal Bayar Anıt Parkı", "kind": "park", "lat": 40.415588, "lon": 29.182283, "town": "Gemlik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İbrahim Besli Caddesi Parkı", "kind": "park", "lat": 40.414595, "lon": 29.175059, "town": "Gemlik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ferruh Kaya Parkı", "kind": "park", "lat": 40.206674, "lon": 29.18804, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gürsu Üçgen Parkı", "kind": "park", "lat": 40.217936, "lon": 29.196384, "town": "Gürsu", "also": ["İstiklal Gürsu Üçgen Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Engelliler Parkı", "kind": "park", "lat": 40.21648, "lon": 29.197409, "town": "Gürsu", "also": ["İstiklal Engelliler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Polis Hakan Topal Parkı", "kind": "park", "lat": 40.218729, "lon": 29.200405, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Abdullah Acar Halı Saha Tesisleri", "kind": "sport", "lat": 40.208797, "lon": 29.195053, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Celalbey Parkı", "kind": "park", "lat": 40.212429, "lon": 29.192881, "town": "Gürsu", "also": ["Kurtuluş Celalbey Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ekrem Uçar Parkı", "kind": "park", "lat": 40.213715, "lon": 29.191338, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erguvan Parkı", "kind": "park", "lat": 40.209285, "lon": 29.188635, "town": "Gürsu", "also": ["Kurtuluş Erguvan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gürsu Kapalı Yüzme Havuzu Tesisleri", "kind": "sport", "lat": 40.216659, "lon": 29.186062, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Somuncubaba Parkı", "kind": "park", "lat": 40.210906, "lon": 29.187705, "town": "Gürsu", "also": ["Kurtuluş Somuncubaba Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınarlı Parkı", "kind": "park", "lat": 40.200371, "lon": 29.178503, "town": "Gürsu", "also": ["Yenidoğan Çınarlı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Jandarma Er Yakup Saraç Parkı", "kind": "park", "lat": 40.201703, "lon": 29.180437, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahıskalılar Parkı", "kind": "park", "lat": 40.221912, "lon": 29.185563, "town": "Gürsu", "also": ["Zafer Ahıskalılar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Alparslan Türkeş Şehir Parkı", "kind": "park", "lat": 40.217976, "lon": 29.191938, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Söğütlü Parkı", "kind": "park", "lat": 40.222499, "lon": 29.187071, "town": "Gürsu", "also": ["Zafer Söğütlü Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zafer Parkı", "kind": "park", "lat": 40.221023, "lon": 29.191803, "town": "Gürsu", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Harmancık Eski Terminali", "kind": "transit", "lat": 39.676244, "lon": 29.152041, "town": "Harmancık", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Harmancık Yeni Terminali", "kind": "transit", "lat": 39.674198, "lon": 29.155866, "town": "Harmancık", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İhlas Sokak Çocuk Parkı", "kind": "park", "lat": 40.081359, "lon": 29.494772, "town": "İnegöl", "also": ["Burhaniye İhlas Sokak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Üçevler Çocuk Parkı", "kind": "park", "lat": 40.100768, "lon": 29.516611, "town": "İnegöl", "also": ["Ertuğrulgazi Üçevler Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Afet Evleri Parkı", "kind": "park", "lat": 40.109868, "lon": 29.505284, "town": "İnegöl", "also": ["Fatih Afet Evleri Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fatih Parkı", "kind": "park", "lat": 40.066485, "lon": 29.509167, "town": "İnegöl", "also": ["Hamidiye Fatih Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kuğulu ve Heykel Parkı", "kind": "park", "lat": 40.071156, "lon": 29.509544, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hikmet Şahin Kültür Parkı", "kind": "park", "lat": 40.065492, "lon": 29.503111, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Botanik Parkı", "kind": "park", "lat": 40.076673, "lon": 29.518718, "town": "İnegöl", "also": ["Mahmudiye Botanik Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kafkas Spor Tesisleri", "kind": "sport", "lat": 40.070378, "lon": 29.525851, "town": "İnegöl", "also": ["Mahmudiye Kafkas Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kurtuluş Spor Tesisleri", "kind": "sport", "lat": 40.07223, "lon": 29.51892, "town": "İnegöl", "also": ["Mahmudiye Kurtuluş Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "2. Yunus Emre Sokak Parkı", "kind": "park", "lat": 40.08003, "lon": 29.53039, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Özyıldız Sokak Basketbol Sahası", "kind": "sport", "lat": 40.082919, "lon": 29.522787, "town": "İnegöl", "also": ["Mesudiye Özyıldız Sokak Basketbol Sahası"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Varışlı Camii ve Parkı", "kind": "park", "lat": 40.081238, "lon": 29.521248, "town": "İnegöl", "also": ["Orhaniye Varışlı Camii ve Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İnegöl Şehir Parkı", "kind": "park", "lat": 40.087964, "lon": 29.510079, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zadeler Halı Saha", "kind": "sport", "lat": 40.085813, "lon": 29.508381, "town": "İnegöl", "also": ["Osmaniye Zadeler Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Halit Paşa Cami ve Parkı", "kind": "park", "lat": 40.083167, "lon": 29.499228, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmaniye Spor Halı Saha", "kind": "sport", "lat": 40.08074, "lon": 29.489807, "town": "İnegöl", "also": ["Turgutalp Osmaniye Spor Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bucak Sokak Çocuk Parkı", "kind": "park", "lat": 40.103033, "lon": 29.531007, "town": "İnegöl", "also": ["Yeni Bucak Sokak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Doğan Yelken İlkokulu", "kind": "school", "lat": 40.114943, "lon": 29.519904, "town": "İnegöl", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Saraç Camii Parkı", "kind": "park", "lat": 40.110244, "lon": 29.519664, "town": "İnegöl", "also": ["Yunusemre Saraç Camii Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İznik Otogarı", "kind": "transit", "lat": 40.426397, "lon": 29.722169, "town": "İznik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Sedat Pelit Lisesi", "kind": "school", "lat": 40.427558, "lon": 29.720089, "town": "İznik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehitler Parkı", "kind": "park", "lat": 40.435878, "lon": 29.720281, "town": "İznik", "also": ["Mustafa Kemal Paşa Şehitler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İznik Anadolu Lisesi", "kind": "school", "lat": 40.409877, "lon": 29.710781, "town": "İznik", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Parkı", "kind": "park", "lat": 40.217822, "lon": 28.367697, "town": "Karacabey", "also": ["Esentepe Atatürk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeniköy Meydanı", "kind": "place", "lat": 40.396321, "lon": 28.379229, "town": "Karacabey", "also": ["Bayramdere Yeniköy Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Kültür Parkı", "kind": "park", "lat": 40.20415, "lon": 28.34786, "town": "Karacabey", "also": ["Canbalı Atatürk Kültür Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Pilot Yüzbaşı Atilla Savaş Acarca Parkı", "kind": "park", "lat": 40.203955, "lon": 28.352303, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mevlüt Bektas Parkı", "kind": "park", "lat": 40.21311, "lon": 28.367278, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çamlık Mesire Alanı", "kind": "park", "lat": 40.220492, "lon": 28.37416, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sırabademler Parkı", "kind": "park", "lat": 40.209001, "lon": 28.361265, "town": "Karacabey", "also": ["Gazi Sırabademler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "TOKİ Parkı", "kind": "park", "lat": 40.22809, "lon": 28.368514, "town": "Karacabey", "also": ["Hamidiye TOKİ Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Servet Somuncuoğlu Parkı", "kind": "park", "lat": 40.212928, "lon": 28.353717, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karacabey Öğretmen Evi Parkı", "kind": "park", "lat": 40.217494, "lon": 28.357255, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mevlüt Bektaş Parkı", "kind": "park", "lat": 40.213095, "lon": 28.367407, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İmaret Camii ve Parkı", "kind": "park", "lat": 40.224027, "lon": 28.364607, "town": "Karacabey", "also": ["Selimiye İmaret Camii ve Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Muhsin Yazıcıoğlu Parkı", "kind": "park", "lat": 40.207027, "lon": 28.361015, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Adnan Menderes Parkı", "kind": "park", "lat": 40.217455, "lon": 28.357053, "town": "Karacabey", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Kent Meydanı", "kind": "place", "lat": 40.216913, "lon": 28.358068, "town": "Karacabey", "also": ["Tabaklar Atatürk Kent Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "BUSKİ Ek Hizmet Binası", "kind": "office", "lat": 39.912208, "lon": 29.23795, "town": "Keles", "also": ["Çukur BUSKİ Ek Hizmet Binası"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ada Parkı", "kind": "park", "lat": 40.205136, "lon": 29.215265, "town": "Kestel", "also": ["Kale Ada Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Parkı", "kind": "park", "lat": 40.199645, "lon": 29.205988, "town": "Kestel", "also": ["Ahmetvefikpaşa Çınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kestel Kent Meydanı", "kind": "place", "lat": 40.200357, "lon": 29.212477, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kestel Belediyesi Aile Parkı", "kind": "park", "lat": 40.197614, "lon": 29.211121, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehitler Parkı", "kind": "park", "lat": 40.193395, "lon": 29.208697, "town": "Kestel", "also": ["Ahmetvefikpaşa Şehitler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kestel Belediyesi Ek Hizmet Binası ve Meydan", "kind": "office", "lat": 40.235536, "lon": 29.275777, "town": "Kestel", "also": ["Barakfakih Kestel Belediyesi Ek Hizmet Binası ve Meydan"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "TOKİ Parkı ve Kapalı Pazar Alanı", "kind": "park", "lat": 40.201732, "lon": 29.226582, "town": "Kestel", "also": ["Esentepe TOKİ Parkı ve Kapalı Pazar Alanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hasan Aslanoba Lisesi", "kind": "school", "lat": 40.191237, "lon": 29.216402, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "BursaRay Kestel İstasyonu", "kind": "transit", "lat": 40.202712, "lon": 29.208048, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erik Parkı", "kind": "park", "lat": 40.203348, "lon": 29.212443, "town": "Kestel", "also": ["Kale Erik Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Uğur Mumcu Parkı", "kind": "park", "lat": 40.202433, "lon": 29.219014, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kardelen Yemek Parkı", "kind": "park", "lat": 40.201468, "lon": 29.216669, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kestel İlçe Stadyumu", "kind": "sport", "lat": 40.19083, "lon": 29.209218, "town": "Kestel", "also": ["Yeni Kestel İlçe Stadyumu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kazım Karabekir Parkı", "kind": "park", "lat": 40.192157, "lon": 29.204607, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Süleyman Naimoğlu Parkı", "kind": "park", "lat": 40.187871, "lon": 29.208807, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mandıras Spor Tesisleri", "kind": "sport", "lat": 40.198349, "lon": 29.223019, "town": "Kestel", "also": ["Vanimehmet Mandıras Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tonga Parkı", "kind": "park", "lat": 40.197052, "lon": 29.217408, "town": "Kestel", "also": ["Vanimehmet Tonga Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Botanik Parkı", "kind": "park", "lat": 40.188391, "lon": 29.213796, "town": "Kestel", "also": ["Yeni Botanik Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ertuğrul Caddesi Parkı", "kind": "park", "lat": 40.187467, "lon": 29.214099, "town": "Kestel", "also": ["Yeni Ertuğrul Caddesi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fırat Sokak Parkı", "kind": "park", "lat": 40.188406, "lon": 29.206128, "town": "Kestel", "also": ["Yeni Fırat Sokak Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmangazi Parkı", "kind": "park", "lat": 40.190973, "lon": 29.204876, "town": "Kestel", "also": ["Yeni Osmangazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Süleyman Çelebi Sokak Üçgen Parkı", "kind": "park", "lat": 40.191976, "lon": 29.206218, "town": "Kestel", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Parkı", "kind": "park", "lat": 40.355022, "lon": 28.929704, "town": "Mudanya", "also": ["Güzelyalı Burgaz Atatürk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güzelyalı Futbol Stadı", "kind": "sport", "lat": 40.35111, "lon": 28.944618, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Koop-Süleyman Parkı", "kind": "park", "lat": 40.348684, "lon": 28.933149, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Parkı", "kind": "park", "lat": 40.355144, "lon": 28.929125, "town": "Mudanya", "also": ["Güzelyalı Eğitim Atatürk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şirinler Parkı", "kind": "park", "lat": 40.346692, "lon": 28.928537, "town": "Mudanya", "also": ["Güzelyalı Eğitim Şirinler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atom Karınca Parkı", "kind": "park", "lat": 40.382112, "lon": 28.866705, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kardelen Benek Parkı", "kind": "park", "lat": 40.377206, "lon": 28.866702, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Masal Parkı", "kind": "park", "lat": 40.380312, "lon": 28.864769, "town": "Mudanya", "also": ["Halitpaşa Masal Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mudanya Stadyumu", "kind": "sport", "lat": 40.378389, "lon": 28.878549, "town": "Mudanya", "also": ["Halitpaşa Mudanya Stadyumu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Halit Selçuk Parkı", "kind": "park", "lat": 40.357526, "lon": 28.917125, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Rüştü Lisesi", "kind": "school", "lat": 40.374398, "lon": 28.880873, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bayram Yeri Parkı", "kind": "park", "lat": 40.375399, "lon": 28.883639, "town": "Mudanya", "also": ["Hasanbey Bayram Yeri Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İnönü Parkı", "kind": "park", "lat": 40.379239, "lon": 28.881292, "town": "Mudanya", "also": ["Mütareke İnönü Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk Parkı", "kind": "park", "lat": 40.372984, "lon": 28.888777, "town": "Mudanya", "also": ["Ömerbey Atatürk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mudanya Sosyal Tesisleri", "kind": "place", "lat": 40.37242, "lon": 28.890443, "town": "Mudanya", "also": ["Ömerbey Mudanya Sosyal Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tekel Parkı", "kind": "park", "lat": 40.373739, "lon": 28.88806, "town": "Mudanya", "also": ["Ömerbey Tekel Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dörtçelik Lisesi", "kind": "school", "lat": 40.355621, "lon": 28.918827, "town": "Mudanya", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Engelsiz Spor Merkezi", "kind": "sport", "lat": 40.045102, "lon": 28.404574, "town": "Mustafakemalpaşa", "also": ["Atariye Engelsiz Spor Merkezi"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmangazi Parkı", "kind": "park", "lat": 40.036531, "lon": 28.394658, "town": "Mustafakemalpaşa", "also": ["Atatürk Osmangazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tabiyeci İsmail Parkı", "kind": "park", "lat": 40.034153, "lon": 28.395583, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cemil Meriç Parkı", "kind": "park", "lat": 40.037823, "lon": 28.386699, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fuat Buldu Parkı", "kind": "park", "lat": 40.040829, "lon": 28.391835, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cengiz Aytmatov Parkı", "kind": "park", "lat": 40.03971, "lon": 28.39471, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Etibank Sosyal Tesisleri Parkı", "kind": "park", "lat": 40.041224, "lon": 28.399069, "town": "Mustafakemalpaşa", "also": ["Cumhuriyet Etibank Sosyal Tesisleri Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Rumeliler Parkı", "kind": "park", "lat": 40.044826, "lon": 28.411648, "town": "Mustafakemalpaşa", "also": ["Fevzidede Rumeliler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Prof Dr Oktay Sinanoğlu Parkı", "kind": "park", "lat": 40.026423, "lon": 28.395841, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atilla İlhan Parkı", "kind": "park", "lat": 40.041796, "lon": 28.402977, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cemal Süreyya Parkı", "kind": "park", "lat": 40.03128, "lon": 28.416411, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Belmen Evleri Çocuk Parkı", "kind": "park", "lat": 40.035872, "lon": 28.401575, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirciler Caddesi Parkı", "kind": "park", "lat": 40.0404, "lon": 28.414364, "town": "Mustafakemalpaşa", "also": ["Şevketiye Demirciler Caddesi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mahmut Çolakoğlu Parkı", "kind": "park", "lat": 40.033101, "lon": 28.409079, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Aziz Sancar ve Osmanlı Parkı", "kind": "park", "lat": 40.035894, "lon": 28.378934, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barış Manço Parkı", "kind": "park", "lat": 40.029329, "lon": 28.392335, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunus Emre Parkı", "kind": "park", "lat": 40.032613, "lon": 28.391179, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tahıl Meydanı", "kind": "place", "lat": 40.037329, "lon": 28.411808, "town": "Mustafakemalpaşa", "also": ["Yüzbaşı Sabribey Tahıl Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mustafakemalpaşa Belediyesi Sosyal Hizmetler Müdürlüğü", "kind": "office", "lat": 40.034792, "lon": 28.422397, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Uğur Böceği Kültür Merkezi", "kind": "place", "lat": 40.034167, "lon": 28.41857, "town": "Mustafakemalpaşa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Limon Ağacı Kültür Merkezi", "kind": "place", "lat": 40.217733, "lon": 28.938401, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "23 Nisan Parkı ve Koşu Yolu", "kind": "park", "lat": 40.217305, "lon": 28.950687, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "80. Yıl Parkı", "kind": "park", "lat": 40.214495, "lon": 28.812675, "town": "Nilüfer", "also": ["Balkan 80. Yıl Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Yesevi Parkı ve Pazar Yeri", "kind": "park", "lat": 40.268542, "lon": 28.9429, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Akasya Parkı ve Fethiye Spor Tesisleri", "kind": "sport", "lat": 40.234727, "lon": 28.972971, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Altınşehir Parkı", "kind": "park", "lat": 40.221804, "lon": 28.929785, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Altınşehir Spor Kulübü Tesisleri", "kind": "sport", "lat": 40.234606, "lon": 28.921271, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şahinkaya Parkı", "kind": "park", "lat": 40.22723, "lon": 28.919694, "town": "Nilüfer", "also": ["Altınşehir Şahinkaya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ateşçiçeği Parkı", "kind": "park", "lat": 40.225871, "lon": 28.962417, "town": "Nilüfer", "also": ["Ataevler Ateşçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yılmaz Akkılıç Parkı", "kind": "park", "lat": 40.219108, "lon": 28.958275, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Balat Parkı", "kind": "park", "lat": 40.263431, "lon": 28.938435, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Balat Meydanı Parkı", "kind": "park", "lat": 40.26499, "lon": 28.937026, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dalyan Parkı ve Menekşe Parkı", "kind": "park", "lat": 40.215172, "lon": 28.972771, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İpekçiçeği Parkı", "kind": "park", "lat": 40.215125, "lon": 28.975622, "town": "Nilüfer", "also": ["Barış İpekçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sümbül Çocuk Oyun Parkı", "kind": "park", "lat": 40.215385, "lon": 28.960621, "town": "Nilüfer", "also": ["Barış Sümbül Çocuk Oyun Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barış Parkı", "kind": "park", "lat": 40.229899, "lon": 28.847059, "town": "Nilüfer", "also": ["Görükle Barış Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Buket Parkı ve Koşu Yolu", "kind": "park", "lat": 40.209359, "lon": 28.953582, "town": "Nilüfer", "also": ["Beşevler Buket Parkı ve Koşu Yolu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kapalı Pazar Yeri ve Prof. Dr. Halis Ruhi Ekingen Parkı", "kind": "park", "lat": 40.208959, "lon": 28.960479, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kartopu Çocuk Parkı", "kind": "park", "lat": 40.209377, "lon": 28.97072, "town": "Nilüfer", "also": ["Beşevler Kartopu Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Orkide Parkı", "kind": "park", "lat": 40.206389, "lon": 28.965606, "town": "Nilüfer", "also": ["Beşevler Orkide Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Parkı", "kind": "park", "lat": 40.211996, "lon": 28.962947, "town": "Nilüfer", "also": ["Beşevler Papatya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Petunya Parkı", "kind": "park", "lat": 40.205699, "lon": 28.955261, "town": "Nilüfer", "also": ["Beşevler Petunya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bursa-Nilüfer Zeki Müren Güzel Sanatlar Lisesi", "kind": "school", "lat": 40.215195, "lon": 28.918376, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cumhuriyet Parkı ve Çiğdem Parkı", "kind": "park", "lat": 40.222435, "lon": 28.976145, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Durusoy Parkı", "kind": "park", "lat": 40.220422, "lon": 28.97075, "town": "Nilüfer", "also": ["Cumhuriyet Durusoy Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mine Parkı", "kind": "park", "lat": 40.22285, "lon": 28.965279, "town": "Nilüfer", "also": ["Cumhuriyet Mine Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Podyum Park", "kind": "park", "lat": 40.226154, "lon": 28.969646, "town": "Nilüfer", "also": ["Cumhuriyet Podyum Park"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yasemin Parkı", "kind": "park", "lat": 40.218006, "lon": 28.97567, "town": "Nilüfer", "also": ["Cumhuriyet Yasemin Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cumhuriyet Parkı", "kind": "park", "lat": 40.168194, "lon": 28.920732, "town": "Nilüfer", "also": ["Çalı Cumhuriyet Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İlker Çelikcan Parkı", "kind": "park", "lat": 40.170915, "lon": 28.916361, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Azerbaycan Parkı", "kind": "park", "lat": 40.203585, "lon": 28.989259, "town": "Nilüfer", "also": ["Çamlıca Azerbaycan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mimoza Çocuk Parkı", "kind": "park", "lat": 40.199224, "lon": 28.982377, "town": "Nilüfer", "also": ["Çamlıca Mimoza Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüfer Belediyesi Çamlıca Halı Saha", "kind": "sport", "lat": 40.191611, "lon": 28.978948, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çiçek Parkı", "kind": "park", "lat": 40.218044, "lon": 28.910807, "town": "Nilüfer", "also": ["29 Ekim Çiçek Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dağçiçeği Parkı", "kind": "park", "lat": 40.230043, "lon": 28.918946, "town": "Nilüfer", "also": ["Altınşehir Dağçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirci Parkı", "kind": "park", "lat": 40.178313, "lon": 28.940886, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Durusoy Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.220308, "lon": 28.970659, "town": "Nilüfer", "also": ["Cumhuriyet Durusoy Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Eğridere Parkı", "kind": "park", "lat": 40.221234, "lon": 28.990277, "town": "Nilüfer", "also": ["Esentepe Eğridere Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ertuğrul Parkı", "kind": "park", "lat": 40.21615, "lon": 28.926587, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hanımeli Parkı", "kind": "park", "lat": 40.225948, "lon": 28.982269, "town": "Nilüfer", "also": ["Esentepe Hanımeli Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İhsaniye Dinlenme Parkı", "kind": "park", "lat": 40.222622, "lon": 28.993774, "town": "Nilüfer", "also": ["Esentepe İhsaniye Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karaçam Parkı", "kind": "park", "lat": 40.2248, "lon": 28.987757, "town": "Nilüfer", "also": ["Esentepe Karaçam Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fethiye Çamlık Parkı", "kind": "park", "lat": 40.232074, "lon": 28.977049, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fethiye Spor Tesisleri", "kind": "sport", "lat": 40.234593, "lon": 28.972589, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gözde Parkı", "kind": "park", "lat": 40.203306, "lon": 28.981015, "town": "Nilüfer", "also": ["Konak Gözde Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barış Parkı", "kind": "park", "lat": 40.214063, "lon": 28.989696, "town": "Nilüfer", "also": ["İhsaniye Barış Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ihlamur Çocuk Parkı", "kind": "park", "lat": 40.218138, "lon": 28.991552, "town": "Nilüfer", "also": ["İhsaniye Ihlamur Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İhsaniye Çocuk ve Dinlenme Parkı", "kind": "park", "lat": 40.218428, "lon": 28.98379, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ortanca Parkı", "kind": "park", "lat": 40.223643, "lon": 28.979882, "town": "Nilüfer", "also": ["İhsaniye Ortanca Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Star Park Çocuk Oyun Alanı ve Koşu Yolu", "kind": "park", "lat": 40.217893, "lon": 28.978894, "town": "Nilüfer", "also": ["İhsaniye Star Park Çocuk Oyun Alanı ve Koşu Yolu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Üç Fidan Parkı", "kind": "park", "lat": 40.212599, "lon": 28.985826, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yonca Parkı ve Koşu Yolu", "kind": "park", "lat": 40.222836, "lon": 28.984664, "town": "Nilüfer", "also": ["İhsaniye Yonca Parkı ve Koşu Yolu"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karaman Çocuk Oyun Parkı", "kind": "park", "lat": 40.21378, "lon": 28.999759, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Açelya Parkı", "kind": "park", "lat": 40.202352, "lon": 28.976756, "town": "Nilüfer", "also": ["Konak Açelya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Beşevler Bölge Parkı ve Spor Tesisleri", "kind": "sport", "lat": 40.206077, "lon": 28.973142, "town": "Nilüfer", "also": ["Konak Beşevler Bölge Parkı ve Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gökpınar Çocuk Parkı", "kind": "park", "lat": 40.206524, "lon": 28.989605, "town": "Nilüfer", "also": ["Konak Gökpınar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gözde Parkı ve Basket Sahası", "kind": "park", "lat": 40.20331, "lon": 28.98105, "town": "Nilüfer", "also": ["Konak Gözde Parkı ve Basket Sahası"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Konak Parkı ve Koşu Yolu", "kind": "park", "lat": 40.208647, "lon": 28.977788, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüfer Süt Parkı (Ata Park)", "kind": "park", "lat": 40.211501, "lon": 28.990483, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Menekşe Parkı", "kind": "park", "lat": 40.215446, "lon": 28.973375, "town": "Nilüfer", "also": ["Barış Menekşe Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Minareli Çavuş Spor Tesisleri", "kind": "sport", "lat": 40.233732, "lon": 28.94226, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Minareli Çavuş Parkı", "kind": "park", "lat": 40.247405, "lon": 28.941378, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Açelya Parkı", "kind": "park", "lat": 40.192412, "lon": 28.993451, "town": "Nilüfer", "also": ["Odunluk Açelya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İnesi Parkı", "kind": "park", "lat": 40.239142, "lon": 28.908651, "town": "Nilüfer", "also": ["Özlüce İnesi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tuna İmam Hatip Ortaokulu", "kind": "school", "lat": 40.216343, "lon": 28.810656, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirci Parkı", "kind": "park", "lat": 40.189274, "lon": 28.943689, "town": "Nilüfer", "also": ["Üçevler Demirci Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Üçevler Parkı", "kind": "park", "lat": 40.19646, "lon": 28.951144, "town": "Nilüfer", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ardıç Parkı", "kind": "park", "lat": 40.228392, "lon": 28.910365, "town": "Nilüfer", "also": ["Yüzüncüyıl Ardıç Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hanımeli Parkı", "kind": "park", "lat": 40.21812, "lon": 28.891165, "town": "Nilüfer", "also": ["Yüzüncüyıl Hanımeli Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şebnem Parkı", "kind": "park", "lat": 40.218547, "lon": 28.898496, "town": "Nilüfer", "also": ["Yüzüncüyıl Şebnem Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Necati Yılmaz Parkı", "kind": "park", "lat": 39.907303, "lon": 28.981751, "town": "Orhaneli", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osman Çakır Parkı", "kind": "park", "lat": 39.898686, "lon": 28.988761, "town": "Orhaneli", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Orhaneli Terminali", "kind": "transit", "lat": 39.900195, "lon": 28.991578, "town": "Orhaneli", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bosch Parkı", "kind": "park", "lat": 39.907641, "lon": 28.984423, "town": "Orhaneli", "also": ["Gazipaşa Bosch Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yıldız Havuzu Meydanı", "kind": "place", "lat": 39.903049, "lon": 28.98939, "town": "Orhaneli", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atatürk İlkokulu", "kind": "school", "lat": 40.49585, "lon": 29.310035, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Engelliler Parkı", "kind": "park", "lat": 40.502235, "lon": 29.309865, "town": "Orhangazi", "also": ["Arapzade Engelliler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Koç Ortaokulu", "kind": "school", "lat": 40.501428, "lon": 29.299461, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Orhanbey Ortaokulu", "kind": "school", "lat": 40.493465, "lon": 29.302999, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Turgut Ünlü Açık Hava Tiyatrosu", "kind": "place", "lat": 40.500929, "lon": 29.313908, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cumhuriyet Meydanı", "kind": "place", "lat": 40.490511, "lon": 29.308474, "town": "Orhangazi", "also": ["Muradiye Cumhuriyet Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Kıdemli Başçavuş Hüseyin Turan Parkı", "kind": "park", "lat": 40.480178, "lon": 29.303723, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tekke Cami ve Mehmet Akif Ersoy Parkı", "kind": "park", "lat": 40.490486, "lon": 29.305471, "town": "Orhangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunuslu Parkı", "kind": "park", "lat": 40.486205, "lon": 29.30938, "town": "Orhangazi", "also": ["Camiikebir Yunuslu Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tarım İl Müdürlüğü", "kind": "office", "lat": 40.22259, "lon": 29.003794, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Adalet Meydanı", "kind": "place", "lat": 40.225343, "lon": 29.006458, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Bey Köy Çocuk Oyun Alanı ve Futbol Sahası", "kind": "sport", "lat": 40.294843, "lon": 28.994809, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çamlı Parkı", "kind": "park", "lat": 40.240439, "lon": 28.973575, "town": "Osmangazi", "also": ["Akpınar Çamlı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gürçay Parkı", "kind": "park", "lat": 40.250268, "lon": 28.970253, "town": "Osmangazi", "also": ["Akpınar Gürçay Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Alacahırka Parkı", "kind": "park", "lat": 40.183141, "lon": 29.049087, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Alaşar Caddesi Dinlenme Parkı", "kind": "park", "lat": 40.28002, "lon": 29.061712, "town": "Osmangazi", "also": ["Alaşarköy Alaşar Caddesi Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Arı Maya Çocuk Parkı", "kind": "park", "lat": 40.280087, "lon": 29.06393, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bülbül Parkı", "kind": "park", "lat": 40.208528, "lon": 29.034181, "town": "Osmangazi", "also": ["Alemdar Bülbül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cimen Çocuk Parkı", "kind": "park", "lat": 40.212137, "lon": 29.035782, "town": "Osmangazi", "also": ["Alemdar Cimen Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüfer Çocuk Parkı", "kind": "park", "lat": 40.214816, "lon": 29.041284, "town": "Osmangazi", "also": ["Alemdar Nilüfer Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Merve Parkı", "kind": "park", "lat": 40.179067, "lon": 29.060963, "town": "Osmangazi", "also": ["Alipaşa Merve Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Afacan Parkı", "kind": "park", "lat": 40.215468, "lon": 29.066725, "town": "Osmangazi", "also": ["Altınova Afacan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Altınova Parkı", "kind": "park", "lat": 40.221862, "lon": 29.064286, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Piyade Er Hakan Söylemez Parkı", "kind": "park", "lat": 40.220785, "lon": 29.068542, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ulu Park", "kind": "park", "lat": 40.19116, "lon": 29.049999, "town": "Osmangazi", "also": ["Altıparmak Ulu Park"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Armutköy Üretici Pazarı Futbol Sahası", "kind": "sport", "lat": 40.265766, "lon": 29.033461, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atıcılar Çocuk Parkı", "kind": "park", "lat": 40.19934, "lon": 29.080622, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Atıcılar Parkı", "kind": "park", "lat": 40.19933, "lon": 29.080608, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Aydede Parkı", "kind": "park", "lat": 40.199575, "lon": 29.0832, "town": "Osmangazi", "also": ["Atıcılar Aydede Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Avdancık Futbol Sahası", "kind": "sport", "lat": 40.289335, "lon": 29.173614, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Avdancık Çocuk Parkı", "kind": "park", "lat": 40.293844, "lon": 29.17002, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ayten Bozkaya İlkokulu ve Ortaokulu", "kind": "school", "lat": 40.213827, "lon": 29.068147, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bulut Parkı", "kind": "park", "lat": 40.234643, "lon": 28.993405, "town": "Osmangazi", "also": ["Bağlarbaşı Bulut Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Parkı", "kind": "park", "lat": 40.237215, "lon": 28.989134, "town": "Osmangazi", "also": ["Bağlarbaşı Papatya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bakım Sokak Parkı", "kind": "park", "lat": 40.233504, "lon": 28.982855, "town": "Osmangazi", "also": ["Bağlarbaşı Bakım Sokak Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bozcaada Parkı", "kind": "park", "lat": 40.239463, "lon": 28.99371, "town": "Osmangazi", "also": ["Bağlarbaşı Bozcaada Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bağlarbaşı Piknik Alanı", "kind": "park", "lat": 40.231016, "lon": 28.993235, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Tureler Çocuk Parkı", "kind": "park", "lat": 40.202838, "lon": 29.066989, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hanımeli Parkı", "kind": "park", "lat": 40.199843, "lon": 29.065926, "town": "Osmangazi", "also": ["Bahar Hanımeli Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Başaran Parkı", "kind": "park", "lat": 40.208477, "lon": 29.072189, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bülbül Çocuk Parkı", "kind": "park", "lat": 40.208515, "lon": 29.034154, "town": "Osmangazi", "also": ["Alemdar Bülbül Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bülbül Sokak Çocuk Parkı", "kind": "park", "lat": 40.247738, "lon": 29.001617, "town": "Osmangazi", "also": ["Güneştepe Bülbül Sokak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yüzbaşı Doğan Sevinç Parkı", "kind": "park", "lat": 40.245564, "lon": 29.029061, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Goncagül Parkı", "kind": "park", "lat": 40.197319, "lon": 29.016528, "town": "Osmangazi", "also": ["Çekirge Goncagül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "THK Süleyman Çelebi Parkı", "kind": "park", "lat": 40.201267, "lon": 29.027789, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ayazma Çocuk Parkı", "kind": "park", "lat": 40.244447, "lon": 29.030572, "town": "Osmangazi", "also": ["Çeltikköy Ayazma Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çeltik Halı Saha", "kind": "sport", "lat": 40.248577, "lon": 29.027265, "town": "Osmangazi", "also": ["Çeltikköy Çeltik Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınarlı Parkı ve Semt Pazarı", "kind": "park", "lat": 40.246191, "lon": 28.97048, "town": "Osmangazi", "also": ["Akpınar Çınarlı Parkı ve Semt Pazarı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çırpan Parkı", "kind": "park", "lat": 40.1959, "lon": 29.053285, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çiçek Parkı", "kind": "park", "lat": 40.209245, "lon": 29.053481, "town": "Osmangazi", "also": ["Çiftehavuzlar Çiçek Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Erkan Bamur Çocuk Parkı", "kind": "park", "lat": 40.210538, "lon": 29.050061, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Piyade Er Cüneyt Sinan Çocuk Parkı", "kind": "park", "lat": 40.205617, "lon": 29.049972, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çukurca Çocuk Parkı", "kind": "park", "lat": 40.235349, "lon": 29.036377, "town": "Osmangazi", "also": ["Çukurcaköy Çukurca Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çukurca Mesire Alanı", "kind": "park", "lat": 40.239553, "lon": 29.040094, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirtaş Barbaros Güleç Çocuk Parkı", "kind": "park", "lat": 40.268064, "lon": 29.100206, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barbaros Çocuk Parkı", "kind": "park", "lat": 40.273933, "lon": 29.098498, "town": "Osmangazi", "also": ["Demirtaş Barbaros Barbaros Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Başak Çocuk Parkı", "kind": "park", "lat": 40.270129, "lon": 29.099872, "town": "Osmangazi", "also": ["Demirtaş Barbaros Başak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cemre Parkı", "kind": "park", "lat": 40.270483, "lon": 29.097108, "town": "Osmangazi", "also": ["Demirtaş Barbaros Cemre Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İbrahim Ürgün Parkı", "kind": "park", "lat": 40.272482, "lon": 29.100561, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İsmet Kutluay Parkı", "kind": "park", "lat": 40.27298, "lon": 29.099866, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yiğit Çocuk Parkı", "kind": "park", "lat": 40.275005, "lon": 29.103607, "town": "Osmangazi", "also": ["Demirtaş Barbaros Yiğit Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cumhuriyet Parkı", "kind": "park", "lat": 40.270559, "lon": 29.090187, "town": "Osmangazi", "also": ["Demirtaş Cumhuriyet Cumhuriyet Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Poland Haşimov Parkı", "kind": "park", "lat": 40.270044, "lon": 29.088925, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirtaş Dumlupınar Yeni Çocuk Parkı", "kind": "park", "lat": 40.273502, "lon": 29.082656, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirtaş Kıran Parkı", "kind": "park", "lat": 40.273956, "lon": 29.096406, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demirtaş Yüzme Havuzu ve Spor Kompleksi", "kind": "sport", "lat": 40.26304, "lon": 29.100141, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Menekşe Parkı", "kind": "park", "lat": 40.189912, "lon": 29.072283, "town": "Osmangazi", "also": ["Demirtaşpaşa Menekşe Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Akçaköy Çocuk Parkı", "kind": "park", "lat": 40.275333, "lon": 29.087676, "town": "Osmangazi", "also": ["Demirtaş Sakarya Akçaköy Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Okul 1. Sokak Parkı", "kind": "park", "lat": 40.272474, "lon": 29.091679, "town": "Osmangazi", "also": ["Demirtaş Sakarya Okul 1. Sokak Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zafer Çocuk Parkı", "kind": "park", "lat": 40.274885, "lon": 29.089278, "town": "Osmangazi", "also": ["Demirtaş Sakarya Zafer Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zafer Parkı", "kind": "park", "lat": 40.274849, "lon": 29.089262, "town": "Osmangazi", "also": ["Demirtaş Sakarya Zafer Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dereçavuş Çocuk Parkı", "kind": "park", "lat": 40.276897, "lon": 29.006071, "town": "Osmangazi", "also": ["Dereçavuşköy Dereçavuş Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tomurcuk Çocuk Parkı", "kind": "park", "lat": 40.277152, "lon": 29.00795, "town": "Osmangazi", "also": ["Dereçavuşköy Tomurcuk Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gümüş Parkı", "kind": "park", "lat": 40.205421, "lon": 29.002032, "town": "Osmangazi", "also": ["Dikkaldırım Gümüş Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hat Çocuk Parkı", "kind": "park", "lat": 40.20751, "lon": 29.016485, "town": "Osmangazi", "also": ["Dikkaldırım Hat Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hurmacı Çocuk Parkı", "kind": "park", "lat": 40.205381, "lon": 29.013834, "town": "Osmangazi", "also": ["Dikkaldırım Hurmacı Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hürriyet Çocuk Parkı", "kind": "park", "lat": 40.204363, "lon": 29.006433, "town": "Osmangazi", "also": ["Dikkaldırım Hürriyet Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Lala Çocuk Parkı", "kind": "park", "lat": 40.207712, "lon": 29.006925, "town": "Osmangazi", "also": ["Dikkaldırım Lala Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Lalezar Parkı", "kind": "park", "lat": 40.206321, "lon": 29.013004, "town": "Osmangazi", "also": ["Dikkaldırım Lalezar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Stad Parkı", "kind": "park", "lat": 40.208688, "lon": 29.009455, "town": "Osmangazi", "also": ["Dikkaldırım Stad Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zümrüt Çocuk Parkı", "kind": "park", "lat": 40.206768, "lon": 29.007964, "town": "Osmangazi", "also": ["Dikkaldırım Zümrüt Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dobruca Halı Saha Tesisi", "kind": "sport", "lat": 40.185464, "lon": 29.000646, "town": "Osmangazi", "also": ["Doburca Dobruca Halı Saha Tesisi"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Doğanevler Çocuk Parkı", "kind": "park", "lat": 40.240856, "lon": 29.083308, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Doğanevler Dumlupınar Çocuk Parkı", "kind": "park", "lat": 40.240691, "lon": 29.087723, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kanberler Cami ve Parkı", "kind": "park", "lat": 40.185997, "lon": 29.073864, "town": "Osmangazi", "also": ["Ebu İshak Kanberler Cami ve Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Elmasbahçeler Parkı", "kind": "park", "lat": 40.187931, "lon": 29.076941, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İncirli Çocuk Parkı", "kind": "park", "lat": 40.259705, "lon": 28.968377, "town": "Osmangazi", "also": ["Emek Adnan Menderes İncirli Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kartopu Çocuk Parkı", "kind": "park", "lat": 40.259079, "lon": 28.965122, "town": "Osmangazi", "also": ["Emek Adnan Menderes Kartopu Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Küçük Çamlık ve Mehmet Akif Ersoy Parkı", "kind": "park", "lat": 40.253331, "lon": 28.960026, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Jandarma Uzman Çavuş Yusuf Tüfekçi Parkı", "kind": "park", "lat": 40.256768, "lon": 28.962769, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Akasya Çocuk Parkı", "kind": "park", "lat": 40.263422, "lon": 28.961156, "town": "Osmangazi", "also": ["Emek Fatih Sultan Mehmet Akasya Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karayel Çocuk Parkı", "kind": "park", "lat": 40.261467, "lon": 28.953518, "town": "Osmangazi", "also": ["Emek Fatih Sultan Mehmet Karayel Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karayel Yürüyüş Parkı", "kind": "park", "lat": 40.262085, "lon": 28.956366, "town": "Osmangazi", "also": ["Emek Fatih Sultan Mehmet Karayel Yürüyüş Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Ayhan Yıldız Parkı", "kind": "park", "lat": 40.260819, "lon": 28.960928, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Anadolu Parkı", "kind": "park", "lat": 40.192832, "lon": 29.093082, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Emek Zekai Gümüşdiş Dinlenme Parkı", "kind": "park", "lat": 40.255878, "lon": 28.954513, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Emre Parkı", "kind": "park", "lat": 40.24362, "lon": 29.071103, "town": "Osmangazi", "also": ["Panayır Emre Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fatih Dinlenme Parkı", "kind": "park", "lat": 40.214632, "lon": 29.058242, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fatih Çocuk Parkı", "kind": "park", "lat": 40.215256, "lon": 29.057405, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meşeli Çocuk Parkı", "kind": "park", "lat": 40.209637, "lon": 29.056662, "town": "Osmangazi", "also": ["Fatih Meşeli Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hocahasan Çocuk Parkı ve Camii", "kind": "park", "lat": 40.191165, "lon": 29.057041, "town": "Osmangazi", "also": ["Ahmetpaşa Hocahasan Çocuk Parkı ve Camii"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "8. Cumhurbaşkanı Turgut Özal Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.261667, "lon": 28.958607, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Reşat Oyal Kültür Parkı", "kind": "park", "lat": 40.196263, "lon": 29.043595, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Çocuk Parkı", "kind": "park", "lat": 40.274812, "lon": 28.944415, "town": "Osmangazi", "also": ["Geçit Çınar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İpek Çocuk Parkı", "kind": "park", "lat": 40.271731, "lon": 28.947288, "town": "Osmangazi", "also": ["Geçit İpek Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Koza Çocuk Parkı", "kind": "park", "lat": 40.268257, "lon": 28.953693, "town": "Osmangazi", "also": ["Geçit Koza Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Onur Çocuk Parkı", "kind": "park", "lat": 40.264779, "lon": 28.955291, "town": "Osmangazi", "also": ["Geçit Onur Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Poyraz Çocuk Parkı", "kind": "park", "lat": 40.262546, "lon": 28.955143, "town": "Osmangazi", "also": ["Geçit Poyraz Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Geçit Parkı", "kind": "park", "lat": 40.272152, "lon": 28.944786, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güven Parkı", "kind": "park", "lat": 40.202136, "lon": 29.073966, "town": "Osmangazi", "also": ["Gülbahçe Güven Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gülpınar Parkı", "kind": "park", "lat": 40.247782, "lon": 29.070195, "town": "Osmangazi", "also": ["Panayır Gülpınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gündoğdu Selvi Çocuk Parkı", "kind": "park", "lat": 40.332831, "lon": 29.025331, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ceren Parkı", "kind": "park", "lat": 40.254586, "lon": 29.003807, "town": "Osmangazi", "also": ["Güneştepe Ceren Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Çocuk Parkı", "kind": "park", "lat": 40.256527, "lon": 28.998235, "town": "Osmangazi", "also": ["Güneştepe Çınar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dolunay Çocuk Parkı", "kind": "park", "lat": 40.255742, "lon": 29.003306, "town": "Osmangazi", "also": ["Güneştepe Dolunay Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fidan Çocuk Parkı", "kind": "park", "lat": 40.249916, "lon": 29.003853, "town": "Osmangazi", "also": ["Güneştepe Fidan Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güneş Çocuk Parkı", "kind": "park", "lat": 40.258455, "lon": 28.995216, "town": "Osmangazi", "also": ["Güneştepe Güneş Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güneştepe Parkı", "kind": "park", "lat": 40.251974, "lon": 29.001159, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Günışığı Parkı", "kind": "park", "lat": 40.253076, "lon": 29.003574, "town": "Osmangazi", "also": ["Güneştepe Günışığı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meşe Çocuk Parkı", "kind": "park", "lat": 40.256022, "lon": 29.001008, "town": "Osmangazi", "also": ["Güneştepe Meşe Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Reyyan Çocuk Parkı", "kind": "park", "lat": 40.256584, "lon": 28.995528, "town": "Osmangazi", "also": ["Güneştepe Reyyan Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şentepe Çocuk Parkı", "kind": "park", "lat": 40.253247, "lon": 28.995409, "town": "Osmangazi", "also": ["Güneştepe Şentepe Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güneştepe Parkı", "kind": "park", "lat": 40.253947, "lon": 29.005696, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Halay Parkı ve Farabi Camii", "kind": "park", "lat": 40.248062, "lon": 28.964318, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hamitler Asya Çocuk Parkı", "kind": "park", "lat": 40.253355, "lon": 28.979883, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gülistan Çocuk Parkı", "kind": "park", "lat": 40.247526, "lon": 28.989146, "town": "Osmangazi", "also": ["Hamitler Gülistan Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kiraz Çocuk Parkı", "kind": "park", "lat": 40.246666, "lon": 28.999902, "town": "Osmangazi", "also": ["Hamitler Kiraz Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Lavanta Çocuk Parkı", "kind": "park", "lat": 40.2413, "lon": 29.000178, "town": "Osmangazi", "also": ["Hamitler Lavanta Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Çocuk Parkı", "kind": "park", "lat": 40.244307, "lon": 28.977312, "town": "Osmangazi", "also": ["Hamitler Papatya Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Parkı", "kind": "park", "lat": 40.242953, "lon": 29.000638, "town": "Osmangazi", "also": ["Hamitler Papatya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Begonya Çocuk Parkı", "kind": "park", "lat": 40.198476, "lon": 29.010218, "town": "Osmangazi", "also": ["Hüdavendigar Begonya Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cakal Deresi Parkı ve Otopark", "kind": "park", "lat": 40.196219, "lon": 29.011058, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Çocuk Parkı", "kind": "park", "lat": 40.203269, "lon": 29.013048, "town": "Osmangazi", "also": ["Hüdavendigar Çınar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gelincik Çocuk Parkı", "kind": "park", "lat": 40.200309, "lon": 29.007406, "town": "Osmangazi", "also": ["Hüdavendigar Gelincik Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hüdavendigar Parkı", "kind": "park", "lat": 40.201819, "lon": 29.001139, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kiremitli Çocuk Parkı", "kind": "park", "lat": 40.201953, "lon": 29.011625, "town": "Osmangazi", "also": ["Hüdavendigar Kiremitli Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmangazi Spor Tesisleri", "kind": "sport", "lat": 40.196492, "lon": 29.004685, "town": "Osmangazi", "also": ["Hüdavendigar Osmangazi Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Seyirtepe Çocuk Parkı", "kind": "park", "lat": 40.203109, "lon": 29.018338, "town": "Osmangazi", "also": ["Hüdavendigar Seyirtepe Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hürriyet Meydanı", "kind": "place", "lat": 40.22119, "lon": 29.004419, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Vahdettin Cebel Parkı", "kind": "park", "lat": 40.220297, "lon": 29.005015, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bursa Anadolu Erkek Lisesi", "kind": "school", "lat": 40.180862, "lon": 29.062291, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İsmetiye İtimat Çocuk Parkı", "kind": "park", "lat": 40.265834, "lon": 29.109996, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dere Parkı", "kind": "park", "lat": 40.261745, "lon": 29.109925, "town": "Osmangazi", "also": ["İsmetiye Dere Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İsmetiye Spor Tesisi", "kind": "sport", "lat": 40.258017, "lon": 29.108921, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İstiklal Çocuk Parkı", "kind": "park", "lat": 40.220706, "lon": 29.007687, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Adalet Çocuk Parkı", "kind": "park", "lat": 40.225316, "lon": 29.007264, "town": "Osmangazi", "also": ["İstiklal Adalet Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Istiklal Çocuk Parkı", "kind": "park", "lat": 40.220705, "lon": 29.007689, "town": "Osmangazi", "also": ["İstiklal Istiklal Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kanarya Çocuk Parkı", "kind": "park", "lat": 40.228936, "lon": 29.002682, "town": "Osmangazi", "also": ["Adalet Kanarya Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karaağaç Parkı", "kind": "park", "lat": 40.199775, "lon": 29.004962, "town": "Osmangazi", "also": ["Hüdavendigar Karaağaç Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karabalçık Çocuk Parkı", "kind": "park", "lat": 40.308682, "lon": 29.095311, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karabalçık Futbol Sahası", "kind": "sport", "lat": 40.308485, "lon": 29.098159, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çıtır Çocuk Parkı", "kind": "park", "lat": 40.206058, "lon": 29.065176, "town": "Osmangazi", "also": ["Kemerçeşme Çıtır Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kemerçeşme Meydanı", "kind": "place", "lat": 40.204675, "lon": 29.063009, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kısmet Parkı", "kind": "park", "lat": 40.239429, "lon": 28.996939, "town": "Osmangazi", "also": ["Hamitler Kısmet Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Haşim İşçan Bisaş Parkı", "kind": "park", "lat": 40.188308, "lon": 29.052057, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tahsin Şen Parkı", "kind": "park", "lat": 40.215406, "lon": 29.075732, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Küçükbalıklı Parkı", "kind": "park", "lat": 40.220791, "lon": 29.068434, "town": "Osmangazi", "also": ["Altınova Küçükbalıklı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Belde Çocuk Parkı", "kind": "park", "lat": 40.207946, "lon": 29.019938, "town": "Osmangazi", "also": ["Kükürtlü Belde Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nasrettin Hoca Çocuk Parkı", "kind": "park", "lat": 40.203286, "lon": 29.028986, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kültür Park ve Hamitler Mesire Alanı", "kind": "park", "lat": 40.240757, "lon": 28.987095, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Eda Çocuk Parkı", "kind": "park", "lat": 40.201367, "lon": 29.052776, "town": "Osmangazi", "also": ["Küplüpınar Eda Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Köymen Çocuk Parkı", "kind": "park", "lat": 40.204696, "lon": 29.054662, "town": "Osmangazi", "also": ["Küplüpınar Köymen Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Öğretmen Çocuk Parkı", "kind": "park", "lat": 40.200685, "lon": 29.060538, "town": "Osmangazi", "also": ["Küplüpınar Öğretmen Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeni Yapılan Parkı", "kind": "park", "lat": 40.22322, "lon": 29.023972, "town": "Osmangazi", "also": ["Mehmet Akif Yeni Yapılan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mehtap Çocuk Parkı", "kind": "park", "lat": 40.178854, "lon": 29.064306, "town": "Osmangazi", "also": ["Maksem Mehtap Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mutlular Doğa Parkı", "kind": "park", "lat": 40.222016, "lon": 29.017689, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meliha Hadi Türkay Parkı", "kind": "park", "lat": 40.250664, "lon": 28.977634, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Merinos Kültür Parkı", "kind": "park", "lat": 40.198564, "lon": 29.053958, "town": "Osmangazi", "also": ["Santral Garaj Merinos Kültür Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Muradiye Parkı Muradiye Dinlenme ve Çocuk Parkı", "kind": "park", "lat": 40.190038, "lon": 29.04633, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Orhangazi Parkı", "kind": "park", "lat": 40.183746, "lon": 29.06345, "town": "Osmangazi", "also": ["Nalbantoğlu Orhangazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüferköy Akyüz ve Aladağ Çocuk Parkı", "kind": "park", "lat": 40.288254, "lon": 28.94454, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüferköy Fulya Çocuk Parkı", "kind": "park", "lat": 40.286103, "lon": 28.944879, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nergiz Çocuk Parkı", "kind": "park", "lat": 40.290613, "lon": 28.941732, "town": "Osmangazi", "also": ["Nilüferköy Nergiz Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüfer Parkı", "kind": "park", "lat": 40.287402, "lon": 28.939683, "town": "Osmangazi", "also": ["Nilüferköy Nilüfer Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nilüferköy Sezgi Çocuk Parkı", "kind": "park", "lat": 40.285919, "lon": 28.948741, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Niyazi Ermutlu Parkı", "kind": "park", "lat": 40.225644, "lon": 29.01, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tophane Parkı", "kind": "park", "lat": 40.187335, "lon": 29.057654, "town": "Osmangazi", "also": ["Osmangazi Tophane Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ovaakça Santral Çocuk Parkı", "kind": "park", "lat": 40.295724, "lon": 29.066573, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ovaakça Merkez Camii Meydanı", "kind": "place", "lat": 40.298992, "lon": 29.058674, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ovaakça Salih Rabiya Özbayer Çocuk Parkı", "kind": "park", "lat": 40.300453, "lon": 29.061921, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hilal Çocuk Parkı", "kind": "park", "lat": 40.298012, "lon": 29.065303, "town": "Osmangazi", "also": ["Ovaakça Santral Hilal Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ciğdem Çocuk Parkı", "kind": "park", "lat": 40.24915, "lon": 29.069759, "town": "Osmangazi", "also": ["Panayır Ciğdem Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cihangazi Parkı", "kind": "park", "lat": 40.241256, "lon": 29.070199, "town": "Osmangazi", "also": ["Panayır Cihangazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mümin Korkmaz Parkı", "kind": "park", "lat": 40.233029, "lon": 29.060341, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nergiz Çocuk Parkı", "kind": "park", "lat": 40.250486, "lon": 29.072634, "town": "Osmangazi", "also": ["Panayır Nergiz Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Panayır Çocuk Parkı", "kind": "park", "lat": 40.251991, "lon": 29.07206, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Panayır Spor Tesisi", "kind": "sport", "lat": 40.25068, "lon": 29.061641, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yavuz Çocuk Parkı", "kind": "park", "lat": 40.244889, "lon": 29.071121, "town": "Osmangazi", "also": ["Panayır Yavuz Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tarihi Pınarbaşı Parkı", "kind": "park", "lat": 40.181825, "lon": 29.053753, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Remzi Dikenci Çocuk Parkı", "kind": "park", "lat": 40.214496, "lon": 29.063577, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demokrasi Meydanı", "kind": "place", "lat": 40.188169, "lon": 29.061029, "town": "Osmangazi", "also": ["Reyhan Demokrasi Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "11 Eylül Parkı", "kind": "park", "lat": 40.19809, "lon": 29.061629, "town": "Osmangazi", "also": ["Santral Garaj 11 Eylül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmangazi Kent Meydanı", "kind": "place", "lat": 40.196493, "lon": 29.060273, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erbol Spor Tesisleri", "kind": "sport", "lat": 40.202446, "lon": 29.071264, "town": "Osmangazi", "also": ["Selamet Erbol Spor Tesisleri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Haydar Aliyev Parkı", "kind": "park", "lat": 40.174104, "lon": 29.119606, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gonca Çocuk Parkı", "kind": "park", "lat": 40.200958, "lon": 29.070103, "town": "Osmangazi", "also": ["Selamet Gonca Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Selamet Çocuk Parkı", "kind": "park", "lat": 40.20468, "lon": 29.073851, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İntizam Parkı", "kind": "park", "lat": 40.193209, "lon": 29.053809, "town": "Osmangazi", "also": ["Selimiye İntizam Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Selimiye Parkı", "kind": "park", "lat": 40.191127, "lon": 29.053193, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sevda Çocuk Parkı", "kind": "park", "lat": 40.212013, "lon": 29.032944, "town": "Osmangazi", "also": ["Sırameşeler Sevda Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sevda Parkı", "kind": "park", "lat": 40.212015, "lon": 29.03297, "town": "Osmangazi", "also": ["Sırameşeler Sevda Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Soylular Parkı", "kind": "park", "lat": 40.211928, "lon": 29.029186, "town": "Osmangazi", "also": ["Sırameşeler Soylular Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Başak Çocuk Parkı", "kind": "park", "lat": 40.213337, "lon": 29.047484, "town": "Osmangazi", "also": ["Soğanlı Başak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Soğanlı Pazar Yeri ve Otopark", "kind": "groceries", "lat": 40.210466, "lon": 29.044037, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Er Samet Saraç Parkı", "kind": "park", "lat": 40.203449, "lon": 29.047054, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Soğukkuyu Parkı", "kind": "park", "lat": 40.216471, "lon": 29.008299, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Erkan Bamur Parkı", "kind": "park", "lat": 40.210524, "lon": 29.05009, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tuğba Dinlenme Parkı", "kind": "park", "lat": 40.258782, "lon": 28.997791, "town": "Osmangazi", "also": ["Güneştepe Tuğba Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gülpembe Çocuk Parkı", "kind": "park", "lat": 40.205852, "lon": 29.05547, "town": "Osmangazi", "also": ["Tuna Gülpembe Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meltem Dinlenme Parkı", "kind": "park", "lat": 40.211403, "lon": 29.079244, "town": "Osmangazi", "also": ["Veysel Karani Meltem Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Veysel Karani Dinlenme ve Çocuk Parkı", "kind": "park", "lat": 40.206353, "lon": 29.082044, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenibağlar Çocuk Parkı", "kind": "park", "lat": 40.255711, "lon": 28.972756, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çardak Çocuk Parkı", "kind": "park", "lat": 40.258424, "lon": 28.972907, "town": "Osmangazi", "also": ["Yenibağlar Çardak Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hamidiye Çocuk Parkı", "kind": "park", "lat": 40.252646, "lon": 28.976116, "town": "Osmangazi", "also": ["Yenibağlar Hamidiye Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Harbiye Çocuk Parkı", "kind": "park", "lat": 40.252061, "lon": 28.978288, "town": "Osmangazi", "also": ["Yenibağlar Harbiye Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dereboyu Çocuk Parkı", "kind": "park", "lat": 40.256226, "lon": 29.058288, "town": "Osmangazi", "also": ["Yeniceabat Dereboyu Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeniceabat Meydan Parkı", "kind": "park", "lat": 40.258561, "lon": 29.040307, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çamlık Ziraat Parkı", "kind": "park", "lat": 40.227635, "lon": 28.994426, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kartalmış Çocuk Parkı", "kind": "park", "lat": 40.223683, "lon": 28.994815, "town": "Osmangazi", "also": ["Yenikaraman Kartalmış Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mine Parkı", "kind": "park", "lat": 40.225978, "lon": 28.99273, "town": "Osmangazi", "also": ["Yenikaraman Mine Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Turan Mehmet Parkı", "kind": "park", "lat": 40.222315, "lon": 28.99934, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenikaraman Çocuk Parkı", "kind": "park", "lat": 40.221378, "lon": 28.997035, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yonca Çocuk Parkı", "kind": "park", "lat": 40.21842, "lon": 29.000353, "town": "Osmangazi", "also": ["Yenikaraman Yonca Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeni Karaman Ziraat Parkı", "kind": "park", "lat": 40.228924, "lon": 28.992044, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hamitler TOKİ Parkı", "kind": "park", "lat": 40.267387, "lon": 28.983446, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "TOKİ Pazar Yeri", "kind": "groceries", "lat": 40.271403, "lon": 28.982916, "town": "Osmangazi", "also": ["Yenikent TOKİ Pazar Yeri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeni Ay Parkı", "kind": "park", "lat": 40.273697, "lon": 28.986385, "town": "Osmangazi", "also": ["Dereçavuşköy Yeni Ay Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenibahar Çocuk Parkı", "kind": "park", "lat": 40.268352, "lon": 28.984874, "town": "Osmangazi", "also": ["Yenikent Yenibahar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeni Yıl Parkı", "kind": "park", "lat": 40.267264, "lon": 28.980757, "town": "Osmangazi", "also": ["Yenikent Yeni Yıl Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeşil Çizgi Çocuk Parkı", "kind": "park", "lat": 40.221696, "lon": 29.009014, "town": "Osmangazi", "also": ["İstiklal Yeşil Çizgi Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeşilova Meydanı", "kind": "place", "lat": 40.20951, "lon": 29.065351, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunuseli Kıymet Çocuk Parkı", "kind": "park", "lat": 40.256093, "lon": 29.015465, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "23 Nisan Çocuk Parkı", "kind": "park", "lat": 40.259931, "lon": 29.014259, "town": "Osmangazi", "also": ["Yunuseli 23 Nisan Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kumru Dinlenme Parkı", "kind": "park", "lat": 40.250725, "lon": 29.009272, "town": "Osmangazi", "also": ["Yunuseli Kumru Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ladin Parkı", "kind": "park", "lat": 40.243433, "lon": 29.008988, "town": "Osmangazi", "also": ["Yunuseli Ladin Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sarmaşık Çocuk Parkı", "kind": "park", "lat": 40.245964, "lon": 29.01897, "town": "Osmangazi", "also": ["Yunuseli Sarmaşık Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Uçurtma Parkı", "kind": "park", "lat": 40.242256, "lon": 29.010357, "town": "Osmangazi", "also": ["Yunuseli Uçurtma Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Uğur Çocuk Parkı", "kind": "park", "lat": 40.261476, "lon": 29.012015, "town": "Osmangazi", "also": ["Yunuseli Uğur Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunuseli Umut Çocuk Parkı", "kind": "park", "lat": 40.265741, "lon": 29.015741, "town": "Osmangazi", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenişehir İlçe Stadyumu", "kind": "sport", "lat": 40.264144, "lon": 29.641505, "town": "Yenişehir", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Pirinççiler Halı Saha", "kind": "sport", "lat": 40.264069, "lon": 29.656996, "town": "Yenişehir", "also": ["Gündoğan Pirinççiler Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenişehir Belediye Meydanı", "kind": "place", "lat": 40.261726, "lon": 29.65022, "town": "Yenişehir", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Babasultan Parkı", "kind": "park", "lat": 40.266742, "lon": 29.645569, "town": "Yenişehir", "also": ["Yenigün Babasultan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gül Parkı", "kind": "park", "lat": 40.268364, "lon": 29.649858, "town": "Yenişehir", "also": ["Yenigün Gül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kardelen Parkı", "kind": "park", "lat": 40.272958, "lon": 29.648024, "town": "Yenişehir", "also": ["Yenigün Kardelen Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osman Gazi Lisesi", "kind": "school", "lat": 40.265135, "lon": 29.650397, "town": "Yenişehir", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tofaş Basketbol Sahası", "kind": "sport", "lat": 40.269307, "lon": 29.648019, "town": "Yenişehir", "also": ["Yenigün Tofaş Basketbol Sahası"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "11 Eylül Parkı", "kind": "park", "lat": 40.190263, "lon": 29.135239, "town": "Yıldırım", "also": ["Mimarsinan 11 Eylül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "152 Evler Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.185434, "lon": 29.105509, "town": "Yıldırım", "also": ["152evler 152 Evler Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "152 Evler Dinlenme Parkı", "kind": "park", "lat": 40.186125, "lon": 29.107844, "town": "Yıldırım", "also": ["152evler 152 Evler Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "6 Nisan Fetih Parkı", "kind": "park", "lat": 40.181726, "lon": 29.148678, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "75. Yıl Kardelen Parkı", "kind": "park", "lat": 40.18212, "lon": 29.145794, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "75. Yıl Parkı", "kind": "park", "lat": 40.185633, "lon": 29.146688, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "75. Yıl Muharrem Karagöz Spor Parkı", "kind": "park", "lat": 40.182093, "lon": 29.147647, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "75. Yıl Parkı 1", "kind": "park", "lat": 40.185319, "lon": 29.144913, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ahmet Taner Kışlalı Meydanı ve Parkı", "kind": "park", "lat": 40.190142, "lon": 29.087082, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Akasya Parkı", "kind": "park", "lat": 40.190745, "lon": 29.152413, "town": "Yıldırım", "also": ["Yiğitler Akasya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Akpınar Parkı", "kind": "park", "lat": 40.189783, "lon": 29.137373, "town": "Yıldırım", "also": ["Erikli Akpınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Alev Alatlı Sanat Merkezi", "kind": "place", "lat": 40.175618, "lon": 29.068873, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ali Reşat Çavuş Parkı", "kind": "park", "lat": 40.176336, "lon": 29.099464, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Arabayatağı Muhtarlığı ve Çocuk Parkı", "kind": "park", "lat": 40.195348, "lon": 29.128135, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ardıç Parkı", "kind": "park", "lat": 40.20028, "lon": 29.177351, "town": "Yıldırım", "also": ["Demetevler Ardıç Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Aşık Veysel Parkı", "kind": "park", "lat": 40.187143, "lon": 29.151919, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ayçiçeği Parkı", "kind": "park", "lat": 40.215035, "lon": 29.101505, "town": "Yıldırım", "also": ["Millet Ayçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Aydınlıkevler Parkı", "kind": "park", "lat": 40.189325, "lon": 29.124562, "town": "Yıldırım", "also": ["Mimarsinan Aydınlıkevler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ayışığı Parkı", "kind": "park", "lat": 40.184991, "lon": 29.135382, "town": "Yıldırım", "also": ["Erikli Ayışığı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bağlaraltı Parkı ve Sarıkamış Şehitleri Parkı", "kind": "park", "lat": 40.182313, "lon": 29.131126, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bağlar Parkı", "kind": "park", "lat": 40.183599, "lon": 29.13743, "town": "Yıldırım", "also": ["Bağlaraltı Bağlar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bahattin Özgümüş Parkı", "kind": "park", "lat": 40.176064, "lon": 29.119052, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bahçelievler Parkı", "kind": "park", "lat": 40.177547, "lon": 29.117206, "town": "Yıldırım", "also": ["Ertuğrulgazi Bahçelievler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bahtiyar Güneş Parkı", "kind": "park", "lat": 40.177575, "lon": 29.1073, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Balaban Mesire Alanı", "kind": "park", "lat": 40.177915, "lon": 29.152468, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bambu Parkı", "kind": "park", "lat": 40.181911, "lon": 29.142175, "town": "Yıldırım", "also": ["Bağlaraltı Bambu Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barbaros Spor Tesisleri (Bursa Gökdere Millet Bahçesi)", "kind": "sport", "lat": 40.199414, "lon": 29.087114, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Barış Parkı", "kind": "park", "lat": 40.200976, "lon": 29.174022, "town": "Yıldırım", "also": ["Demetevler Barış Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Baruthane Parkı", "kind": "park", "lat": 40.182423, "lon": 29.10361, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Beyazıt Mahalle Konağı Parkı ve Halısaha", "kind": "sport", "lat": 40.189031, "lon": 29.09632, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Beyazıt Parkı", "kind": "park", "lat": 40.186404, "lon": 29.097025, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bizim Parkı", "kind": "park", "lat": 40.180734, "lon": 29.135042, "town": "Yıldırım", "also": ["Bağlaraltı Bizim Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bursa Merkez Fen ve Sosyal Bilimler Anadolu İmam Hatip Lisesi", "kind": "school", "lat": 40.18899, "lon": 29.08789, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Bursa Teknik Üniversitesi Yıldırım Bayezid Yerleşkesi", "kind": "place", "lat": 40.185833, "lon": 29.103851, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Büyük Şehir 152 Evler Parkı", "kind": "park", "lat": 40.189649, "lon": 29.108938, "town": "Yıldırım", "also": ["152evler Büyük Şehir 152 Evler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Büyükşehir Bağlaraltı Parkı", "kind": "park", "lat": 40.183188, "lon": 29.1404, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Büyükşehir Mehmet Güleç Spor Tesisleri", "kind": "sport", "lat": 40.199794, "lon": 29.125953, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Büyükşehir Vakıf Bera Kent Parkı", "kind": "park", "lat": 40.207581, "lon": 29.161392, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Cemal Teoman Parkı ve Halı Saha", "kind": "sport", "lat": 40.176079, "lon": 29.086005, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çamlık ve Çocuk Oyun Parkı", "kind": "park", "lat": 40.170543, "lon": 29.080458, "town": "Yıldırım", "also": ["Teferrüç Çamlık ve Çocuk Oyun Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınaraltı Parkı", "kind": "park", "lat": 40.197723, "lon": 29.135385, "town": "Yıldırım", "also": ["Çınarönü Çınaraltı Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınarönü Parkı", "kind": "park", "lat": 40.193393, "lon": 29.131139, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Parkı", "kind": "park", "lat": 40.177886, "lon": 29.138017, "town": "Yıldırım", "also": ["Fidyekızık Çınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Parkı", "kind": "park", "lat": 40.17093, "lon": 29.0943, "town": "Yıldırım", "also": ["Akçağlayan Çınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Parkı", "kind": "park", "lat": 40.193282, "lon": 29.142941, "town": "Yıldırım", "also": ["Hacivat Çınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çınar Parkı Alim Sk", "kind": "park", "lat": 40.19853, "lon": 29.132328, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çiğdem Çiçeği Parkı ve Ermantaş Camii Bahçesi", "kind": "park", "lat": 40.185937, "lon": 29.153092, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çiğdem Parkı", "kind": "park", "lat": 40.216543, "lon": 29.105208, "town": "Yıldırım", "also": ["Millet Çiğdem Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çimen Parkı", "kind": "park", "lat": 40.199451, "lon": 29.097875, "town": "Yıldırım", "also": ["Kazım Karabekir Çimen Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çobanbey Parkı Özhamaratlar Parkı", "kind": "park", "lat": 40.175126, "lon": 29.073784, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Çocuk Oyun Dinlenme Parkı (Esenevler Caddesi )", "kind": "park", "lat": 40.186559, "lon": 29.147129, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Değirmenönü Çocuk Parkı", "kind": "park", "lat": 40.19342, "lon": 29.175606, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Demir Camii Bahçesi ve Ihlamur Parkı", "kind": "park", "lat": 40.205206, "lon": 29.094799, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Derebahçe Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.179955, "lon": 29.085075, "town": "Yıldırım", "also": ["Davutkadı Derebahçe Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Devetevler Spor Tesisi", "kind": "sport", "lat": 40.198799, "lon": 29.177882, "town": "Yıldırım", "also": ["Demetevler Devetevler Spor Tesisi"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Dr. Murat Gazigil Parkı", "kind": "park", "lat": 40.176282, "lon": 29.110564, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Duaçınar Çocuk Parkı", "kind": "park", "lat": 40.192725, "lon": 29.102085, "town": "Yıldırım", "also": ["Duaçınarı Duaçınar Çocuk Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Duaçınarı Dinlenme Parkı", "kind": "park", "lat": 40.193536, "lon": 29.099778, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ebe Müzeyyen Özcanoğlu Parkı", "kind": "park", "lat": 40.208507, "lon": 29.174164, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ebru Parkı", "kind": "park", "lat": 40.18787, "lon": 29.146473, "town": "Yıldırım", "also": ["Esenevler Ebru Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Eda Parkı", "kind": "park", "lat": 40.18764, "lon": 29.137405, "town": "Yıldırım", "also": ["Erikli Eda Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Eğitim Parkı", "kind": "park", "lat": 40.181312, "lon": 29.107062, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ehlibeyt Camii Bahçesi ve Şehit Yusuf Sel Parkı", "kind": "park", "lat": 40.186337, "lon": 29.120059, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Emirsultan Anadolu Lisesi", "kind": "school", "lat": 40.182477, "lon": 29.082355, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Emirsultan Parkı ve Meydanı", "kind": "park", "lat": 40.180934, "lon": 29.080987, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Emrah Duran Parkı ve Piremir Pazar Yeri", "kind": "park", "lat": 40.169725, "lon": 29.085851, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Engelsiz Parkı ve Kapalı Pazar Yeri", "kind": "park", "lat": 40.187824, "lon": 29.123129, "town": "Yıldırım", "also": ["Mimarsinan Engelsiz Parkı ve Kapalı Pazar Yeri"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erikli Mahalle Konağı ve Parkı", "kind": "park", "lat": 40.187087, "lon": 29.140287, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erikli Parkı", "kind": "park", "lat": 40.186663, "lon": 29.142029, "town": "Yıldırım", "also": ["Esenevler Erikli Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Erikli Spor Parkı", "kind": "park", "lat": 40.187827, "lon": 29.134321, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ertuğrulgazi Camii Bahçesi ve Önemliler Parkı", "kind": "park", "lat": 40.178126, "lon": 29.111334, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fatih Sultan Mehmet Ortaokulu", "kind": "school", "lat": 40.198037, "lon": 29.123653, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ferhat Demir Parkı", "kind": "park", "lat": 40.233455, "lon": 29.122563, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fesleğen Parkı", "kind": "park", "lat": 40.177944, "lon": 29.086019, "town": "Yıldırım", "also": ["Davutkadı Fesleğen Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fevziye Parkı Alanı", "kind": "park", "lat": 40.174831, "lon": 29.068615, "town": "Yıldırım", "also": ["Mollaarap Fevziye Parkı Alanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Fidyekızık Spor Tesisi", "kind": "sport", "lat": 40.181174, "lon": 29.141639, "town": "Yıldırım", "also": ["Bağlaraltı Fidyekızık Spor Tesisi"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gazi Parkı", "kind": "park", "lat": 40.176867, "lon": 29.111881, "town": "Yıldırım", "also": ["Ertuğrulgazi Gazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gelincik Parkı", "kind": "park", "lat": 40.180094, "lon": 29.094021, "town": "Yıldırım", "also": ["Sıracevizler Gelincik Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Goncagül Parkı", "kind": "park", "lat": 40.173277, "lon": 29.111925, "town": "Yıldırım", "also": ["Değirmenlikızık Goncagül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gonca Parkı", "kind": "park", "lat": 40.192081, "lon": 29.157187, "town": "Yıldırım", "also": ["Yiğitler Gonca Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gülbahar Hatun Anaokulu", "kind": "school", "lat": 40.18537, "lon": 29.132717, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Gülçiçek Hatun Kız Anadolu İmamhatip Lisesi", "kind": "school", "lat": 40.197182, "lon": 29.137081, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güllük Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.182338, "lon": 29.118551, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Güneş Parkı", "kind": "park", "lat": 40.190468, "lon": 29.141229, "town": "Yıldırım", "also": ["Esenevler Güneş Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hacı İbrahim Altan Camii ve Huzur Parkı", "kind": "park", "lat": 40.1926, "lon": 29.150982, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hacivat Parkı", "kind": "park", "lat": 40.199931, "lon": 29.141858, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hacivat Parkı 1", "kind": "park", "lat": 40.197581, "lon": 29.146532, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hanımeli Parkı", "kind": "park", "lat": 40.217403, "lon": 29.145897, "town": "Yıldırım", "also": ["Vakıf Hanımeli Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hasan Öztimur İlkokulu", "kind": "school", "lat": 40.184308, "lon": 29.145623, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Haşim İşcan İlkokulu", "kind": "school", "lat": 40.195837, "lon": 29.117344, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hikmet Kılıçaslan Parkı ve Sağlık Parkı", "kind": "park", "lat": 40.182518, "lon": 29.130298, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hocalı Şehitleri Parkı", "kind": "park", "lat": 40.186076, "lon": 29.139992, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Huzur Bahçesi Parkı", "kind": "park", "lat": 40.180407, "lon": 29.13552, "town": "Yıldırım", "also": ["Bağlaraltı Huzur Bahçesi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Işıklar Parkı", "kind": "park", "lat": 40.175673, "lon": 29.077994, "town": "Yıldırım", "also": ["Yenımahalle Işıklar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İbrahim Sever Parkı", "kind": "park", "lat": 40.17866, "lon": 29.115035, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İdris Yılmaz Parkı", "kind": "park", "lat": 40.171418, "lon": 29.105621, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İğde Parkı", "kind": "park", "lat": 40.187541, "lon": 29.14547, "town": "Yıldırım", "also": ["Esenevler İğde Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İncirli Meydanı", "kind": "place", "lat": 40.182806, "lon": 29.084439, "town": "Yıldırım", "also": ["Hacıseyfettin İncirli Meydanı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İpekçiçeği Parkı", "kind": "park", "lat": 40.231316, "lon": 29.123989, "town": "Yıldırım", "also": ["Samanlı İpekçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İsabey Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.210795, "lon": 29.172458, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "İşgir Ortaokulu", "kind": "school", "lat": 40.169357, "lon": 29.088302, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kaplıkaya Cazibe Merkezi", "kind": "place", "lat": 40.176249, "lon": 29.124856, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kaplıkaya Halı Saha", "kind": "sport", "lat": 40.175221, "lon": 29.115146, "town": "Yıldırım", "also": ["Ertuğrulgazi Kaplıkaya Halı Saha"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karagöz Parkı", "kind": "park", "lat": 40.198311, "lon": 29.143843, "town": "Yıldırım", "also": ["Hacivat Karagöz Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karamazak Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.178393, "lon": 29.076803, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karapınar Aziziye Parkı", "kind": "park", "lat": 40.195673, "lon": 29.188079, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karapınar Çocuk Oyun Dinlenme Parkı", "kind": "park", "lat": 40.187283, "lon": 29.18869, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karapınar Muhtarlığı ve Pazar Alanı", "kind": "groceries", "lat": 40.19252, "lon": 29.182717, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karapınar Spor Tesisleri", "kind": "sport", "lat": 40.19077, "lon": 29.184659, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Karapınar Yeşilevler Parkı", "kind": "park", "lat": 40.197199, "lon": 29.185661, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Keyruvan Parkı", "kind": "park", "lat": 40.172562, "lon": 29.07995, "town": "Yıldırım", "also": ["Piremir Keyruvan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kırçiçeği Parkı", "kind": "park", "lat": 40.184987, "lon": 29.093777, "town": "Yıldırım", "also": ["Mehmetakifersoy Kırçiçeği Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Kuşkonmaz Parkı", "kind": "park", "lat": 40.198678, "lon": 29.123548, "town": "Yıldırım", "also": ["Ulus Kuşkonmaz Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Küba Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.197738, "lon": 29.093853, "town": "Yıldırım", "also": ["Kazım Karabekir Küba Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ladin Parkı", "kind": "park", "lat": 40.168653, "lon": 29.090103, "town": "Yıldırım", "also": ["Akçağlayan Ladin Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Lavanta Parkı", "kind": "park", "lat": 40.192374, "lon": 29.191263, "town": "Yıldırım", "also": ["Karapınar Lavanta Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Leylak Parkı", "kind": "park", "lat": 40.199494, "lon": 29.104688, "town": "Yıldırım", "also": ["Yunusemre Leylak Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Leylek Pınarı Parkı", "kind": "park", "lat": 40.207735, "lon": 29.171056, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Maltepe Parkı", "kind": "park", "lat": 40.175743, "lon": 29.100996, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mehmetakifersoy Parkı", "kind": "park", "lat": 40.170592, "lon": 29.095512, "town": "Yıldırım", "also": ["Piremir Mehmetakifersoy Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mehmet Akif Ersoy Parkı ve Pazar Alanı", "kind": "park", "lat": 40.184296, "lon": 29.093087, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mehmet Akif Ersoy Parkı", "kind": "park", "lat": 40.186081, "lon": 29.094404, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mercan Spor Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.177165, "lon": 29.074737, "town": "Yıldırım", "also": ["Namazgah Mercan Spor Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mesken Çocuk Oyun Dinlenme Parkı ve Basket Sahası", "kind": "park", "lat": 40.179133, "lon": 29.110758, "town": "Yıldırım", "also": ["Ertuğrulgazi Mesken Çocuk Oyun Dinlenme Parkı ve Basket Sahası"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meskenspor Halısaha ve Çocuk Parkı", "kind": "sport", "lat": 40.179685, "lon": 29.120976, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mesut Göçmen Spor Tesisleri", "kind": "sport", "lat": 40.215391, "lon": 29.093583, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meşe Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.182259, "lon": 29.133151, "town": "Yıldırım", "also": ["Bağlaraltı Meşe Çocuk Oyun ve Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Meşe Parkı ve Şht. Yrb. Melih Gülova Parkı", "kind": "park", "lat": 40.181869, "lon": 29.134173, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mevlana Anaokulu", "kind": "school", "lat": 40.201676, "lon": 29.114924, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mevlana Kent Parkı", "kind": "park", "lat": 40.207233, "lon": 29.11717, "town": "Yıldırım", "also": ["Samanlı Mevlana Kent Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mevlana Parkı", "kind": "park", "lat": 40.20516, "lon": 29.115565, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Millet Badem Parkı", "kind": "park", "lat": 40.206742, "lon": 29.094312, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Millet Türkan Parkı", "kind": "park", "lat": 40.216827, "lon": 29.094289, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mimarsinan Parkı", "kind": "park", "lat": 40.183365, "lon": 29.126692, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mimoza Parkı", "kind": "park", "lat": 40.189037, "lon": 29.138343, "town": "Yıldırım", "also": ["Erikli Mimoza Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mine Parkı", "kind": "park", "lat": 40.197781, "lon": 29.09542, "town": "Yıldırım", "also": ["Kazım Karabekir Mine Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Muhammet Budaklı Parkı ve Basketbol Sahası", "kind": "sport", "lat": 40.179013, "lon": 29.088987, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Muhsin Yazıcıoğlu Bayrak Parkı", "kind": "park", "lat": 40.177482, "lon": 29.103185, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mustafa Kemal İlhan Sağlıklı Yaşam Parkı", "kind": "park", "lat": 40.212667, "lon": 29.08943, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mümin Gençoğlu 1 İlkokulu", "kind": "school", "lat": 40.176507, "lon": 29.089359, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mümin Gençoğlu 2. İlkokulu", "kind": "school", "lat": 40.192037, "lon": 29.103466, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Mümin Gençoğlu Parkı ve Teleferik İstasyonu", "kind": "park", "lat": 40.171563, "lon": 29.082597, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nafiz Çoşka Talimhane Futbol Sahası", "kind": "sport", "lat": 40.175043, "lon": 29.071189, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Necip Fazıl Kısakürek Anadolu İmam Hatip Lisesi", "kind": "school", "lat": 40.196266, "lon": 29.136925, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Nergis Parkı", "kind": "park", "lat": 40.196713, "lon": 29.099993, "town": "Yıldırım", "also": ["Kazım Karabekir Nergis Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Orkide Parkı", "kind": "park", "lat": 40.210089, "lon": 29.103583, "town": "Yıldırım", "also": ["Yunusemre Orkide Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ortabağlar Parkı", "kind": "park", "lat": 40.185129, "lon": 29.11467, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ortanca Parkı", "kind": "park", "lat": 40.187716, "lon": 29.110971, "town": "Yıldırım", "also": ["Ortabağlar Ortanca Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Osmangazi Parkı", "kind": "park", "lat": 40.178983, "lon": 29.113053, "town": "Yıldırım", "also": ["Ertuğrulgazi Osmangazi Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Öğretmen Ergün Köksalan Doğuç Parkı", "kind": "park", "lat": 40.177539, "lon": 29.123885, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Palmiye Parkı", "kind": "park", "lat": 40.203378, "lon": 29.170535, "town": "Yıldırım", "also": ["Demetevler Palmiye Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Parkı", "kind": "park", "lat": 40.181139, "lon": 29.105459, "town": "Yıldırım", "also": ["Eğitim Papatya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Papatya Parkı", "kind": "park", "lat": 40.174664, "lon": 29.094873, "town": "Yıldırım", "also": ["Zümrütevler Papatya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Petunya Parkı", "kind": "park", "lat": 40.184644, "lon": 29.155492, "town": "Yıldırım", "also": ["Yiğitler Petunya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Pınar Parkı", "kind": "park", "lat": 40.191876, "lon": 29.184708, "town": "Yıldırım", "also": ["Karapınar Pınar Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Rauf Denktaş Parkı ve Demetevler Muhtarlığı", "kind": "park", "lat": 40.205568, "lon": 29.17096, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Reyhan Parkı", "kind": "park", "lat": 40.184205, "lon": 29.083006, "town": "Yıldırım", "also": ["Hacıseyfettin Reyhan Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Rüya Parkı", "kind": "park", "lat": 40.181983, "lon": 29.072154, "town": "Yıldırım", "also": ["Kurtoğlu Rüya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sakarya Parkı", "kind": "park", "lat": 40.219874, "lon": 29.105108, "town": "Yıldırım", "also": ["Millet Sakarya Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sedir Parkı", "kind": "park", "lat": 40.172281, "lon": 29.098238, "town": "Yıldırım", "also": ["Akçağlayan Sedir Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Selçukbey Basketbol Sahası ve Çocuk Parkı", "kind": "sport", "lat": 40.181194, "lon": 29.115962, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Selimzade Dinlenme Parkı", "kind": "park", "lat": 40.184889, "lon": 29.078505, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sevgi Çiçeği Parkı", "kind": "park", "lat": 40.187733, "lon": 29.097734, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sinandede Şenevler Çocuk Parkı", "kind": "park", "lat": 40.187594, "lon": 29.090478, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Siteler Çocuk Oyun ve Dinlenme Parkı", "kind": "park", "lat": 40.179071, "lon": 29.120151, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Siteler Halısaha", "kind": "sport", "lat": 40.178261, "lon": 29.127732, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Söğüt Parkı", "kind": "park", "lat": 40.202735, "lon": 29.10409, "town": "Yıldırım", "also": ["Yunusemre Söğüt Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Sümbül Parkı", "kind": "park", "lat": 40.209937, "lon": 29.091902, "town": "Yıldırım", "also": ["Millet Sümbül Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şahin Başol Spor Kompleksi", "kind": "sport", "lat": 40.206569, "lon": 29.108085, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şeb-İ Aruz Parkı", "kind": "park", "lat": 40.187585, "lon": 29.143266, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şeftali Parkı", "kind": "park", "lat": 40.196258, "lon": 29.154376, "town": "Yıldırım", "also": ["Şirinevler Şeftali Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Er Yılmaz Halis Parkı", "kind": "park", "lat": 40.200889, "lon": 29.125707, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Harun Arvas Ortaokulu", "kind": "school", "lat": 40.207978, "lon": 29.103266, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Murat Tandoğan Parkı", "kind": "park", "lat": 40.17526, "lon": 29.100207, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Onbaşı Efrahim Yıldırım Parkı", "kind": "park", "lat": 40.192819, "lon": 29.186302, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Pilot Üsteğmen Fatih Keskin Parkı", "kind": "park", "lat": 40.18173, "lon": 29.14075, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Polis Memuru Erman Özcan Parkı", "kind": "park", "lat": 40.193177, "lon": 29.136248, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Polis Memuru Mehmet Kara Parkı", "kind": "park", "lat": 40.177074, "lon": 29.077365, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Samet Çaldır İlkokulu", "kind": "school", "lat": 40.189072, "lon": 29.184812, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Tarkan Demirci Parkı", "kind": "park", "lat": 40.189559, "lon": 29.125432, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şehit Uğur Kural - Erol Topaloğlu Parkı", "kind": "park", "lat": 40.176749, "lon": 29.088369, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şeyh Şamil Parkı ve Pazar Yeri", "kind": "park", "lat": 40.184916, "lon": 29.138521, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şirinevler Dinlenme Parkı", "kind": "park", "lat": 40.177782, "lon": 29.125264, "town": "Yıldırım", "also": ["Siteler Şirinevler Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Şirinevler Parkı", "kind": "park", "lat": 40.197625, "lon": 29.160855, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tarihi Namazgah Parkı", "kind": "park", "lat": 40.177837, "lon": 29.075265, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Temenyeri Parkı", "kind": "park", "lat": 40.177221, "lon": 29.064744, "town": "Yıldırım", "also": ["Karaağaç Temenyeri Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Tofaş Bilgi Parkı", "kind": "park", "lat": 40.176321, "lon": 29.071637, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ulus Parkı", "kind": "park", "lat": 40.201104, "lon": 29.122817, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Ulus Spor Parkı", "kind": "park", "lat": 40.204084, "lon": 29.123152, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Üç Çınar Parkı", "kind": "park", "lat": 40.209579, "lon": 29.169011, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Vatan Parkı 1", "kind": "park", "lat": 40.205935, "lon": 29.089137, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yasemin Parkı", "kind": "park", "lat": 40.200083, "lon": 29.100032, "town": "Yıldırım", "also": ["Kazım Karabekir Yasemin Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yavuz Selim Açık ve Kapalı Pazar Alanı", "kind": "groceries", "lat": 40.199121, "lon": 29.116003, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yavuzselim Muhtarlığı ve Parkı", "kind": "park", "lat": 40.196259, "lon": 29.116993, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yavuzselim Parkı", "kind": "park", "lat": 40.194359, "lon": 29.1116, "town": "Yıldırım", "also": ["Yavuzselım Yavuzselim Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yazgülü Parkı", "kind": "park", "lat": 40.190567, "lon": 29.11907, "town": "Yıldırım", "also": ["Güllük Yazgülü Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yenikent Parkı", "kind": "park", "lat": 40.182668, "lon": 29.106179, "town": "Yıldırım", "also": ["Eğitim Yenikent Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeni Mahalle Parkı", "kind": "park", "lat": 40.173363, "lon": 29.079018, "town": "Yıldırım", "also": ["Yenımahalle Yeni Mahalle Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeşilyayla Parkı", "kind": "park", "lat": 40.180693, "lon": 29.096445, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yeşil Yıldırım Dinlenme Parkı", "kind": "park", "lat": 40.206448, "lon": 29.096576, "town": "Yıldırım", "also": ["Kazım Karabekir Yeşil Yıldırım Dinlenme Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yıldırım Belediyesi Ulaşım Hizmetleri Müdürlüğü", "kind": "office", "lat": 40.189176, "lon": 29.160174, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yıldırım Beyazıt Heykeli ve Parkı", "kind": "park", "lat": 40.182579, "lon": 29.086452, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yıldırım Camii ve Külliyesi Dinlenme Parkı", "kind": "park", "lat": 40.187459, "lon": 29.081534, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yonca Parkı", "kind": "park", "lat": 40.20212, "lon": 29.13581, "town": "Yıldırım", "also": ["Çınarönü Yonca Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunusemre Camii ve Parkı", "kind": "park", "lat": 40.183704, "lon": 29.122015, "town": "Yıldırım", "also": ["Mimarsinan Yunusemre Camii ve Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunus Emre Meydanı", "kind": "place", "lat": 40.20889, "lon": 29.102449, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yunus Emre Spor Kompleksi", "kind": "sport", "lat": 40.201013, "lon": 29.111101, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Yüzüncü Yıl Parkı", "kind": "park", "lat": 40.17122, "lon": 29.084317, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zeyniler Konağı Meydanı", "kind": "place", "lat": 40.163679, "lon": 29.11025, "town": "Yıldırım", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Zeyniler Parkı", "kind": "park", "lat": 40.18114, "lon": 29.084523, "town": "Yıldırım", "also": ["Emirsultan Zeyniler Parkı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}

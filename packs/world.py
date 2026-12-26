@@ -50,7 +50,7 @@ def seed(folder, target):
     if os.path.exists(path): os.remove(path)
     db = sqlite3.connect(path); db.executescript('''PRAGMA page_size=1024; PRAGMA journal_mode=OFF; PRAGMA user_version=1;
         CREATE TABLE place(kind TEXT, name TEXT, detail TEXT, y INTEGER, x INTEGER, gate INTEGER, fame INTEGER, also TEXT, tight TEXT, more TEXT); CREATE TABLE house(street INTEGER, number TEXT, y INTEGER, x INTEGER, gate INTEGER); CREATE TABLE word(term TEXT, told INTEGER, own INTEGER); CREATE TABLE about(letters TEXT); INSERT INTO about VALUES(NULL);''')
-    db.executemany('INSERT INTO place VALUES(?,?,?,?,?,NULL,?,?,?,NULL)', ((k, n, d, round(la * 1e5), round(lo * 1e5), f, a, tight([fold(n), *filter(None, (a or '').split('|'))]) or None) for k, n, d, la, lo, f, a in sorted(rows, key=lambda r: (r[2].split('|')[::-1], r[1]))))
+    db.executemany('INSERT INTO place VALUES(?,?,?,?,?,NULL,?,?,?,?)', ((k, n, d, round(la * 1e5), round(lo * 1e5), f, a, tight([fold(n), *filter(None, (a or '').split('|'))]) or None, *(more or [None])) for k, n, d, la, lo, f, a, *more in sorted(rows, key=lambda r: ((r[2].split('|') + ['', '', '', ''])[3:1:-1], r[1]))))
     db.commit(); db.close()
     with open(path, 'rb') as f, open(f'{target}/known.gz', 'wb') as g: g.write(gzip.compress(f.read(), 9, mtime=0))
     os.remove(path); return len(rows), os.path.getsize(f'{target}/known.gz')

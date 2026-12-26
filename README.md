@@ -21,6 +21,8 @@ Branches of shops and banks in Türkiye come from [All the Places](https://www.a
 
 Public places in Bursa, Türkiye (`lists/tr/`) come from the open data portals of [Bursa Metropolitan Municipality](https://acikyesil.bursa.bel.tr) (mosques, markets, museums, culture centres; Ulusal Akıllı Şehir Açık Veri Platformu licence) and [Nilüfer Municipality](https://acikveri.nilufer.bel.tr) (parks, sports and social centres; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names shortened and addresses placed on the map), and from the service point pages of [BUSKİ](https://www.buski.gov.tr) and [BURFAŞ](https://www.burfas.com.tr). Each row names its source.
 
+Other lists in the same folder hold only names, kinds and addresses that the institutions and companies publish about themselves: assembly areas (parks, squares, sports grounds) of Bursa Metropolitan Municipality, pharmacies from the duty pages of the [Bursa Chamber of Pharmacists](https://www.beo.org.tr/nobetci-eczaneler), [land registry](https://www.tkgm.gov.tr/tasra) and [tax](https://www.gib.gov.tr) offices of Türkiye, social service institutions in Bursa ([aile.gov.tr](https://www.aile.gov.tr/bursa)), and the branch lists of Petrol Ofisi, TP, Vestel, Vodafone and Aras Kargo. Phone numbers and names of people are left out.
+
 ## How the files are made
 
 Four GitHub Actions workflows, run in this order with the same Geofabrik day:
