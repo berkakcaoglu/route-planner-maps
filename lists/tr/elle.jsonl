@@ -27,3 +27,8 @@
 {"name": "Yıldırım İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Şükraniye Mahallesi 7. Mercan Sokak No:3", "town": "Yıldırım", "also": ["Yıldırım Nüfus Müdürlüğü"], "source": "yildirim.gov.tr"}
 {"name": "Orhaneli Rehberlik ve Araştırma Merkezi", "kind": "office", "address": "Gazipaşa Mahallesi Mehmet Aydın Dokuyan Caddesi", "town": "Orhaneli", "also": ["Orhaneli RAM"], "source": "meb.gov.tr"}
 {"name": "Bursa Tapu Müdürlükleri (Yıldırım, Osmangazi, Nilüfer, Gürsu, Kestel)", "kind": "office", "address": "Beyazıt Mahallesi Ankara Yolu Caddesi No:284", "town": "Yıldırım", "also": ["Kestel Tapu Müdürlüğü", "Gürsu Tapu Müdürlüğü"], "source": "tkgm.gov.tr"}
+{"name": "Golden Pars Hotel", "kind": "hotel", "address": "Muradiye Mahallesi Çekirge Caddesi No:47 Osmangazi/Bursa", "town": "Osmangazi", "also": ["Golden Pars Otel"], "source": "otel kaydı"}
+{"name": "Mansory Hotel", "kind": "hotel", "address": "Konak Mahallesi 1. Akçay Sokak No:14 Nilüfer/Bursa", "town": "Nilüfer", "also": ["Mansory Otel"], "source": "otel kaydı"}
+{"name": "Kerimbey Apart", "kind": "hotel", "address": "Kumla Mahallesi Abdullah Aslan Caddesi No:129 Gemlik/Bursa", "town": "Gemlik", "also": ["Kerimbey Apart Otel"], "source": "otel kaydı"}
+{"name": "Yeşil Pera Pansiyon", "kind": "hotel", "address": "Kurtoğlu Mahallesi 1. Yeşil Caddesi No:37/1A Yıldırım/Bursa", "town": "Yıldırım", "also": ["Pera Pansiyon"], "source": "otel kaydı"}
+{"name": "Setbaşı Kule Pansiyon", "kind": "hotel", "address": "Namazgah Caddesi No:72 Yıldırım/Bursa", "town": "Yıldırım", "also": ["Kule Pansiyon"], "source": "otel kaydı"}
