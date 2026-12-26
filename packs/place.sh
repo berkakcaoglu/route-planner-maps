@@ -2,6 +2,8 @@
 # place.sh <gün> <bölge> …   Bölgenin yerleri: OSM, Overture ve Foursquare iner, kareler kurulur, sürüme yüklenir.
 set -euo pipefail
 day=$1; shift; source packs/hub.sh
+# Bir bölge olmazsa sıradaki yine yapılır; iş sonunda hatalı sayılır.
+if [ $# -gt 1 ]; then bad=(); for id in "$@"; do bash "$0" "$day" "$id" || bad+=("$id"); done; [ ${#bad[@]} = 0 ] || { echo "olmadı: ${bad[*]}"; exit 1; }; exit; fi
 for id in "$@"; do
   if has "parts-$day" "p-$id.json"; then echo "$id hazır"; continue; fi
   echo "== $id"; rm -rf raw* out site; country=$(python3 -I packs/regions.py country regions.json "$id"); area=areas.json.gz:$id

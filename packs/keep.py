@@ -33,10 +33,9 @@ def main(day):
         if not lacking: return []
         live, failed, going = set(), set(), False
         for r in mine(flow)[:12]:
-            jobs = [j for j in json.loads(gh('run', 'view', str(r['databaseId']), '--json', 'jobs'))['jobs'] if j['name'] not in ('plan', 'list')]
-            if r['status'] in LIVE:
-                if not jobs: return []
-                going = True
+            jobs = [j for j in json.loads(gh('run', 'view', str(r['databaseId']), '--json', 'jobs'))['jobs'] if j['name'] not in ('plan', 'list', 'next')]
+            if r['status'] in LIVE and not jobs: return []
+            going |= any(j['status'] != 'completed' for j in jobs)
             for j in jobs:
                 names = set(re.sub(r'^places \((.*)\)$', r'\1', j['name']).split())
                 if j['status'] != 'completed': live |= names

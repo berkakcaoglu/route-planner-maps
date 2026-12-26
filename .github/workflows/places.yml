@@ -28,3 +28,12 @@ jobs:
         with: { python-version: '3.14' }
       - run: pip install -q -r requirements.txt
       - run: bash packs/place.sh "$DAY" $REGIONS
+  # Zamanlayıcı gecikebiliyor: iş bitince eksiklere hemen bakılır.
+  next:
+    needs: places
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps:
+      - run: '[ "$RESULT" = success ] || sleep 300; gh workflow run keep.yml -R "$GITHUB_REPOSITORY"'
+        env: { RESULT: '${{ needs.places.result }}' }
