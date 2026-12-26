@@ -155,11 +155,15 @@ MOSQUE = {'camii', 'cami', 'mescidi', 'mescit'}
 TRADE = {w: t for t, names in dict(eat='cafe kafe coffee kahve restaurant restoran lokantasi bar pub bistro roastery kebap pide firin pastanesi', shop='market marketi magazasi shop store', stay='hotel otel oteli motel pansiyon', drugs='eczanesi eczane pharmacy', cash='atm',
                                    hair='kuafor kuaforu berber', faith='cami camii mescidi church', learn='okulu ilkokulu ortaokulu lisesi anaokulu school').items() for w in names.split()}
 WORK = dict(food='eat', coffee='eat', groceries='shop', shop='shop', hardware='shop', hotel='stay', pharmacy='drugs', bank='bank', school='learn')
+# Adında bir iş söyleyen yerin türü bunlardan biridir. Aynı sözcüğü taşıyan başka türde kayıt başka yerdir: "Opet Cafe" istasyonun, "Referans Eczanesi" yanındaki büronun kendisi değildir.
+FITS = dict(eat={'food', 'coffee', 'groceries', 'shop', 'place', 'hotel'}, drugs={'pharmacy', 'health', 'shop', 'place'}, stay={'hotel', 'food', 'coffee', 'place'}, hair={'place', 'shop', 'health'}, faith={'place', 'sight'}, learn={'school', 'place', 'office', 'sport'}, shop={'groceries', 'shop', 'food', 'hardware', 'garden', 'place', 'fuel'})
+# Yerleşimin kendisini anlatan ekler. Adında bunlardan başka sözcük de olan kayıt, mahallesinin ya da köyünün adını taşıyan başka bir yerdir: "Kordonboyu Eczanesi".
+SETTLED = set('mahallesi mahalle mah mh koyu koy merkez merkezi kasabasi beldesi ilcesi ilce semti semt sehir sehri village town city centre center downtown neighborhood neighbourhood dorf ville commune'.split())
 
 
 class Known:
     """Haritada zaten olan yerler. Aynı ad, bir iki sözcük fark etse de yakındaysa aynı yerdir. `ref`: yerin satırı; aynı yer yeniden gelirse öteki adı ve adresi ona eklenir."""
-    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous, self.holy = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous, self.holy, self.cities = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), set()
 
     def shape(self, name, town=''):
         """(bitişik yazılışı, ayırt edici sözcükler): "Hidden Back Coffee Yalova" → {hidden, back}."""
@@ -167,7 +171,8 @@ class Known:
         return ''.join(words), core or frozenset(words)
 
     def add(self, name, kind, la, lo, town='', ref=None, fame=0):
-        tight, core = self.shape(name, town); at, me = (int(la * 400), int(lo * 300)), (core, kind, la, lo, ref, self.trade(name, kind), tight)
+        tight, core = self.shape(name, town); at, me = (int(la * 400), int(lo * 300)), (core, kind, la, lo, ref, self.trade(name, kind), tight, self.said(name, kind))
+        if kind == 'town' and fame > 5: self.cities.add(tight)
         for key in {tight, ''.join(sorted(core))}: self.same[at, key].append(me)
         for w in core: self.word[at, w].append(me)
         if core: self.first[at, min(core)].append(me)
@@ -178,12 +183,20 @@ class Known:
 
     def trade(self, name, kind): return {TRADE[w] for w in re.findall(r'[^\W_]+', self.fold(name)) if w in TRADE} or ({WORK[kind]} if kind in WORK else set())
 
+    def said(self, name, kind): return {TRADE[w] for w in re.findall(r'[^\W_]+', self.fold(name)) if w in TRADE} | ({'drugs'} if kind == 'pharmacy' else set())
+
     def find(self, name, kind, la, lo, town='', loose=False):
         """Aynı yerin satırı ya da None. `loose`: türü ve iğnesi kabaca verilmiş kaynak; aynı ad 250 metre içinde aynı yer sayılır."""
         tight, core = self.shape(name, town); a, b, k = int(la * 400), int(lo * 300), math.cos(math.radians(la)); keys, trade = {tight, ''.join(sorted(core))}, self.trade(name, kind)
         around = [(i, j) for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1)]
         near = lambda e, reach: math.hypot(e[2] - la, (e[3] - lo) * k) * 111195 < reach
-        apart = lambda e: trade and e[5] and not trade & e[5]
+        said, more = self.said(name, kind), {w for w in re.findall(r'[^\W_]+', self.fold(name)) if w not in SETTLED and w not in self.cities} - set(re.findall(r'[^\W_]+', self.fold(town)))
+        def apart(e):
+            """Adı tutan ama işi başka olan yer."""
+            if trade and e[5] and not trade & e[5]: return True
+            if kind == e[1]: return False
+            if e[1] == 'town': return any(w not in e[6] for w in more)
+            return any(mine and not any(other in FITS.get(t, (other,)) for t in mine) for mine, other in ((said - e[5], e[1]), (e[7] - trade, kind)))
         def part(small, e):
             """Birinin adı ötekinin içindeyse: "Hidden Back" ile "Hidden Back Roastery". Çevrede çok geçen sözcük ("Gemlik") bir yeri anlatmaya yetmez."""
             if apart(e) or not near(e, 120 if loose else 45): return False

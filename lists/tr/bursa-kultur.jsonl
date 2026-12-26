@@ -71,7 +71,7 @@
 {"name": "İznik Süleyman Paşa Medresesi (Çini Çarşısı)", "kind": "shop", "lat": 40.428115, "lon": 29.723058, "town": "Bursa", "also": ["İznik Süleyman Paşa Medresesi", "Çini Çarşısı"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Koza Han", "kind": "shop", "lat": 40.184612, "lon": 29.06352, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Apolyont (Abulyond) Han", "kind": "shop", "lat": 40.186131, "lon": 29.060553, "town": "Bursa", "also": ["Apolyont Han", "Abulyond"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
-{"name": "Irgandı Köprüsü", "kind": "shop", "lat": 40.18199, "lon": 29.070986, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Irgandı Köprüsü", "kind": "sight", "lat": 40.18199, "lon": 29.070986, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Kütahya (Çukur) Han", "kind": "shop", "lat": 40.184922, "lon": 29.066693, "town": "Bursa", "also": ["Kütahya Han"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Geyve Han", "kind": "shop", "lat": 40.185547, "lon": 29.063321, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Pirinç Han", "kind": "shop", "lat": 40.186062, "lon": 29.060451, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
@@ -130,7 +130,7 @@
 {"name": "Gürsu Kültür Merkezi", "kind": "place", "lat": 40.218282, "lon": 29.19265, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Tayyare Kültür Merkezi", "kind": "place", "lat": 40.183352, "lon": 29.065038, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Mavi Balon", "kind": "place", "lat": 40.219916, "lon": 28.959163, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
-{"name": "Hasan Bey Hamamı Kütüphanesi", "kind": "place", "lat": 40.37562, "lon": 28.88359, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
+{"name": "Hasan Bey Hamamı Kütüphanesi", "kind": "library", "lat": 40.37562, "lon": 28.88359, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Tirilye Aziz Vasil Kilisesi (Tirilye Kültür Merkezi)", "kind": "place", "lat": 40.391804, "lon": 28.794279, "town": "Bursa", "also": ["Tirilye Aziz Vasil Kilisesi", "Tirilye Kültür Merkezi"], "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Podyum Sanat Mahal", "kind": "place", "lat": 40.225958, "lon": 28.969985, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}
 {"name": "Kafa Sahne", "kind": "place", "lat": 40.219407, "lon": 28.900002, "town": "Bursa", "source": "Bursa Büyükşehir Belediyesi açık verisi"}

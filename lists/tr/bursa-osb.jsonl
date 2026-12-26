@@ -68,10 +68,10 @@
 {"name": "Bursa Akaryakıt Petrol Enerji Gıda", "kind": "office", "address": "Fethiye Mah. Ata Bulvarı No:97", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Bursa Gümrük Müdürlüğü", "kind": "office", "address": "Fethiye Mah. Haki SK. No:4", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Bursa Kaynak Makine, İnşaat, Yedek Parça Nakliye ve Metal İşleri", "kind": "office", "address": "Işıktepe Mah. Park Cad. No:18", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
-{"name": "Bursa Nilüfer Atatürk Mesleki ve Teknik Anadolu Lisesi", "kind": "office", "address": "Minareliçavuş Mah. Sarı CD. No:41", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
+{"name": "Bursa Nilüfer Atatürk Mesleki ve Teknik Anadolu Lisesi", "kind": "school", "address": "Minareliçavuş Mah. Sarı CD. No:41", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Bursa Nilüfer İlçe Emniyet Müdürlüğü Ek Hizmet Binası", "kind": "office", "address": "Balat Mah. Bronz SK. No:6", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Bursa Organize Sanayi Bölgesi Sanayicileri ve İş İnsanları Derneği", "kind": "office", "address": "Işıktepe Mah. Füme SK. No:5 İç Kapı:2", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
-{"name": "Bursa OSB Tır Parkı", "kind": "office", "address": "Işıktepe Mah. Bülent Ecevit CD. No:44", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
+{"name": "Bursa OSB Tır Parkı", "kind": "parking", "address": "Işıktepe Mah. Bülent Ecevit CD. No:44", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Bursa Ticaret ve Sanayi Odası", "kind": "office", "address": "Fethiye Mah. Mavi CD. No:13", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Burtom Bursa Tıbbi Organizasyon Merkezleri", "kind": "office", "address": "Minareliçavuş Mah. Yeşil Cad. No:2", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "BZ Jakarlı Dokuma", "kind": "office", "address": "Işıktepe Mah. Turkuaz Cad. No:60", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
@@ -278,7 +278,7 @@
 {"name": "Rubberds Kauçuk", "kind": "office", "address": "Işıktepe Mah. Kahverengi Cad. No:22", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Rudolf Duraner Kimyevi Maddeler", "kind": "office", "address": "Minareliçavuş Mah. Siyah Cad. No:18", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Rudolf Duraner Kimyevi Maddeler", "kind": "office", "address": "Işıktepe Mah. Kırmızı Cad. No:23", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
-{"name": "Rüveyde Dörtçelik İlköğretim Okulu", "kind": "office", "address": "Işıktepe Mah. Dolunay SK. No:20", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
+{"name": "Rüveyde Dörtçelik İlköğretim Okulu", "kind": "school", "address": "Işıktepe Mah. Dolunay SK. No:20", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "S N T Tekstil", "kind": "office", "address": "Minareliçavuş Mah. Yeşil Cad. No:24b", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Sabo Süspansiyon Sistemleri Makine", "kind": "office", "address": "Işıktepe Mah. Arıtma Cad. No:26", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}
 {"name": "Sadioğulları Gıda", "kind": "office", "address": "Fethiye Mah. Ali Osman Sönmez Bul. No:24", "town": "Nilüfer", "near": [40.238, 28.9526, 2200], "source": "bosb.org.tr"}

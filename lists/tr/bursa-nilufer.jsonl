@@ -221,12 +221,12 @@
 {"name": "Cengiz Göllü Voleybol Salonu", "kind": "sport", "address": "İhsaniye Mah. Atlas Sk. No: 2 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "23 Mah. 23 Nisan Parkı Ve Koşu Yolu", "kind": "sport", "address": "23 Nisan, 241. Sk., 16140 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Ataevler Petank Sahası", "kind": "sport", "address": "Ataevler Mah. Yılmaz Akkılıç Cd. No: 39 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
-{"name": "Tohum Kütüphanesi", "kind": "place", "address": "Ürünlü, Üstün Sk No:19, 16120 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
+{"name": "Tohum Kütüphanesi", "kind": "library", "address": "Ürünlü, Üstün Sk No:19, 16120 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Nilüfer Bostan", "kind": "place", "address": "İhsaniye Mahallesi Nilüfer Cumhuriyet Meydanı", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "İhsaniye Mini Bostan", "kind": "place", "address": "Bursa,İhsaniye, 16130 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Dr. Refik Saydam Sağlıkçılar Parkı", "kind": "park", "address": "29 Ekim Mahallesi", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Emekliler Meclisi Parkı", "kind": "park", "address": "Cumhuriyet Mahallesi", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
-{"name": "Üç Fidan Anıtı", "kind": "park", "address": "İhsaniye Mahallesi, 16130 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
+{"name": "Üç Fidan Anıtı", "kind": "sight", "address": "İhsaniye Mahallesi, 16130 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "ATA Park", "kind": "park", "address": "Konak Mahallesi, Merkez Sk. No:2, 16110 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Oyun Engel Tanımaz Parkı", "kind": "park", "address": "İhsaniye Mahallesi, İçdeniz Sk., 16130 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
 {"name": "Nilüfer Müzik Parkı", "kind": "park", "address": "Cumhuriyet Mahallesi, Fatih Sultan Mehmet Blv. No:67, 16140 Nilüfer/Bursa", "town": "Nilüfer", "source": "Nilüfer Belediyesi açık verisi (CC BY 4.0)"}
