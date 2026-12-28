@@ -25,7 +25,7 @@ def blocks(day, continent, folder):
 
 def main(day):
     parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]
-    runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
+    runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt,updatedAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
     whole, left, stuck = [], 0, False
 
     def idle(flow, lacking, tag=f'parts-{day}', mark=''):
@@ -61,7 +61,8 @@ def main(day):
     again = idle('3', lacking, mark='p-')
     if again: start('places.yml', '3', again)
     if not left and not any(r['status'] in LIVE for r in mine('4')):
-        done = [r for r in mine('4') if r['conclusion'] == 'success' and 'whole' in r['displayTitle']]
+        made = max((r['updatedAt'] for r in mine('2') + mine('3') if r['status'] == 'completed'), default='')  # son birleştirmeden sonra yenilenen parça varsa yeniden birleştirilir
+        done = [r for r in mine('4') if r['conclusion'] == 'success' and 'whole' in r['displayTitle'] and r['createdAt'] > made]
         if done: print('hepsi yayımlandı'); gh('workflow', 'disable', 'keep.yml')
         else: gh('workflow', 'run', 'join.yml', '-f', f'day={day}', '-f', f'blocks={" ".join(whole)}'); print('  birleştirme açıldı')
     sys.exit(stuck)

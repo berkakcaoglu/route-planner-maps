@@ -9,7 +9,9 @@ for id in $regions; do [ -f "parts/p-$id.json" ] || { echo "yeri eksik bölge: $
 for block in ${BLOCKS:-}; do [ -f "parts/$block.json" ] || { echo "eksik yol parçası: $block"; missing=1; }; done
 (( missing == 0 )) || [ "${PARTIAL:-}" = yes ] || exit 1
 python3 -I packs/roads.py seams parts/seams-*.json
-files=(); for f in parts/*.json; do case $(basename "$f") in seams-*|known-*) ;; *) files+=("$f");; esac; done
+# Uzun vapur hatlarının iki ucu ancak bütün parçalar bir aradayken bağlanabilir.
+bash packs/links.sh "$day" parts
+files=(); for f in parts/*.json; do case $(basename "$f") in seams-*|known-*|links.json) ;; *) files+=("$f");; esac; done
 python3 -I packs/world.py join site "20${day:0:2}-${day:2:2}-${day:4:2}" "$base" "${files[@]}"
 # Dizinde adı geçen her dosya gerçekten yüklenmiş ve boyu tutuyor mu?
 gh release view "maps-$day" --json assets --jq '.assets[] | "\(.name) \(.size)"' > assets.txt
