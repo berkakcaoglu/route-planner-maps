@@ -16,7 +16,7 @@ us-food      New York eyaleti ve kenti: denetlenen lokantalar (health.data.ny.go
 nl-charge    Hollanda: herkese açık şarj noktaları (NDW, CC0)
 atp          bütün ülkeler: altı bin zincirin kendi sitelerindeki şube listeleri (AllThePlaces, CC0); her ülke için bir dosya
 """
-import csv, gzip, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import csv, difflib, gzip, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
@@ -231,7 +231,10 @@ metres = lambda a, b, c, d: math.hypot(a - c, (b - d) * math.cos(math.radians(a)
 
 
 GENERIC = set('the and of at in on by to a an de la le les el los du des der die das und et y cafe caffe coffee restaurant ristorante restaurante bar pub grill kitchen pizza pizzeria kebab kebabs fish chips chip fried chicken burger burgers shop shops takeaway bakery bakers store stores market markets '
-              'mini food foods mart supermarket convenience express deli news newsagent newsagents pharmacy chemist hotel inn guest house nursery school care home homes centre center co company inc llc ltd limited corp station gas fuel service services local general grocery wine wines liquor liquors spirits beer smoke tobacco off licence plus super'.split())
+              'mini food foods mart supermarket convenience express deli news newsagent newsagents pharmacy chemist hotel inn guest house nursery school care home homes centre center co company inc llc ltd limited corp station gas fuel service services local general grocery wine wines liquor liquors spirits beer smoke tobacco off licence plus super '
+              'aux au chez brasserie boulangerie patisserie boucherie charcuterie epicerie supermarche hypermarche pharmacie garage salon coiffure coiffeur institut beaute tabac presse ecole elementaire primaire publique prive privee bilingue cabinet agence residence camping gite '
+              'backerei metzgerei apotheke gasthaus gasthof gaststatte schule grundschule kindergarten filiale friseur farmacia tabacchi tabaccheria trattoria osteria albergo scuola panificio macelleria parrucchiere panaderia carniceria peluqueria tienda escuela colegio hostal '
+              'bakkerij slagerij kapper apotheek basisschool avd avdeling skole barnehage butikk frisor apotek apteka sklep szkola restauracja piekarnia market eczane eczanesi restoran lokantasi'.split())
 
 
 def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=lambda *_: None):
@@ -253,6 +256,8 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
         if chain and both and (c <= x[4] or x[4] <= c) and (mine or d < 60): return True
         if d > 60: return False
         if min(len(tight), len(x[6])) > 6 and (tight in x[6] or x[6] in tight): return True
+        # Harf hatası: "La Frateria" ile "La Fratteria", "Addidas" ile "adidas".
+        if mine and d < 40 and min(len(tight), len(x[6])) > 5 and difflib.SequenceMatcher(None, tight, x[6]).ratio() > .87: return True
         rare = [t for t in both if len(t) > 3 and told[t] <= often]; return bool(rare) and (mine or len(both) > 1) and (c <= x[4] or x[4] <= c or (d < 40 and len(both) * 2 >= min(len(c), len(x[4]))))
     for path in sorted(glob.glob(f'{folder}/*.jsonl.gz')):
         source = os.path.basename(path)[:-9]; everything = [json.loads(l) for l in gzip.open(path, 'rt', encoding='utf8')]; count = Counter(); former = {}; rough = source in ('gb-food', 'gb-care')  # İngiltere'nin listesinde konum, posta kodunun ortasıdır
@@ -391,16 +396,18 @@ def fr_sirene(folder):
     for url, path in ((spots, 'geo.parquet'), (stock, 'stock.parquet')):
         with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=300) as src, open(path, 'wb') as dst:
             while block := src.read(1 << 22): dst.write(block)
-    raw = duckdb.connect().execute("""SELECT coalesce(enseigne1Etablissement, denominationUsuelleEtablissement) AS name, activitePrincipaleEtablissement, numeroVoieEtablissement, typeVoieEtablissement, libelleVoieEtablissement, libelleCommuneEtablissement, y_latitude, x_longitude, qualite_xy, caractereEmployeurEtablissement, cast(dateDebut AS VARCHAR)
-        FROM 'stock.parquet' s JOIN 'geo.parquet' g USING (siret) WHERE etatAdministratifEtablissement = 'A' AND statutDiffusionEtablissement = 'O' AND coalesce(enseigne1Etablissement, denominationUsuelleEtablissement) IS NOT NULL AND CAST(qualite_xy AS VARCHAR) IN ('11', '12') ORDER BY dateDebut DESC""").fetchall(); rows, seen, drop = [], set(), Counter()
+    raw = duckdb.connect().execute("""SELECT coalesce(enseigne1Etablissement, denominationUsuelleEtablissement) AS name, activitePrincipaleEtablissement, numeroVoieEtablissement, typeVoieEtablissement, libelleVoieEtablissement, libelleCommuneEtablissement, y_latitude, x_longitude, qualite_xy, trancheEffectifsEtablissement NOT IN ('NN', '00') AND anneeEffectifsEtablissement >= year(today()) - 3, enseigne1Etablissement IS NOT NULL AND year(dateCreationEtablissement) >= year(today()) - 3
+        FROM 'stock.parquet' s JOIN 'geo.parquet' g USING (siret) WHERE etatAdministratifEtablissement = 'A' AND statutDiffusionEtablissement = 'O' AND coalesce(enseigne1Etablissement, denominationUsuelleEtablissement) IS NOT NULL AND CAST(qualite_xy AS VARCHAR) IN ('11', '12') ORDER BY 10 DESC, dateCreationEtablissement DESC""").fetchall(); rows, seen, drop = [], set(), Counter()
     for f in ('geo.parquet', 'stock.parquet'): os.remove(f)
-    for name, code, number, way, street, town, la, lo, quality, staff, since in raw:
+    # Kütükte kapanıp silinmemiş çok dükkân var (2022'de batan Camaieu'nün 968 şubesi hâlâ "açık"); çalışanı bildirilen ise gerçekten açıktır (o 968'in 5'i).
+    # Çalışanı olmayanların çoğu evinden çalışan kişilerdir; yalnız tabelası olan yeni lokanta, fırın ve benzerleri alınır.
+    for name, code, number, way, street, town, la, lo, quality, staffed, young in raw:
         kind, p, name = FRENCH(code or ''), spot(la, lo), sign(name)
         if not kind or not p or len(name) < 2 or re.fullmatch(r'[\W\d_]*', name): drop['tür dışı'] += 1; continue
-        # Aynı kapıda aynı işi yapan eski kayıt, çoğunlukla kapanıp da silinmemiş dükkândır.
-        door = (town, street, number, FAMILY.get(kind)); old = (since or '') < '2015' and staff != 'O'
-        if number and (door, kind) in seen and (old or fold(name) in seen): drop['aynı kapıdaki eski kayıt'] += 1; continue
-        seen.add((door, kind)); rows.append(dict(name=name, kind='coffee' if kind == 'food' and COFFEE.search(name) else kind, lat=p[0], lon=p[1], address=title(' '.join(filter(None, (number, WAYS.get(way or '', way), street)))), town=title(town or '')[:40], doubt=1 if old or str(quality) != '11' else None))
+        if not staffed and not (young and number and str(quality) == '11' and kind in ('food', 'groceries', 'pharmacy', 'laundry', 'hotel')): drop['açık olduğu belli değil'] += 1; continue
+        door = (town, street, number, FAMILY.get(kind))
+        if number and (door, kind) in seen and (not staffed or (door, fold(name)) in seen): drop['aynı kapıdaki ikinci kayıt'] += 1; continue
+        seen.update(((door, kind), (door, fold(name)))); rows.append(dict(name=name, kind='coffee' if kind == 'food' and COFFEE.search(name) else kind, lat=p[0], lon=p[1], address=title(' '.join(filter(None, (number, WAYS.get(way or '', way), street)))), town=title(town or '')[:40], doubt=None if staffed and str(quality) == '11' else 1))
     print(len(raw), 'kayıt', dict(drop)); write(folder, 'fr-sirene', rows)
 WAYS = {'AV': 'AVENUE', 'BD': 'BOULEVARD', 'PL': 'PLACE', 'RTE': 'ROUTE', 'CHE': 'CHEMIN', 'IMP': 'IMPASSE', 'ALL': 'ALLEE', 'CRS': 'COURS', 'SQ': 'SQUARE', 'FG': 'FAUBOURG', 'QU': 'QUARTIER', 'PASS': 'PASSAGE', 'RPT': 'ROND POINT', 'CC': 'CENTRE COMMERCIAL', 'ZA': 'ZA', 'ZI': 'ZI', 'LD': '', 'LOT': 'LOTISSEMENT', 'RES': 'RESIDENCE'}
 
