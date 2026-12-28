@@ -321,15 +321,16 @@ OWN_NAME = {'hotel', 'health', 'school', 'office', 'sight', 'place', 'sport', 'l
 def atp_part(job):
     import zipfile
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from places import LOOKUP
-    path, names = job; out, terms, drop = defaultdict(list), Counter(), Counter()
+    path, names, *part = job; out, terms, drop = defaultdict(list), Counter(), Counter()
     with zipfile.ZipFile(path) as z:
         for n in names:
+            if n.rsplit('/', 1)[-1][:-8] in ('zurich_tourism_ch', 'la_poste_post_boxes_fr'): continue   # aynı koşulla paylaşım isteyen listeler
             with z.open(n) as f:
                 for line in io.TextIOWrapper(f, encoding='utf8'):
                     line = line.strip().rstrip(',')
-                    if '"dataset_attributes"' in line[:400]:
+                    if '"dataset_attributes"' in line[:4000] and not line.startswith('{"type": "Feature"') and not line.startswith('{"type":"Feature"'):
                         if m := re.search(r'"license(?::name)?":\s*"([^"]+)"', line): terms[m[1], n.rsplit('/', 1)[-1][:-8]] += 1
-                    if not line.startswith('{"type": "Feature"'): continue
+                    if not re.match(r'\{\s*"type":\s*"Feature"\s*[,}]', line): continue   # boşluklu da boşluksuz da yazılıyor
                     try: d = json.loads(line)
                     except ValueError: continue
                     p, g = d['properties'], d.get('geometry'); land = (p.get('addr:country') or '').lower(); kind = None
@@ -346,7 +347,11 @@ def atp_part(job):
                     if not 1 < len(name) <= 64: continue
                     street = p.get('addr:street_address') or ' '.join(filter(None, (p.get('addr:housenumber'), p.get('addr:street')))) or p.get('addr:full') or ''
                     out[land].append(dict(name=title(re.sub(r'\s+', ' ', name)), kind=kind, lat=at[0], lon=at[1], address=street[:90], town=(p.get('addr:city') or '')[:40]))
-    return out, terms, drop
+    if not part: return out, terms, drop
+    # Satırlar milyonları bulur: ülke ülke geçici dosyaya yazılır, ana sürece yalnız sayılar döner.
+    for land, rows in out.items():
+        with open(f'{part[0]}/{land}-{part[1]}.jsonl', 'w', encoding='utf8') as f: f.writelines(json.dumps(r, ensure_ascii=False) + '\n' for r in rows)
+    return {land: len(rows) for land, rows in out.items()}, terms, drop
 
 
 def atp(folder):
@@ -356,13 +361,20 @@ def atp(folder):
     with urllib.request.urlopen(urllib.request.Request(runs['output_url'], headers=AGENT), timeout=300) as src, open(path, 'wb') as dst:
         while block := src.read(1 << 22): dst.write(block)
     with zipfile.ZipFile(path) as z: files = sorted((i for i in z.infolist() if i.filename.endswith('.geojson')), key=lambda i: -i.file_size)
-    n = max(8, len(files) // 60); jobs = [(path, [i.filename for i in files[k::n]]) for k in range(n)]; rows, terms, drop = defaultdict(list), Counter(), Counter()
+    parts = tempfile.mkdtemp(); n = max(8, len(files) // 60); jobs = [(path, [i.filename for i in files[k::n]], parts, k) for k in range(n)]; lands, terms, drop = Counter(), Counter(), Counter()
     with ProcessPoolExecutor(os.cpu_count()) as pool:
-        for out, t, d in pool.map(atp_part, jobs):
-            terms.update(t); drop.update(d)
-            for land, r in out.items(): rows[land] += r
-    os.remove(path); print('lisans yazan listeler', sorted(terms)[:400]); print('yolculuk hedefi olmayan', sum(drop.values()))
-    for land in sorted(rows): write(folder, f'{land}-atp', rows[land])
+        for out, t, d in pool.map(atp_part, jobs): lands.update(out); terms.update(t); drop.update(d)
+    os.remove(path); print('lisans yazan listeler', sorted(terms)[:400]); print('yolculuk hedefi olmayan', sum(drop.values()), 'okunan', sum(lands.values()), flush=True)
+    for land in sorted(lands):
+        rows, seen = [], set()
+        for k in range(n):
+            if not os.path.exists(part := f'{parts}/{land}-{k}.jsonl'): continue
+            for line in open(part, encoding='utf8'):
+                # Aynı dükkânı iki ayrı liste de veriyor olabilir (zincirin kendi listesi ve çatı kuruluşununki).
+                r = json.loads(line); key = fold(r['name']), round(r['lat'], 4), round(r['lon'], 4)
+                if key not in seen: seen.add(key); rows.append(r)
+            os.remove(part)
+        write(folder, f'{land}-atp', rows)
 
 
 # ---------------------------------------------------------------- işyeri kütükleri
@@ -426,7 +438,9 @@ def gb_care(folder):
                 if 'Location Name' in cells: head = {h: i for i, h in enumerate(cells)}
                 continue
             v = lambda h: cells[head[h]] if h in head and head[h] < len(cells) else ''; p = spot(v('Location Latitude'), v('Location Longitude')); name = sign(v('Location Name'))
-            if p and len(name) > 2 and 'omiciliary' not in name and v('Location Type/Sector') != 'Independent Ambulance': rows.append(dict(name=name, kind='health', lat=p[0], lon=p[1], address=', '.join(filter(None, (v('Location Street Address'), v('Location Address Line 2')))), town=v('Location City')))
+            does = {h[15:].strip() for h in head if h.startswith('Service type - ') and v(h) == 'Y'}; home = {'Domiciliary care service', 'Supported living service', 'Extra Care housing services', 'Shared Lives', 'Hospice services at home', 'Community health care services - Nurses Agency only', 'Remote clinical advice service', 'Mobile doctors service'}
+            # Adı yalnız kapı numarası olanlar birinin evidir, yazılmaz; evde bakım şirketleri sağlık değil büro sayılır.
+            if p and len(name) > 2 and not name[0].isdigit() and 'omiciliary' not in name and v('Location Type/Sector') != 'Independent Ambulance': rows.append(dict(name=name, kind='office' if does and does <= home else 'health', lat=p[0], lon=p[1], address=', '.join(filter(None, (v('Location Street Address'), v('Location Address Line 2')))), town=v('Location City')))
     write(folder, 'gb-care', rows)
 
 
