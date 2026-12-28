@@ -5,15 +5,33 @@
 Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyasını silmek yeter: w8n38.json ya da p-turkey.json. Kesitler için `cut-<gün>` sürümünden cut-turkey.json; yollar bütün
 kesitler tamamlanınca kurulmaya başlar.
 """
-import json, re, subprocess, sys, tempfile
+import json, re, subprocess, sys, tempfile, time
 
 LIMIT = '3.5e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
 TRIES = 30  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir
 LIVE = {'queued', 'in_progress', 'waiting', 'requested', 'pending'}
 
 
-def run(*args): return subprocess.run(args, check=True, capture_output=True, text=True).stdout
-def gh(*args): return run('gh', *args)
+def run(*args):
+    done = subprocess.run(args, capture_output=True, text=True)
+    if done.returncode: print(' '.join(args)[:200], '→', done.stderr.strip()[:300], file=sys.stderr); done.check_returncode()
+    return done.stdout
+
+
+def gh(*args, tries=4):
+    for left in range(tries - 1, -1, -1):
+        try: return run('gh', *args)
+        except subprocess.CalledProcessError:
+            if not left: raise
+            time.sleep(15)
+
+
+def jobs_of(r):
+    """Bir çalışmanın işleri. GitHub kimi iptal edilmiş büyük çalışmaya hep 502 veriyor: bitmişse yok sayılır, sürüyorsa None (bilinmiyor)."""
+    try: return [j for j in json.loads(gh('run', 'view', str(r['databaseId']), '--json', 'jobs', tries=2))['jobs'] if j['name'] not in ('plan', 'list', 'next')]
+    except subprocess.CalledProcessError: return None if r['status'] in LIVE else []
+
+
 def assets(tag): return set(gh('release', 'view', tag, '--json', 'assets', '--jq', '.assets[].name').split())
 def python(script, *args): return run(sys.executable, '-I', f'packs/{script}', *args)
 
@@ -33,7 +51,7 @@ def main(day):
         if not lacking: return []
         live, failed, going = set(), set(), False
         for r in mine(flow)[:12]:
-            jobs = [j for j in json.loads(gh('run', 'view', str(r['databaseId']), '--json', 'jobs'))['jobs'] if j['name'] not in ('plan', 'list', 'next')]
+            jobs = jobs_of(r)
             if r['status'] in LIVE and not jobs: return []
             going |= any(j['status'] != 'completed' for j in jobs)
             for j in jobs:
