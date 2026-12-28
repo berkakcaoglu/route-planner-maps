@@ -19,7 +19,7 @@ The road tiles are built with [Valhalla](https://github.com/valhalla/valhalla). 
 
 Branches of shops, banks, hotels and other chains in all countries come from [All the Places](https://www.alltheplaces.xyz) (CC0 1.0), which reads the store lists on the chains' own sites.
 
-Some of its lists are open registers with a licence of their own: public libraries, schools, museums, post offices and job centres of France (Licence Ouverte 2.0); schools and kindergartens of Norway (NLOD 2.0); filling stations (Ministero delle Imprese e del Made in Italy) and pharmacies (Ministero della Salute) of Italy ([IODL 2.0](https://www.dati.gov.it/content/italian-open-data-license-v20)); vehicle test stations, Bradford, Leeds and Wigan councils of the United Kingdom (OGL v3.0); libraries (Kirkanta), sports places (Lipas, University of Jyväskylä) and Helsinki service map of Finland, Discover Swiss (CC BY 4.0). Lists that ask to share alike are left out.
+Some of its lists are open registers with a licence of their own: public libraries, schools, museums, post offices and job centres of France (Licence Ouverte 2.0); schools and kindergartens of Norway (NLOD 2.0); filling stations (Ministero delle Imprese e del Made in Italy) of Italy ([IODL 2.0](https://www.dati.gov.it/content/italian-open-data-license-v20)); vehicle test stations, Bradford, Leeds and Wigan councils of the United Kingdom (OGL v3.0); libraries (Kirkanta), sports places (Lipas, University of Jyväskylä) and Helsinki service map of Finland, Discover Swiss (CC BY 4.0). Lists that ask to share alike are left out.
 
 Places that none of the sources above has yet are added from official open registers (`packs/official.py`, release `lists`):
 

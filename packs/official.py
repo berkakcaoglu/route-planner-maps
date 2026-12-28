@@ -234,6 +234,7 @@ metres = lambda a, b, c, d: math.hypot(a - c, (b - d) * math.cos(math.radians(a)
 
 GENERIC = set('the and of at in on by to a an de la le les el los du des der die das und et y cafe caffe coffee restaurant ristorante restaurante bar pub grill kitchen pizza pizzeria kebab kebabs fish chips chip fried chicken burger burgers shop shops takeaway bakery bakers store stores market markets '
               'mini food foods mart supermarket convenience express deli news newsagent newsagents pharmacy chemist hotel inn guest house nursery school care home homes centre center co company inc llc ltd limited corp station gas fuel service services local general grocery wine wines liquor liquors spirits beer smoke tobacco off licence plus super '
+              'bazar alimentacion frutas verduras fruteria pescaderia polleria papeleria libreria ferreteria merceria zapateria lavanderia tintoreria joyeria estanco loteria inmobiliaria gestoria asesoria asesores abogados gimnasio kiosco quiosco prensa ropa moda muebles informatica reparacion reparaciones calzado una estetica belleza centro clinica dental academia autoescuela guarderia taller talleres despacho estudio oficina local tapas cerveceria cafeteria meson bodega '
               'aux au chez brasserie boulangerie patisserie boucherie charcuterie epicerie supermarche hypermarche pharmacie garage salon coiffure coiffeur institut beaute tabac presse ecole elementaire primaire publique prive privee bilingue cabinet agence residence camping gite '
               'backerei metzgerei apotheke gasthaus gasthof gaststatte schule grundschule kindergarten filiale friseur farmacia tabacchi tabaccheria trattoria osteria albergo scuola panificio macelleria parrucchiere panaderia carniceria peluqueria tienda escuela colegio hostal '
               'bakkerij slagerij kapper apotheek basisschool avd avdeling skole barnehage butikk frisor apotek apteka sklep szkola restauracja piekarnia market eczane eczanesi restoran lokantasi'.split())
@@ -244,6 +245,10 @@ SHORT = {'hs': 'high school', 'ms': 'middle school', 'es': 'elementary school', 
 SOLE = [re.compile(p) for p in (r' (fire|bomberos?|pompiers?|feuerwehr|brandweer|itfaiye\w*|vigili) ', r' (police|sheriff|gendarmerie|polizei\w*|politie|policia|polizia|carabinieri|emniyet|karakol\w*) ', r' (library|librarie|bibliothe\w*|biblioteca|biblioteka|knjiznica|kutuphane\w*|kirjasto\w*) ', r' (town hall|city hall|mairie|hotel de ville|rathaus|gemeentehuis|stadhuis|municipio|ayuntamiento|kommunehus\w*|radhus\w*) ', r' (courthouse|tribunal|adliye\w*) ')]
 
 
+def alike(a, b, least):
+    m = difflib.SequenceMatcher(None, a, b); return m.real_quick_ratio() > least and m.quick_ratio() > least and m.ratio() > least
+
+
 def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=lambda *_: None):
     """Listelerdeki yerlerden haritada olmayanlar [(tür, ad, sokak, numara, enlem, boylam, ün, kent, öteki adlar)] ve adı değişmiş olanlar {satır: yeni ad}.
     rows: haritadaki bütün yerler (places.py'nin satırları); have: overture.Known; judge: overture.Doors; doors_of({(sokak, numara)}): o kapıların yerleri; first: numara sokağın önünde mi yazılır."""
@@ -251,21 +256,37 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
     w, s, e, n = box; fresh, renamed, log = [], {}, []; grid = defaultdict(list); told = Counter()
     split = lambda name: [t[:-1] if len(t) > 3 and t[-1] == 's' else t for t in re.findall(r'[^\W_]+', fold(name).replace("'", ''))]; plain = lambda name: ' '.join(split(name))
     def core(name): t = split(name); return frozenset(x for x in t if x not in GENERIC) or frozenset(t)
-    def put(i, kind, name, also, la, lo): c = core(name); told.update(c); grid[int(la * 300), int(lo * 200)].append((i, kind, la, lo, c, f' {plain(name)} {plain(also)} ', ''.join(split(name))))
+    # Kareler 74 metredir (bölgenin en kuzeyinde bile): dükkânların büyük çoğunluğu için yalnız dibine bakılır, kent merkezinde iki sokak ötesi binlerce yer eder.
+    slim = 1500 * math.cos(math.radians(min(80, max(abs(s), abs(n))))); wide, sought = {}, set()
+    def put(i, kind, name, also, la, lo):
+        c = core(name); told.update(c); x = (i, kind, la, lo, c, f' {plain(name)} {plain(also)} ', ''.join(split(name))); grid[int(la * 1500), int(lo * slim)].append(x)
+        if kind in ('fuel', 'bank'): grid[kind, int(la * 200), int(lo * slim / 7.5)].append(x)
+        spread(x)
+    def spread(x):
+        """Zincir adlarında geçen sözcükler: şubeyi 500 metre içinde ararken bütün yerlere bakılmaz."""
+        for t in sought.intersection(x[5].split()): wide.setdefault((t, int(x[2] * 200), int(x[3] * slim / 7.5)), []).append(x)
     for i, r in enumerate(rows):
         if r[0] in FAMILY and i not in gone: put(i, r[0], r[1], r[7], r[4], r[5])
     often = max(12, len(rows) // 2500)
     alone = defaultdict(list)  # adın ayırt eden sözcükleri → aynı adlı yerler
     for i, r in enumerate(rows):
         if r[0] in FAMILY and i not in gone and not (c := core(r[1])) <= GENERIC: alone[c, FAMILY[r[0]]].append((r[4], r[5]))
-    def near(la, lo, reach):
-        a, b, r = int(la * 300), int(lo * 200), 1 if reach <= 300 else 2; found = ((metres(la, lo, x[2], x[3]), x) for i in range(a - r, a + r + 1) for j in range(b - r, b + r + 1) for x in grid.get((i, j), ())); return sorted((d, x) for d, x in found if d < reach)
+    def near(la, lo, reach, kind=None, names=None):
+        """Yakındakiler [(uzaklık, yer)], yakından uzağa. kind: yalnız bankalar ya da akaryakıt; names: yalnız bu sözcüklerden biri geçenler (zincir adları)."""
+        if names: a, b = int(la * 200), int(lo * slim / 7.5); found = {x[0]: x for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for t in names for x in wide.get((t, i, j), ())}.values()
+        elif kind: a, b = int(la * 200), int(lo * slim / 7.5); found = [x for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for x in grid.get((kind, i, j), ())]
+        else: a, b, r = int(la * 1500), int(lo * slim), int(reach / 74) + 1; found = [x for i in range(a - r, a + r + 1) for j in range(b - r, b + r + 1) for x in grid.get((i, j), ())]
+        k = math.cos(math.radians(la)); out = []
+        for x in found:
+            d = math.hypot(la - x[2], (lo - x[3]) * k) * 111195
+            if d < reach: out.append((d, x))
+        out.sort(key=lambda e: (e[0], e[1][0])); return out
     def same(name, c, tight, family, chain, d, x):
         """Aynı yerin iki kaynakta farklı yazılmış adı: "Miss Millies Fried Chicken" ile "Miss Millie's", "Publix Super Markets" ile "Publix"."""
         both = c & x[4]; mine = FAMILY.get(x[1]) == family; text = f' {plain(name)} '
         if family == 'learn' and mine and d < 200:
             long = lambda t: ''.join(SHORT.get(w, w) for w in t.split()); a, b = long(text).replace(' ', ''), long(x[5]).replace(' ', '')
-            if a and difflib.SequenceMatcher(None, a, b).ratio() > .9: return True
+            if a and alike(a, b, .9): return True
         if d < 60 and any(w.search(text) and w.search(x[5]) for w in SOLE): return True
         if chain and both and (c <= x[4] or x[4] <= c) and (mine or d < 60): return True
         if d > 60: return False
@@ -273,7 +294,7 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
         if family == 'mail' and mine and both and d < 25: return True   # Paczkomat ile Appkomat
         if min(len(tight), len(x[6])) > 6 and (tight in x[6] or x[6] in tight): return True
         # Harf hatası: "La Frateria" ile "La Fratteria", "Addidas" ile "adidas".
-        if mine and d < 40 and min(len(tight), len(x[6])) > 5 and difflib.SequenceMatcher(None, tight, x[6]).ratio() > .87: return True
+        if mine and d < 40 and min(len(tight), len(x[6])) > 5 and alike(tight, x[6], .8 if d < 10 else .87): return True
         rare = [t for t in both if len(t) > 3 and told[t] <= often]; return bool(rare) and (mine or len(both) > 1) and (c <= x[4] or x[4] <= c or (d < 40 and len(both) * 2 >= min(len(c), len(x[4]))))
     for path in sorted(glob.glob(f'{folder}/*.jsonl.gz')):
         source = os.path.basename(path)[:-9]; everything = [json.loads(l) for l in gzip.open(path, 'rt', encoding='utf8')]; count = Counter(); former = {}; rough = source in ('gb-food', 'gb-care')  # İngiltere'nin listesinde konum, posta kodunun ortasıdır
@@ -287,11 +308,15 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
             key = plain(r['name']), FAMILY.get(r['kind']); reach = 25 if r['kind'] == 'post' else 60; a, b = int(r['lat'] * 600), int(r['lon'] * 400)
             if any(metres(r['lat'], r['lon'], *p) < reach for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for p in apart.get((key, i, j), ())): count['listede iki kez'] += 1; continue
             apart[key, a, b].append((r['lat'], r['lon'])); once.append(r)
-        mine = once; new, taken = [], set()
+        mine = once; new, taken = [], set(); wide.clear(); sought.clear(); sought.update(t for name in {r['name'] for r in mine} & chains for t in split(name))
+        if sought:
+            for key, cell in grid.items():
+                if len(key) == 2:
+                    for x in cell: spread(x)
         def rivals(r):
             """Zincirin bu şubesi olabilecek yerler: (uzaklık, sıra)."""
-            la, lo, kind, c, p = r['lat'], r['lon'], r['kind'], core(r['name']), plain(r['name']); plug = kind == 'fuel' and bool(CHARGER.search(p))
-            for d, x in near(la, lo, 500 if FAMILY.get(kind) == 'buy' and kind != 'fuel' else 300):  # büyük mağazanın adresi yoldadır, kendisi otoparkın dibinde
+            la, lo, kind, c, p = r['lat'], r['lon'], r['kind'], core(r['name']), plain(r['name']); words = p.split(); plug = kind == 'fuel' and bool(CHARGER.search(p))
+            for d, x in near(la, lo, 500 if FAMILY.get(kind) == 'buy' and kind != 'fuel' else 300, names=c | set(words[:1])):  # büyük mağazanın adresi yoldadır, kendisi otoparkın dibinde
                 if kind == x[1] == 'fuel' and plug != bool(CHARGER.search(x[5])): continue
                 if f' {p} ' in x[5] or ((c <= x[4] or x[4] <= c) and (FAMILY.get(x[1]) == FAMILY.get(kind) or d < 60)): yield d, x[0]
         # Haritadaki bir yer, zincirin iki şubesinin birden karşılığı olamaz: yan yana sokaklarda iki Starbucks olabilir.
@@ -302,16 +327,16 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
         for k, r in enumerate(mine):
             name, kind, la, lo = r['name'], r['kind'], r['lat'], r['lon']; family, c, tight, chain = FAMILY.get(kind), core(name), ''.join(split(name)), name in chains
             if source.endswith('charge') or (kind == 'fuel' and PLUGWORD.search(name)):
-                net = NETS.search(plain(name)); there = [x for _, x in near(la, lo, 60) if x[1] == 'fuel' and CHARGER.search(x[5])]
-                hit = any(not net or not (m := NETS.search(x[5])) or m[0] == net[0] for x in there) or any(net and net[0] in x[5] for _, x in near(la, lo, 200) if x[1] == 'fuel')
+                net = NETS.search(plain(name)); there = [x for _, x in near(la, lo, 60, 'fuel') if CHARGER.search(x[5])]
+                hit = any(not net or not (m := NETS.search(x[5])) or m[0] == net[0] for x in there) or (net and any(net[0] in x[5] for _, x in near(la, lo, 200, 'fuel')))
             elif kind == 'bank':
-                there = [(d, x) for d, x in near(la, lo, 350) if x[1] == 'bank' and ' atm ' not in x[5]]; hit = any(d < 90 or c <= x[4] or x[4] <= c for d, x in there)
+                there = [(d, x) for d, x in near(la, lo, 350, 'bank') if ' atm ' not in x[5]]; hit = any(d < 90 or c <= x[4] or x[4] <= c for d, x in there)
                 for d, x in there:  # birleşen bankanın şubesi hâlâ eski adıyla yazıyor
                     if d < 90 and x[0] < len(rows) and x[0] not in renamed and former.get(plain(rows[x[0]][1])) == name: renamed[x[0]] = name; count['adı yenilenen'] += 1
             # Haritadaki şubeyi listenin başka satırı aldıysa bu ikinci bir şubedir; ama dibindeyse aynı yer iki kez yazılmıştır (Mercedes-Benz ile Mercedes-Benz Vans).
-            elif k in found or k in crowded: hit = k in found or any(c <= x[4] or x[4] <= c or (kind == x[1] == 'fuel' and not CHARGER.search(x[5])) for _, x in near(la, lo, 25 if kind == 'post' else 60))
+            elif k in found or k in crowded: hit = k in found or any(c <= x[4] or x[4] <= c or (kind == x[1] == 'fuel' and not CHARGER.search(x[5])) or same(name, c, tight, family, False, d, x) for d, x in near(la, lo, 25 if kind == 'post' else 60))
             else:
-                hit = have.find(name, kind, la, lo, r.get('town', ''), True) or any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 300)) or (kind == 'fuel' and any(x[1] == 'fuel' and not CHARGER.search(x[5]) for _, x in near(la, lo, 50)))
+                hit = have.find(name, kind, la, lo, r.get('town', ''), True) or any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 200 if family == 'learn' else 60)) or (chain and any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 300, names=c))) or (kind == 'fuel' and any(not CHARGER.search(x[5]) for _, x in near(la, lo, 50, 'fuel')))
             # Zincir olmayan bir dükkânın adaşı bir kilometre içindeyse aynı dükkândır: iki kaynaktan birinin konumu kabadır ya da dükkân taşınmıştır.
             if not hit and not chain and kind not in ('fuel', 'bank', 'post') and 0 < len(twins := alone.get((c, family), ())) < 4: hit = min(metres(la, lo, *p) for p in twins) < 1000
             if hit: count['zaten var'] += 1; continue
@@ -324,7 +349,7 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
             if house and house[0] < (600 if rough else 150): la, lo = house[1]; count['kapısına kondu'] += 1
             elif rough: level = -1; number = ''
             elif c and c[1] > 60: number = ''
-            if r.get('doubt'): level = -1
+            if r.get('doubt') or core(r['name']) <= GENERIC: level = -1  # yalnız ne olduğunu söyleyen ad ("Bazar", "Peluquería") aramada adı olanların önüne geçmez
             fresh.append((r['kind'], r['name'], street, number, la, lo, level, r.get('town', ''), [])); log.append((source, *at)); count['eklenen'] += 1
         say('resmî liste', source, len(mine), dict(count))
     if path := os.environ.get('OFFICIAL_LOG'):  # eklenenlerin dökümü, yanlarında duran aynı işteki yerlerle: kopya var mı diye bakmak için
@@ -518,7 +543,7 @@ def es_madrid(folder):
     base = 'https://datos.madrid.es'; found = json.loads(get(f'{base}/api/3/action/package_show?id=200085-0-censo-locales'))['result']['resources']; url = next(r['url'] for r in found if r['name'].startswith('200085-5-')); rows, seen = [], set()
     for r in csv.DictReader(io.TextIOWrapper(io.BytesIO(get(url if url.startswith('http') else base + url)), encoding='utf-8-sig'), delimiter=';'):
         name, kind = sign(re.split(r'\s*/\s*(?=antes|ant\.|pto|puesto|local|\d)|\s*\(antes', r['rotulo'] or '', flags=re.I)[0]), SPANISH((r['id_epigrafe'] or '').strip()); key = r['id_local'], kind
-        if r['desc_situacion_local'].strip() != 'Abierto' or not kind or key in seen or len(name) < 2 or re.search(r'^s/?r\b|^s/?n\b|sin (r[oó]tulo|nombre|actividad|identificar)|desconocid|no consta|en obras|vivienda|apartamento tur|comunidad de prop|garaje|\bpuesto \d', name, re.I): continue
+        if r['desc_situacion_local'].strip() != 'Abierto' or not kind or key in seen or len(name) < 2 or re.search(r'^s/?r\b|^s/?n\b|sin (r[oó]tulo|nombre|actividad|identificar)|desconocid|no consta|en obras|vivienda|apartamento tur|comunidad de prop|garaje|\bpuesto \d|^(despachos?|oficinas?|almac[eé]n(es)?|local(es)?|estudios?|taller(es)?|naves?|comercio|tienda|muestra|estudios? profesional(es)?|centros? de formaci[oó]n( para el empleo)?|cerrado|reforma|uso .*)$', name, re.I): continue
         x, y = (float(r[k] or 0) for k in ('coordenada_x_local', 'coordenada_y_local'))
         if x < 1e5: x, y = (float(r[k] or 0) for k in ('coordenada_x_agrupacion', 'coordenada_y_agrupacion'))
         if x < 1e5: continue
