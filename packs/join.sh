@@ -20,3 +20,9 @@ print('yüklenmemiş ya da boyu tutmayan dosya:', wrong or 'yok'); sys.exit(bool
 PY
 put "maps-$day" site/index.json.gz; put "maps-$day" site/world.json
 if [ "${PARTIAL:-}" != yes ]; then gh release edit "maps-$day" --prerelease=false --latest; fi
+# Yeni dizinde adı geçmeyen dosyalar iki hafta daha durur: eski dizini kullanan telefonlar onlardan indiriyor olabilir.
+[ "${PARTIAL:-}" = yes ] || gh release view "maps-$day" --json assets --jq '.assets[] | select(.name | endswith(".bin")) | "\(.name) \(.updatedAt)"' | python3 -I -c '
+import datetime, gzip, json, sys
+now = datetime.datetime.now(datetime.timezone.utc); used = {f["name"] for f in json.load(gzip.open("site/index.json.gz"))["files"]}
+for name, at in map(str.split, sys.stdin):
+    if name not in used and (now - datetime.datetime.fromisoformat(at)).days >= 14: print(name)' | while read -r old; do gh release delete-asset "maps-$day" "$old" --yes; echo "eskidi: $old"; done

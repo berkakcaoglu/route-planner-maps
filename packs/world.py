@@ -23,7 +23,7 @@ def morton(n, columns):
 
 
 def pour(site, kind, pieces, part=''):
-    """pieces: [(numara, dosya)]; part: ayrı bilgisayarda üretilen parçanın adı"""
+    """pieces: [(numara, dosya)]; part: ayrı bilgisayarda üretilen parçanın adı. Dosya adının sonunda içeriğinin özeti vardır: yeniden yapılan bölge yeni bir ad alır, eski dizini kullanan telefon eski dosyayı bulmaya devam eder."""
     files, put = [], None; pieces.sort(key=lambda p: (morton(p[0], COLUMNS[kind]), p[1]))
     for n, path in pieces:
         with open(path, 'rb') as f: data = f.read()
@@ -32,6 +32,9 @@ def pour(site, kind, pieces, part=''):
             files.append({'name': f"{'r%d' % kind if kind < 3 else 'p'}-{part + '-' if part else ''}{len(files)}.bin", 'kind': kind, 'ids': [], 'sizes': []}); put = open(f"{site}/{files[-1]['name']}", 'wb'); last = 0
         put.write(data); files[-1]['ids'].append(n - last); files[-1]['sizes'].append(len(data)); last = n
     if put: put.close()
+    for f in files:
+        with open(f"{site}/{f['name']}", 'rb') as data: own = f"{f['name'][:-4]}-{hashlib.file_digest(data, 'sha256').hexdigest()[:8]}.bin"
+        os.replace(f"{site}/{f['name']}", f'{site}/{own}'); f['name'] = own
     return files
 
 
