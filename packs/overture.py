@@ -185,8 +185,8 @@ class Known:
 
     def said(self, name, kind): return {TRADE[w] for w in re.findall(r'[^\W_]+', self.fold(name)) if w in TRADE} | ({'drugs'} if kind == 'pharmacy' else set())
 
-    def find(self, name, kind, la, lo, town='', loose=False):
-        """Aynı yerin satırı ya da None. `loose`: türü ve iğnesi kabaca verilmiş kaynak; aynı ad 250 metre içinde aynı yer sayılır."""
+    def find(self, name, kind, la, lo, town='', loose=False, free=None):
+        """Aynı yerin satırı ya da None. `loose`: türü ve iğnesi kabaca verilmiş kaynak; aynı ad 250 metre içinde aynı yer sayılır. `free`: verilirse aynı adlılardan önce onun kabul ettiklerinin en yakını (başka şubenin karşılığı olmuş yer atlanır)."""
         tight, core = self.shape(name, town); a, b, k = int(la * 400), int(lo * 300), math.cos(math.radians(la)); keys, trade = {tight, ''.join(sorted(core))}, self.trade(name, kind)
         around = [(i, j) for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1)]
         near = lambda e, reach: math.hypot(e[2] - la, (e[3] - lo) * k) * 111195 < reach
@@ -203,6 +203,8 @@ class Known:
             close = near(e, 45) and e[1] == kind
             if not close and (not loose or (len(small) < 2 and (len(min(small)) < 7 or not trade & e[5]))): return False
             return sum(small <= o[0] for at in around for o in min((self.word.get((at, w), ()) for w in small), key=len)) <= (6 if close else 3)
+        if free and (mine := [e for at in around for key in keys for e in self.same.get((at, key), ()) if (e[6] == tight or not apart(e)) and near(e, 250 if loose else 90 if e[1] == kind else 60) and free(e)]):
+            return min(mine, key=lambda e: math.hypot(e[2] - la, (e[3] - lo) * k))
         for at in around:
             # Zincirin iki şubesi yan yana sokaklarda olabilir; aynı adın 90 metre içindeki ikinci iğnesi ise aynı yerdir.
             for key in keys:

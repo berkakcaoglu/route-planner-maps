@@ -121,6 +121,40 @@ NUM = re.compile(r'(\d{1,4})\s*[-/ ]?\s*([a-z])?')
 def metres(a, b, c, d): return math.hypot(a - c, (b - d) * math.cos(math.radians(a))) * 111195
 
 
+def middle_of(values, weights):
+    order = np.argsort(values); sums = np.cumsum(weights[order]); return values[order][np.searchsorted(sums, sums[-1] / 2)]
+
+
+def beside(n, doors, most=10, reach=60):
+    """Kapının yeri, sokağın aynı yanındaki bilinen kapılardan: (enlem, boylam, dağılım, en yakın numaraya fark, kaç kapı, arada mı) ya da None.
+    İki yan ayrı ayrı numaralanır, 68'in yeri 67'den değil 66 ile 70'ten bilinir. Her kapı çifti bir yer gösterir, ortancası alınır: yanlış iğnelenmiş bir işletme sonucu bozmaz."""
+    side = defaultdict(list); k = None
+    for d in doors:
+        if d[0] % 2 == n % 2 and abs(d[0] - n) <= reach: k = k or math.cos(math.radians(d[2])); side[d[0]].append((d[2] * 111195, d[3] * 111195 * k))
+    spots = []
+    for m, ps in side.items():
+        y, x = float(np.median([p[0] for p in ps])), float(np.median([p[1] for p in ps])); near = sum(math.hypot(p[0] - y, p[1] - x) < 60 for p in ps)
+        if near * 2 > len(ps) or len(ps) == 1: spots.append((m, y, x, near))
+    spots.sort(key=lambda p: abs(p[0] - n)); spots = spots[:most]; out = []
+    if not spots: return None
+    for i, a in enumerate(spots):
+        for b in spots[i + 1:]:
+            step = b[0] - a[0]; far = math.hypot(b[1] - a[1], b[2] - a[2])
+            if far > 60 and far / abs(step) > 22: continue  # iki kapının arası, numara farkına göre çok uzun: iğnelerden biri yanlış
+            t = (n - a[0]) / step; out.append((a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t, (a[3] * b[3]) ** .5 / (1 + 3 * max(0, -t, t - 1)) / (1 + min(abs(n - a[0]), abs(n - b[0])) / 6)))
+    first = abs(spots[0][0] - n)
+    if not out: return spots[0][1] / 111195, spots[0][2] / 111195 / k, 999, first, 1, False
+    y, x, w = map(np.array, zip(*out)); at, on = middle_of(y, w), middle_of(x, w); numbers = [p[0] for p in spots]
+    return float(at) / 111195, float(on) / 111195 / k, float(middle_of(np.hypot(y - at, x - on), w)), first, len(spots), min(numbers) < n < max(numbers)
+
+
+PROVINCES = set('''adana adiyaman afyonkarahisar agri aksaray amasya ankara antalya ardahan artvin aydin balikesir bartin batman bayburt bilecik bingol bitlis bolu burdur bursa canakkale cankiri corum denizli diyarbakir duzce edirne elazig
+    erzincan erzurum eskisehir gaziantep giresun gumushane hakkari hatay igdir isparta istanbul izmir kahramanmaras karabuk karaman kars kastamonu kayseri kilis kirikkale kirklareli kirsehir kocaeli konya kutahya malatya manisa mardin mersin mugla mus
+    nevsehir nigde ordu osmaniye rize sakarya samsun sanliurfa siirt sinop sirnak sivas tekirdag tokat trabzon tunceli usak van yalova yozgat zonguldak'''.split())
+SHORT = {'kmaras': 'kahramanmaras', 'maras': 'kahramanmaras', 'afyon': 'afyonkarahisar', 'urfa': 'sanliurfa', 'surfa': 'sanliurfa', 'antep': 'gaziantep', 'gantep': 'gaziantep', 'icel': 'mersin'}
+STREET = {'sokak', 'caddesi', 'bulvari', 'yolu', 'cikmazi', 'meydani', 'kordonu'}; BOUNDS = {'mahallesi', 'koyu', 'mevkii', 'sitesi', 'osb', 'blok', 'apt', 'apartmani'}; NOISE = ('no', 'n', 'nr', 'numara', 'kapi', 'dis')
+
+
 class Finder:
     """Yazıyla verilmiş adresin haritadaki yeri. Sokak, yazılan ilçenin (ya da mahallenin) içinde aranır; kapı numarası haritadan ve o sokaktaki adresi doğrulanmış işletmelerden bilinir.
     roads: adı olan bütün yollar (Roads); provinces, districts: sınırlar (Regions); words: adresin sözcükleri; doors: [(sokağın bitişik adı, numara, enlem, boylam)]; told: [(adres sözcükleri, enlem, boylam)] mahallelerin yeri bunlardan öğrenilir."""
@@ -146,6 +180,13 @@ class Finder:
         for key, at in seen.items():
             if len(at) < 3: continue
             la, lo = np.median([p[0] for p in at]), np.median([p[1] for p in at]); far = sorted(metres(la, lo, *p) for p in at); self.hoods[key] = (float(la), float(lo), min(3000, max(600, far[int(len(far) * .8)] * 1.3)))
+        # Haritada adı olmayan sokakların yeri de o sokağı yazan işletmelerden öğrenilir: (sokak, ilçe) → [(numara, harf, enlem, boylam, mahalle)]
+        self.pins = defaultdict(list)
+        for (tokens, la, lo), a in zip(told, where):
+            if a < 0: continue
+            for name, end, hood in self.phrases(tokens):
+                rest = [w for w in tokens[end:end + 4] if w not in NOISE]; m = re.match(r'(?:no?)?(\d{1,4})([a-z]?)$', rest[0]) if rest else None
+                self.pins[name, int(a)].append((int(m[1]) if m else 0, m[2] if m else '', la, lo, hood))
         named = self.locate(np.array([h[1] for h in hoods]), np.array([h[2] for h in hoods])) if hoods else []
         for (name, la, lo), a in zip(hoods, named): self.hoods.setdefault((''.join(w for w in words(name) if w not in ('mahallesi', 'koyu')), int(a)), (la, lo, 1500))
 
@@ -164,12 +205,26 @@ class Finder:
             if w in ('mahallesi', 'koyu') and i: return ''.join(tokens[:i])
         return ''
 
+    def phrases(self, tokens):
+        """Adreste yazan sokaklar [(bitişik adı, bittiği yer, mahalle)]: ad; başta, mahalleden, önceki sokaktan ya da bir yer adından sonra başlar. Haritada olup olmadığına bakılmaz."""
+        out, hood = [], self.hood(tokens)
+        for j, t in enumerate(tokens[:14]):
+            if t not in STREET or not j: continue
+            i = j
+            while i > 0 and j - i < 6 and tokens[i - 1] not in STREET and tokens[i - 1] not in BOUNDS: i -= 1
+            for k in dict.fromkeys([i, *(k for k in range(i + 1, j) if tokens[k - 1] in self.types or ''.join(tokens[i:k]) in self.types)]):
+                if k < j and len(''.join(tokens[k:j])) > 1: out.append((''.join(tokens[k:j + 1]), j + 1, hood))
+        return out
+
     def within(self, city, tail):
-        """Adresin ilçeleri: yazan ilçe, yoksa ilin bütün ilçeleri."""
-        bare = lambda n: re.sub(r'[\W_]', '', self.fold(n)); c = bare(city); last = tail[-7:]
-        names = [''.join(last[i:j]) for i in range(len(last)) for j in range(i + 1, min(len(last), i + 3) + 1)]; provinces = {n for n in [c, *names] if n and n in self.provinces}
-        if c and c in self.provinces: provinces = {c}
+        """Adresin ilçeleri: yazan ilçe, yoksa ilin bütün ilçeleri. Sokak ve mahalle adları ("İstanbul Caddesi", "Yıldırım Mah.") kent sayılmaz; yazan il bu haritada yoksa sonuç boştur, "Merkez / Kütahya" başka ilin Merkez'inde aranmaz."""
+        bare = lambda n: re.sub(r'[\W_]', '', self.fold(n)); c = bare(city); last = tail[-7:]; c = SHORT.get(c, c)
+        names = [(n := ''.join(last[i:j])) and SHORT.get(n, n) for i in range(len(last)) for j in range(i + 1, min(len(last), i + 3) + 1) if j == len(last) or (last[j] not in STREET and last[j] not in BOUNDS)]
+        every = PROVINCES | self.provinces.keys(); provinces = {n for n in [c, *names] if n and n in every}
+        if c and c in every: provinces = {c}
         if len(provinces) > 1: provinces = {next(n for n in reversed(names) if n in provinces)}
+        if provinces and not provinces & self.provinces.keys():  # il bu haritada yok; sınırı eksik kalmışsa ilçesi adından bilinir
+            lost = [i for n in [c, *reversed(names)] if n for i in self.districts.get(n, ()) if not self.province[i]]; return set(lost[:1])
         found = [i for n in [c, *reversed(names)] if n for i in self.districts.get(n, ()) if not provinces or self.province[i] in provinces]
         own = [i for i in found if i not in self.districts.get(next(iter(provinces), ''), ())] if provinces else found
         if own: return {own[0]} if provinces else set(own)
@@ -180,7 +235,53 @@ class Finder:
         close = np.hypot(self.la - la, (self.lo - lo) * math.cos(math.radians(la))) * 111195 < r; return {int(a) for a in np.unique(self.area[close]) if a >= 0}
 
     def find(self, address, city='', full='', pins=None, near=None):
-        """(derece, enlem, boylam, sokak, numara) ya da None. A: kapı numarası biliniyor, B: iki yanındaki kapıdan, C: kısa sokağın ortası, P: `pins` içindeki iğne (öteki kaynağın aynı markaya koyduğu) adresteki sokağın üstünde."""
+        """(derece, enlem, boylam, sokak, numara) ya da None. A: kapı numarası biliniyor, B: iki yanındaki kapıdan, C: kısa sokağın ortası, P: `pins` içindeki iğne (öteki kaynağın aynı markaya koyduğu) adresteki sokağın üstünde.
+        Sokak haritada bu adla yoksa: V: türü ya da numarası başka yazılmış ("Lefkoşe Cad." ile "Lefkoşe Sokak"), I: aynı sokağı yazan işletmelerin iğnelerinden kapısı, J: onların ortası."""
+        got = self.mapped(address, city, full, pins, near)
+        if got or near: return got
+        why, tokens = self.why, self.words(address); areas = self.within(city, self.words(full or address)); self.why = why
+        if not tokens or not areas: return None
+        hood, said = self.hood(tokens), self.phrases(tokens)[::-1]
+        for name, end, _ in said:
+            kind = tokens[end - 1]; base = name[:-len(kind)]; bare = re.sub(r'(?<=[a-z])\d+$', '', base)  # "Fırat (150) Sokak"
+            for other in [bare + kind] * (bare != base and len(bare) > 3) + [b + k for b in dict.fromkeys((base, bare)) if len(b) > 4 and not b.isdigit() for k in ('caddesi', 'sokak', 'bulvari', 'yolu') if k != kind]:
+                got = self.namesake(other, areas, hood, tokens[end:], pins) if other in self.by else None
+                if got: return 'V' if got[0] in 'AP' else 'v', *got[1:3], other, got[3]
+        for name, end, _ in said:
+            got = self.told(name, areas, hood, next((w for w in tokens[end:end + 4] if w not in NOISE), ''))
+            if got: return got
+        return None
+
+    def namesake(self, name, areas, hood, rest, pins):
+        """Adı tam tutmayan sokak yalnız adresteki mahalledeyse ve kapısı bulunuyorsa kabul edilir."""
+        lines = self.by[name]; lines = lines[np.isin(self.area[lines], list(areas))]; keep = np.zeros(len(lines), bool)
+        for a in areas:
+            if hood and (hood, a) in self.hoods: la, lo, r = self.hoods[hood, a]; keep |= (self.area[lines] == a) & (np.hypot(self.la[lines] - la, (self.lo[lines] - lo) * math.cos(math.radians(la))) * 111195 < r + 300)
+        got = self.on(name, lines[keep], rest, pins) if keep.any() else None; return got if got and got[0] in 'ABDP' else None
+
+    def told(self, name, areas, hood, number):
+        """O sokağı yazan işletmelerin iğnelerinden: numara iki iğnede birden ya da komşularıyla uyumluysa kapısı, iğneler bir aradaysa ortaları."""
+        near = [p for a in areas for p in self.pins.get((name, a), ())]; mine = [p for p in near if p[4] == hood]
+        if hood and mine: near = [p for p in near if p[4] in ('', hood)]
+        elif hood and near and all(p[4] for p in near): return None  # aynı adlı sokak başka mahallede
+        near = list({(p[0], round(p[2], 4), round(p[3], 4)): p for p in near}.values())
+        if len(near) < 2: return None
+        la, lo = np.median([p[2] for p in near]), np.median([p[3] for p in near]); core = [p for p in near if metres(la, lo, p[2], p[3]) < 500]
+        if len(core) * 3 < len(near) * 2: return None
+        m = re.match(r'(?:no?)?(\d{1,4})([a-z]?)$', number); n = int(m[1]) if m else 0; label = (f'{n}/{m[2]}' if m[2] else str(n)).upper() if m else ''
+        doors = [p[:4] for p in core if p[0]]; same = [d for d in doors if n and d[0] == n]
+        if len(same) > 1:
+            la, lo = np.median([d[2] for d in same]), np.median([d[3] for d in same])
+            if sum(metres(la, lo, d[2], d[3]) < 60 for d in same) * 3 >= len(same) * 2: return 'I', float(la), float(lo), '', label
+        got = beside(n, [d for d in doors if d[0] != n]) if n else None
+        if got and same and got[2] <= 100 and metres(*same[0][2:], *got[:2]) < 120: return 'I', *same[0][2:], '', label
+        if got and not same and hood and mine and got[4] >= 3 and got[5] and got[2] <= 25 and got[3] <= 6: return 'J', *got[:2], '', label
+        close = [p for p in core if not hood or p[4] == hood]
+        if len(close) < 2: return None
+        la, lo = np.median([p[2] for p in close]), np.median([p[3] for p in close]); far = sorted(metres(la, lo, p[2], p[3]) for p in close); far = far[int(len(far) * .8)] if len(far) > 2 else far[-1]
+        return ('J', float(la), float(lo), '', label) if far < (120 if len(close) > 3 else 60) else None
+
+    def mapped(self, address, city='', full='', pins=None, near=None):
         tokens = self.words(address); areas = self.around(*near) if near else self.within(city, self.words(full or address)); self.why = 'ilçe yok'
         if not tokens or not areas: return None
         self.why = 'sokak haritada yok'
@@ -225,14 +326,20 @@ class Finder:
                 t = (n - low[0]) / (high[0] - low[0]); return 'B', low[2] + (high[2] - low[2]) * t, low[3] + (high[3] - low[3]) * t, label
             close = sorted((d for d in doors if abs(d[0] - n) <= 8), key=lambda d: abs(d[0] - n))
             if len(close) > 1 and abs(close[0][0] - n) <= 4 and all(metres(*close[0][2:], *d[2:]) < 120 for d in close[1:3]): return 'B', close[0][2], close[0][3], label
-        else: label = ''
+        else: label = ''; doors = same = []
         if pins is not None and len(pins):
             la, lo = self.la[lines], self.lo[lines]; k = math.cos(math.radians(la[0])); near = pins[(pins[:, 0] > la.min() - .02) & (pins[:, 0] < la.max() + .02) & (pins[:, 1] > lo.min() - .02 / k) & (pins[:, 1] < lo.max() + .02 / k)]
             if len(near):
                 near = near[shapely.distance(shapely.points([self.roads.flat(*p) for p in near]), mine) < 60 * grow]
                 if len(near) and max(metres(*near[0], *p) for p in near) < 90: return 'P', float(near[0][0]), float(near[0][1]), label
-        if shapely.length(mine) / grow <= 220 or shapely.minimum_bounding_radius(mine) / grow <= 90:
-            p = shapely.get_point(shapely.shortest_line(mine, mine.centroid), 0); x, y = p.x, p.y; return 'C', math.degrees(2 * math.atan(math.exp(y / 6378137.0)) - math.pi / 2), math.degrees(x / 6378137.0), label
+        ground = lambda p: (math.degrees(2 * math.atan(math.exp(p.y / 6378137.0)) - math.pi / 2), math.degrees(p.x / 6378137.0)); long = shapely.length(mine) / grow
+        if long > 220 and m and doors and not same and not zone and (got := beside(n, doors)):
+            # Aynı yandaki kapıların gösterdiği yer. Bilinen kapılarla sınandı: arada kalanda ortanca hata 12 m, onda dokuzu 60 m'nin altında; en yakın kapıdan 3-8 numara ötede 33 m.
+            la, lo, spread, first, count, between = got; p = shapely.Point(self.roads.flat(la, lo)); sure = count > 1 and spread <= 50 and (first <= 20 if between else first <= 2)
+            if (sure or (count > 1 and spread <= 25 and first <= 8) or (count == 1 and first <= 2)) and shapely.distance(p, mine) < 120 * grow: return 'D', *ground(shapely.get_point(shapely.shortest_line(mine, p), 0)), label
+        # Kısa sokağın ortası. Numara o boya sığmıyorsa haritadaki parça sokağın bütünü değildir (Eski Edirne Asfaltı 692).
+        if m and not zone and int(m[1]) > max(40, long / 1.5): self.why = 'numara sokağa sığmıyor'; return None
+        if long <= (220 if zone else 450) or shapely.minimum_bounding_radius(mine) / grow <= 90: return 'C', *ground(shapely.get_point(shapely.shortest_line(mine, mine.centroid), 0)), label
         return None
 
 
@@ -269,7 +376,7 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
     def look(r):
         nonlocal finder, seats
         if finder is None:
-            doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60]
+            doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60] + [(c[0], c[2], r['la'], r['lo']) for r, c in zip(inside, ok) if r['la'] is not None and c and c[2] and c[1] <= 60]
             finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2]], hoods); seats = Seats(finder, known, ready)
         return finder.find(r['address'], r['city'], r['full'], pins.get(r['name']), r.get('near')) or (None if r['brand'] else seats.find(r['address'], r['city'], r['full']))
     # Konumu olmayan listenin markası öteki kaynaklarda da iğnelenmiştir; adresindeki sokağın üstünde duran iğne onun yeridir.
@@ -284,12 +391,12 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
         doubt = la is None or (c and c[1] > 400) or (r['brand'] and not r['atm'] and stack[r['brand'], round(la, 5), round(lo, 5)] > 2)
         if doubt:
             got = look(r)
-            if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'APK' else -1)
+            if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'APKVI' else -1)
             elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: chains.lost[name] += 1; count[f'bulunamadı: {finder.why}'] += 1; missed.append((finder.why, name, r['address'], r['city'])); continue
             else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
             if not (w <= lo <= e and s <= la <= n): continue
         elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''
-        twin = known.find(name, kind, la, lo, '', True); ref = twin[4] if twin else None
+        twin = known.find(name, kind, la, lo, '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60); ref = twin[4] if twin else None
         # Haritadaki bir yer, listenin iki şubesinin birden karşılığı olamaz.
         if twin and ref in used and metres(la, lo, *used[ref]) > 60: twin = None
         if twin:

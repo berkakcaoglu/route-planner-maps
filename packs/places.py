@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import numpy as np, osmium, shapely
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import listed, overture
+import listed, nameless, overture
 
 # Kapı numarası sokağın önüne yazılan ülkeler: "1200 Fillmore St" / "Hauptstraße 12"
 FIRST = {'us', 'ca', 'gb', 'ie', 'fr', 'lu', 'mt', 'gi', 'im', 'je', 'gg', 'mc'}
@@ -232,7 +232,7 @@ def ring(area):
 
 
 def read(pbf):
-    places, streets, houses, areas, cities, roads, named, terminals, parks, malls = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], []  # `named`: yaya sokakları dahil adı olan bütün yollar
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], [], []  # `named`: yaya sokakları dahil adı olan bütün yollar
     some = osmium.filter.KeyFilter(*NAMED, 'building', 'natural', 'boundary', 'landuse', 'man_made'); keys = osmium.filter.KeyFilter(*NAMED, *OTHERS, 'highway', 'addr:housenumber')
     for o in osmium.FileProcessor(pbf).with_areas(osmium.filter.KeyFilter('name'), some, osmium.filter.TagFilter(('type', 'multipolygon'), ('boundary', 'national_park'), ('boundary', 'protected_area'))).with_filter(keys):
         # Üniversite, AVM, havalimanı gibi parçalı alanlar ilişki olarak çizilir; düz alanlar zaten yol olarak gelir.
@@ -244,6 +244,7 @@ def read(pbf):
             if way in DRIVE and len(pts) > 1 and not (SHUT & {t.get('access'), t.get('vehicle'), t.get('motor_vehicle')}): roads.add(name, pts)
             if name and way in ROADS and pts: streets[name].append(pts[len(pts) // 2])
             if name and len(pts) > 1: named.add(name, pts)
+            if not name and way in ('services', 'rest_area') and pts and (blank := nameless.what(t)): blanks.append((blank, *(sum(v) / len(pts) for v in zip(*pts)), '|', 0))
             continue
         shape = ring(o) if o.is_area() else [(n.lat, n.lon) for n in o.nodes if n.location.valid()] if o.is_way() else [(o.lat, o.lon)] if o.location.valid() else []
         if not shape: continue
@@ -258,9 +259,10 @@ def read(pbf):
         number, street = t.get('addr:housenumber'), t.get('addr:street') or t.get('addr:place')
         if number and street:  # "124,126,128" → üç ayrı kapı
             houses.extend((street, n.strip(), *at) for n in re.split('[,;]', number) if 0 < len(n.strip()) <= 12)
+        if not name and (blank := nameless.what(t)) and nameless.wide(blank, shape): blanks.append((blank, *at, f'{street}|{number or ""}' if street else '|', 0))
         kind = name and kind_of(t)
         if kind: famous = fame(t, kind); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
-    return places, streets, houses, areas, cities, roads, named, terminals, parks, malls
+    return places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks
 
 
 class Nearest:
@@ -328,14 +330,14 @@ UPPER = {'fr': '6', 'it': '6', 'es': '6', 'gb': '6', 'ie': '6', 'be': '6', 'fi':
 def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None, region=None, registers=None):
     """only: (batı, güney, doğu, kuzey) ya da bölgenin kendi alanı (regions.Area)."""
     turkish, mark, own_area = country == 'tr', '<' if country in FIRST else '', only if callable(only) else None; region = region or country; start = time.time(); say = lambda *a: print(f'[{time.time() - start:5.0f} sn]', *a, flush=True)
-    places, streets, houses, areas, cities, roads, named, terminals, parks, malls = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
     if turkish: regions, districts = Regions(pbf), Regions(pbf, '6')
     else: every = Regions(pbf, '4', '5', '6', '7', '8'); regions, districts = every.only(UPPER.get(country, '4')), every
     if own_area:
         # Komşu bölgeyle ortak şeritte her şeyin tek sahibi olsun; sınırı geçen sokak iki yanda da kendi parçasıyla yazılır.
         def mine_of(items, la, lo): keep = own_area(np.fromiter((la(x) for x in items), float, len(items)), np.fromiter((lo(x) for x in items), float, len(items))) if items else (); return [x for x, k in zip(items, keep) if k]
         flat_streets = mine_of([(name, *p) for name, pts in streets.items() for p in pts], lambda x: x[1], lambda x: x[2]); streets = defaultdict(list); [streets[name].append((la, lo)) for name, la, lo in flat_streets]
-        houses = mine_of(houses, lambda x: x[2], lambda x: x[3]); places = mine_of(places, lambda x: x[3], lambda x: x[4])
+        houses = mine_of(houses, lambda x: x[2], lambda x: x[3]); places = mine_of(places, lambda x: x[3], lambda x: x[4]); blanks = mine_of(blanks, lambda x: x[1], lambda x: x[2])
     town = Nearest([a[1:4] for a in areas if a[0] == 0], .1); hood = Nearest([a[1:4] for a in areas if a[0] < 2 and not NOT_HOOD.search(a[1])]); city = Nearest(cities, .5); rows, ids = [], {}
     # Her satır: tür, ad, "sokak|numara", semt, enlem, boylam, ün, öteki adlar
 
@@ -428,6 +430,9 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
                 if key not in doors: doors[key] = (la, lo); learnt += 1
         say('işletmelerden öğrenilen kapı', learnt)
 
+    # Haritada adı yazmayan benzinlik, eczane, cami…: adlı karşılığı hiçbir kaynakta yoksa ne olduğu yazılır.
+    fresh = nameless.fill(blanks, rows, gone, country, fold, flat); rows += [(kind, name, address, hood.find(la, lo), la, lo, level, also) for kind, name, address, la, lo, level, also in fresh]; say('adsız', len(blanks), 'eklenen', len(fresh), dict(Counter(f[1] for f in fresh).most_common()))
+
     # Her yer, karesinin ortasına göre tam sayıyla yazılır; kapı noktası da yazılan yere göredir.
     mine = [square(r[4], r[5]) for r in rows]
     def shift(sq, la, lo): m = middle(sq); return round((la - m[0]) * FINE), round((lo - m[1]) * FINE)
@@ -441,7 +446,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     for i, ((kind, name, address, near, la, lo, *_), area) in enumerate(zip(rows, upper)):
         if not turkish and within[i] and within[i] not in (name, near): area, within[i] = within[i], area or within[i]
         area = area or told.get(i) or city.find(la, lo); street_name, number = address.split('|', 1)
-        details.append(f"{street_name}|{mark if number or kind == 'street' else ''}{number}|{'' if near == name else near}|{'' if area in (name, near) else area}")
+        details.append(' '.join(f"{street_name}|{mark if number or kind == 'street' else ''}{number}|{'' if near == name else near}|{'' if area in (name, near) else area}".split()))
 
     words = lru_cache(1 << 20)(lambda text: frozenset(re.findall(r'[^\W_]+', fold(text)))); squares = defaultdict(list); inside = lambda sq: not only or own_area or (only[0] <= middle(sq)[1] < only[2] and only[1] <= middle(sq)[0] < only[3])
     for i, sq in enumerate(mine):
@@ -449,7 +454,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     behind = defaultdict(list)
     for k, g in zip(keys, gate): behind[k[0]].append((k[1], *doors[k], g))
     def line(i, sq):
-        kind, name, _, _, la, lo, famous, also = rows[i]; y, x = shift(sq, la, lo)
+        kind, name, _, _, la, lo, famous, also = rows[i]; y, x = shift(sq, la, lo); name = ' '.join(name.split())  # kaynaktaki satır sonu ve bölünmez boşluk
         more = within[i] if not (kind == 'town' and famous > 6) and within[i] not in (name, *details[i].split('|')) else ''
         # Yunan ve Kiril harflerinin aksanını telefondaki dizin atamaz; sadesi de yazılır.
         if foreign(name): also = '|'.join(dict.fromkeys([fold(name).replace('|', ' '), *filter(None, also.split('|'))]))
