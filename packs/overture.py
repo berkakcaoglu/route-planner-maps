@@ -345,6 +345,8 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
         # `wide`: illerin ve ülkenin adları; lokanta, otel ve dükkân onları gerçekten ad edinir ("Antalya", "Ankara").
         if kind != 'transit' and not atm and ((town and fold(name) == fold(town)) or (kind not in ('food', 'coffee', 'hotel', 'shop') and fold(name) in wide)): count['kent adı'] += 1; continue
         if atm and 'atm' not in fold(name): name += ' ATM'
+        # Bankamatik, içinde durduğu yerin türüyle yazılmış olabilir: istasyondaki "Akbank ATM" yakıt arayana çıkmasın.
+        if kind != 'bank' and re.search(r'\batm$|\bbankamatik\b', fold(name)): kind = 'bank'
         ready.append((kind, name, address, la, lo, sure, town or '', crowd((round(la, 5), round(lo, 5))), country, loose))
     say('hazır', len(ready))
     first = {'US', 'CA', 'GB', 'FR', 'IE', 'AU'}; groups = defaultdict(list)
