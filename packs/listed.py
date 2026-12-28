@@ -13,6 +13,8 @@ Konumu yazmayan listelerde (BİM, tapu ve vergi daireleri) şube, adresindeki so
 import glob, json, math, os, re, subprocess, sys
 from collections import Counter, defaultdict
 import numpy as np, shapely
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import plug
 
 SOURCE = 'https://alltheplaces-data.openaddresses.io/runs'
 # Tarama bazen boş döner; o zaman bir önceki haftanınki alınır.
@@ -38,7 +40,7 @@ BRANDS = {'BİM': ('BİM', 'bim|bim market|bim birlesik magazalar', True), 'A101
           'Pidem': ('Pidem', 'pidem', False), 'Coffy': ('Coffy', 'coffy|coffy cafe', False),
           'Akbank': ('Akbank', 'akbank', True), 'Şekerbank': ('Şekerbank', 'sekerbank|seker bank', True), 'ING': ('ING', 'ing bank|ing', True), 'HSBC': ('HSBC', 'hsbc|hsbc bank', True), 'Fibabanka': ('Fibabanka', 'fibabanka', True), 'Odeabank': ('Odeabank', 'odeabank|odea bank', True),
           'Anadolubank': ('Anadolubank', 'anadolubank', True), 'Alternatif Bank': ('Alternatif Bank', 'alternatif bank|alternatifbank', True), 'Burgan Bank': ('Burgan Bank', 'burgan bank', True)}
-KINDS = {'supermarket': 'groceries', 'convenience': 'groceries', 'wholesale': 'groceries', 'bank': 'bank', 'atm': 'bank', 'post_office': 'post', 'post_depot': 'post', 'parcel_locker': 'post', 'fast_food': 'food', 'restaurant': 'food', 'cafe': 'coffee', 'fuel': 'fuel', 'charging_station': 'fuel',
+KINDS = {'supermarket': 'groceries', 'convenience': 'groceries', 'wholesale': 'groceries', 'bank': 'bank', 'atm': 'bank', 'post_office': 'post', 'post_depot': 'post', 'parcel_locker': 'post', 'fast_food': 'food', 'restaurant': 'food', 'cafe': 'coffee', 'fuel': 'fuel', 'charging_station': 'charge',
          'doityourself': 'hardware', 'furniture': 'shop', 'appliance': 'shop', 'mobile_phone': 'shop', 'clothes': 'shop', 'cosmetics': 'shop', 'chemist': 'shop', 'sports': 'shop', 'car_repair': 'shop', 'car': 'shop'}
 DEALER = {'appliance', 'furniture', 'fuel', 'car_repair', 'car'}  # adı şubenin değil bayinin adıdır: "Erdemli Beyaz Eşya"
 LEGAL = re.compile(r'\b(limited|ltd|anonim|a ?s|as|sirketi|sirket|sti|san|sanayi|sanayii|ve|tic|ticaret|ticareti|paz|pazarlama|ith|ihr|ithalat|ihracat|insaat|ins|nakliyat|nakliye|nak|turizm|tur|tarim|gida|petrol|akaryakit|urunleri|urun|day|tuk|mall?|mamulleri|taah|koll|ort)\b')
@@ -60,7 +62,7 @@ def read(folder, fold):
     for path in sorted(glob.glob(f'{folder}/*.geojson')):
         for f in json.load(open(path))['features']:
             p, g = f['properties'], f.get('geometry'); what = p.get('amenity') or p.get('shop'); brand = p.get('brand') or p.get('operator')
-            kind = KINDS.get(what)
+            kind = plug.kind(KINDS.get(what), fold(p.get('name') or brand or ''))
             if not kind and brand == 'PTT': kind = 'post'
             if not brand or not kind: continue
             name = BRANDS[brand][0] if brand in BRANDS else brand; label = clean(p.get('branch') or (p.get('name') if fold(p.get('name') or '') != fold(brand) else '')); me = clean(name)
@@ -77,7 +79,7 @@ def read(folder, fold):
         for line in open(path):
             if not line.strip(): continue
             p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
-            out.append(dict(name=p['name'], kind=p['kind'], brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near')))
+            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near')))
     return out
 
 

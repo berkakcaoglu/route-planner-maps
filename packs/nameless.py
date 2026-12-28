@@ -52,15 +52,14 @@ TAGS = {('amenity', a): b for a, b in dict(fuel='fuel', charging_station='charge
         ('landuse', 'cemetery'): 'grave', ('tourism', 'picnic_site'): 'picnic', ('tourism', 'camp_site'): 'camp', ('tourism', 'viewpoint'): 'view', ('natural', 'beach'): 'beach', ('highway', 'rest_area'): 'rest', ('highway', 'services'): 'rest',
         ('shop', 'supermarket'): 'super', ('shop', 'convenience'): 'store', ('shop', 'bakery'): 'bakery', ('shop', 'car_repair'): 'repair'}
 KEYS = tuple(dict.fromkeys(k for k, _ in TAGS)); FAITH = {'muslim': 'mosque', 'christian': 'church', 'jewish': 'synagogue'}; CLOSED = {'private', 'no', 'permit', 'customers', 'residents', 'employees', 'delivery', 'military', 'members'}
-KIND = {'fuel': 'fuel', 'charge': 'fuel', 'pharmacy': 'pharmacy', 'hospital': 'health', 'clinic': 'health', 'dentist': 'health', 'vet': 'health', 'post': 'post', 'library': 'library', 'school': 'school', 'kinder': 'school', 'atm': 'bank', 'bank': 'bank', 'bus': 'transit', 'ferry': 'transit', 'parking': 'parking', 'camp': 'place',
+KIND = {'fuel': 'fuel', 'charge': 'charge', 'pharmacy': 'pharmacy', 'hospital': 'health', 'clinic': 'health', 'dentist': 'health', 'vet': 'health', 'post': 'post', 'library': 'library', 'school': 'school', 'kinder': 'school', 'atm': 'bank', 'bank': 'bank', 'bus': 'transit', 'ferry': 'transit', 'parking': 'parking', 'camp': 'place',
         'view': 'sight', 'beach': 'park', 'super': 'groceries', 'store': 'groceries', 'bakery': 'groceries', 'repair': 'shop'}  # ötekiler 'place'
 # Adlı karşılığı: (türleri, metre). Türü yetmeyenlerde adında o işin sözcüğü aranır: (metre).
-SAME = {'fuel': (('fuel',), 150), 'charge': (('fuel',), 60), 'pharmacy': (('pharmacy',), 70), 'hospital': (('health',), 200), 'clinic': (('health',), 80), 'dentist': (('health',), 40), 'vet': (('health',), 40), 'post': (('post',), 80), 'library': (('library',), 80), 'school': (('school',), 150), 'kinder': (('school',), 80),
+SAME = {'fuel': (('fuel',), 150), 'charge': (('charge',), 60), 'pharmacy': (('pharmacy',), 70), 'hospital': (('health',), 200), 'clinic': (('health',), 80), 'dentist': (('health',), 40), 'vet': (('health',), 40), 'post': (('post',), 80), 'library': (('library',), 80), 'school': (('school',), 150), 'kinder': (('school',), 80),
         'church': (('place', 'sight'), 50), 'synagogue': (('place', 'sight'), 50), 'atm': (('bank',), 40), 'bank': (('bank',), 60), 'bus': (('transit',), 150), 'ferry': (('transit',), 150), 'parking': (('parking',), 60), 'camp': (('hotel',), 100), 'view': (('sight', 'park'), 60), 'rest': (('fuel',), 200), 'super': (('groceries',), 50),
         'store': (('groceries',), 50), 'bakery': (('groceries', 'coffee', 'food'), 35), 'repair': (('shop',), 25)}
 SAID = {'police': 120, 'fire': 150, 'hall': 150, 'court': 150, 'mosque': 80, 'church': 80, 'synagogue': 80, 'grave': 300, 'toilet': 30, 'taxi': 60, 'wash': 60, 'market': 100, 'picnic': 100, 'camp': 150, 'beach': 250, 'rest': 250, 'bakery': 50, 'repair': 40, 'parking': 60}
 MORE = {'mosque': 'cami|camii|mescit|mescid|masjid|islam', 'church': 'saint|sankt|kapel|chapel|parish', 'police': 'jandarma|emniyet|sheriff|carabinier|gendarm|guardia', 'fire': 'fire', 'hall': 'belediye|municipal|gemeinde|kommune|urzad|prefecture', 'market': 'pazar|bazaar|bazar', 'wash': 'yikama|wash|lavage|kuafor', 'repair': 'oto|auto|motor|garage|tamir|servis|lastik'}
-PLUG = re.compile(r'sarj|charg|\blade|\blaad|laddst|latau|ladowan|nabij|incarc|polnil|\bbornes?\b|\birve\b|recarga|ricarica|colonnina|carregamento|\bev\b|ionity|fastned|allego|tesla|\bzes\b|trugo|voltrun|esarj|electrify|electra|powerdot|evbox|evgo|blink')
 
 
 def what(t):
@@ -113,7 +112,7 @@ def fill(blank, rows, gone, country, fold, flat):
                 who, tree = spots[k]; a, b = tree.query(at, 'dwithin', distance=reach * grow)
                 for x, y in zip(a.tolist(), b.tolist()):
                     if not taken[x] and fits(rows[who[y]][1]): taken[x] = True
-        if kind in SAME: near(*SAME[kind], (lambda n: not PLUG.search(fold(n))) if kind in ('fuel', 'rest') else (lambda n: bool(PLUG.search(fold(n)))) if kind == 'charge' else lambda n: True)
+        if kind in SAME: near(*SAME[kind], lambda n: True)
         if kind in SAID: near(spots, SAID[kind], lambda n: bool(speech.search(fold(n))))
         # Aynı yer hem nokta hem alan çizilmiş olabilir
         reach = min(150, max(SAME.get(kind, ((), 0))[1], SAID.get(kind, 0)) or 40); a, b = shapely.STRtree(at).query(at, 'dwithin', distance=reach * grow); beside = defaultdict(list)

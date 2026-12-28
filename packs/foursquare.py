@@ -24,7 +24,7 @@ KINDS = {k: kind for kind, names in {
     'office': 'Business and Professional Services|Community and Government > Government Building|Community and Government > Organization',
     'place': 'Business and Professional Services > Wedding Hall|Community and Government > Spiritual Center|Community and Government > Community Center|Community and Government > Housing Development|Community and Government > Residential Building|Community and Government > Cemetery'
              '|Community and Government > Social Club|Landmarks and Outdoors > Plaza|Landmarks and Outdoors > Structure|Landmarks and Outdoors > Campground|Landmarks and Outdoors > Harbor or Marina|Arts and Entertainment > Movie Theater|Arts and Entertainment > Performing Arts Venue',
-    'school': 'Community and Government > Education', 'health': 'Health and Medicine', 'hotel': 'Travel and Transportation > Lodging', 'fuel': 'Travel and Transportation > Fuel Station|Travel and Transportation > Electric Vehicle Charging Station',
+    'school': 'Community and Government > Education', 'health': 'Health and Medicine', 'hotel': 'Travel and Transportation > Lodging', 'fuel': 'Travel and Transportation > Fuel Station', 'charge': 'Travel and Transportation > Electric Vehicle Charging Station',
     'parking': 'Travel and Transportation > Parking', 'transit': 'Travel and Transportation > Transport Hub|Travel and Transportation > Pier', 'park': 'Landmarks and Outdoors > Park|Landmarks and Outdoors > Beach|Landmarks and Outdoors > Other Great Outdoors',
     'sight': 'Landmarks and Outdoors > Historic and Protected Site|Landmarks and Outdoors > Monument|Landmarks and Outdoors > Castle|Landmarks and Outdoors > Scenic Lookout|Landmarks and Outdoors > Waterfall|Arts and Entertainment > Museum|Arts and Entertainment > Art Gallery'
              '|Arts and Entertainment > Zoo|Arts and Entertainment > Aquarium|Arts and Entertainment > Amusement Park|Arts and Entertainment > Water Park',
@@ -37,7 +37,7 @@ DOUBT = {k: kind for kind, names in {
     'place': 'Arts and Entertainment|Event > Other Event|Community and Government > Cultural Center|Community and Government > Assisted Living|Community and Government > Animal Shelter|Travel and Transportation > Rest Area|Travel and Transportation > Transportation Service|Landmarks and Outdoors > Farm|Landmarks and Outdoors > Garden|Landmarks and Outdoors > Botanical Garden',
     'food': 'Dining and Drinking > Brewery', 'sport': 'Landmarks and Outdoors > Stable'}.items() for k in names.split('|')}
 # Eski kaydı da alınan türler: aranınca bulunmaması en çok bunlarda üzer. Ötekilerin eski kaydı kapsamı artırmadan dosyayı büyütüyor (Yalova'dan 207 yerle ölçüldü).
-LASTING = {'food', 'coffee', 'groceries', 'hotel', 'health', 'pharmacy', 'fuel'}
+LASTING = {'food', 'coffee', 'groceries', 'hotel', 'health', 'pharmacy', 'fuel', 'charge'}
 SHORT = ('Dining and Drinking > Bar', 'Dining and Drinking > Food Court', 'Dining and Drinking > Food Truck', 'Dining and Drinking > Bakery')  # sık kapananlar
 # Konut kaydı ancak adından bir site ya da bina olduğu belliyse alınır; gerisi insanların evleridir.
 ESTATE = re.compile(r'\b(site(si|leri)?|evleri|konut(lari)?|residence|residans|rezidans|apart(man)?i?|apt|villalari|blok(lari)?|plaza|towers?|kule(si|leri)?|toki|apartments?|condos?|lofts?|homes)\b')

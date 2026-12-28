@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import numpy as np, osmium, shapely
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import listed, nameless, overture
+import listed, nameless, overture, plug
 
 # Kapı numarası sokağın önüne yazılan ülkeler: "1200 Fillmore St" / "Hauptstraße 12"
 FIRST = {'us', 'ca', 'gb', 'ie', 'fr', 'lu', 'mt', 'gi', 'im', 'je', 'gg', 'mc'}
@@ -30,7 +30,8 @@ KINDS = {
     'groceries': [('shop', 'supermarket convenience greengrocer grocery butcher bakery deli cheese seafood')],
     'coffee': [('amenity', 'cafe'), ('shop', 'coffee tea')],
     'food': [('amenity', 'restaurant fast_food bar pub ice_cream food_court biergarten')],
-    'fuel': [('amenity', 'fuel charging_station')],
+    'fuel': [('amenity', 'fuel')],
+    'charge': [('amenity', 'charging_station')],
     'pharmacy': [('amenity', 'pharmacy'), ('shop', 'chemist')],
     'health': [('amenity', 'hospital clinic doctors dentist veterinary'), ('healthcare', '*')],
     'post': [('amenity', 'post_office post_depot parcel_locker')],
@@ -61,7 +62,7 @@ OTHERS = {
 NOT_HOOD = re.compile(r'\b(Historic District|Mobile Home|Trailer Park|Housing|Apartments|Condominiums?|Subdivision|City of|Town of|Census|Industrial Park)\b')  # ABD'de mahalle diye işaretlenmiş, kimsenin mahalle demediği adlar
 BLOCK = re.compile(r'(blok|block|bina|no)?[ .-]*[a-z]?[ .-]*\d{0,4}[ .-]*[a-z]?[ .-]*(blok|block|bina|binasi)?')  # "A Blok", "B-3": tek başına bir yer adı değildir
 # Zincir dükkânların ansiklopedi kaydı şubenin değil markanındır; ünlü sayılmazlar.
-PLAIN = {'groceries', 'coffee', 'food', 'fuel', 'pharmacy', 'bank', 'laundry', 'hardware', 'garden', 'post', 'parking'}
+PLAIN = {'groceries', 'coffee', 'food', 'fuel', 'charge', 'pharmacy', 'bank', 'laundry', 'hardware', 'garden', 'post', 'parking'}
 BASE = {'city': 9, 'town': 7, 'suburb': 3, 'quarter': 3, 'village': 1, 'neighbourhood': 1, 'hamlet': 0}
 ALSO = ('alt_name', 'official_name', 'short_name', 'old_name', 'loc_name', 'int_name', 'name:tr', 'name:en', 'iata')
 # Adında yazmasa da böyle aranır: "Ankara Garı", "Efes Antik Kenti". Türkçe ekli yazılır; ekli sözcük eksiz aramada da bulunur.
@@ -238,6 +239,7 @@ def read(pbf):
         # Üniversite, AVM, havalimanı gibi parçalı alanlar ilişki olarak çizilir; düz alanlar zaten yol olarak gelir.
         if o.is_relation() or (o.is_area() and o.from_way()): continue
         t = o.tags; name = t.get('name') or signed(t)
+        if plug.shut(t, fold): continue
         if name and JUNK.fullmatch(fold(name)): name = None  # yolun kendisi kalır, adı söylenmez
         if o.is_way() and (way := t.get('highway')):
             pts = [(n.lat, n.lon) for n in o.nodes if n.location.valid()]
@@ -260,7 +262,7 @@ def read(pbf):
         if number and street:  # "124,126,128" → üç ayrı kapı
             houses.extend((street, n.strip(), *at) for n in re.split('[,;]', number) if 0 < len(n.strip()) <= 12)
         if not name and (blank := nameless.what(t)) and nameless.wide(blank, shape): blanks.append((blank, *at, f'{street}|{number or ""}' if street else '|', 0))
-        kind = name and kind_of(t)
+        kind = name and plug.kind(kind_of(t), fold(name))
         if kind: famous = fame(t, kind); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
     return places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks
 
@@ -359,12 +361,12 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     away = set(); near_by = own_area(np.array([a[2] for a in areas]), np.array([a[3] for a in areas])) if own_area and areas else [True] * len(areas)
     for (level, name, la, lo, famous, also), here in zip(areas, near_by):
         if not here: away.add(len(rows))
-        seen.add((name, round(la, 3), round(lo, 3))); rows.append(('town', name, '|', '' if level == 0 else town.find(la, lo), la, lo, famous, also))
+        seen.add((name, round(la, 3), round(lo, 3), False)); rows.append(('town', name, '|', '' if level == 0 else town.find(la, lo), la, lo, famous, also))
     known, gates = len(rows), {}
     flats = shapely.points([flat(*p) for p in parks]) if parks else np.array([])
     ports = [t for t in terminals if not re.search('kargo|cargo|askeri|military|vip|eski|general', t[0])]
     for kind, name, address, la, lo, famous, also, air in sorted(places, key=lambda p: -p[5]):  # aynı yer iki kez çizildiyse bilineni kalır
-        key = (name, round(la, 3), round(lo, 3))
+        key = (name, round(la, 3), round(lo, 3), kind == 'charge')
         if key in seen: continue
         seen.add(key)
         if air in ('aerodrome', 'terminal'):
@@ -433,6 +435,8 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     # Haritada adı yazmayan benzinlik, eczane, cami…: adlı karşılığı hiçbir kaynakta yoksa ne olduğu yazılır.
     fresh = nameless.fill(blanks, rows, gone, country, fold, flat); rows += [(kind, name, address, hood.find(la, lo), la, lo, level, also) for kind, name, address, la, lo, level, also in fresh]; say('adsız', len(blanks), 'eklenen', len(fresh), dict(Counter(f[1] for f in fresh).most_common()))
 
+    gone |= (again := plug.twice(rows, gone, fold)); say('şarj istasyonu', sum(r[0] == 'charge' for r in rows) - len(again), 'yinelenen', len(again))
+
     # Her yer, karesinin ortasına göre tam sayıyla yazılır; kapı noktası da yazılan yere göredir.
     mine = [square(r[4], r[5]) for r in rows]
     def shift(sq, la, lo): m = middle(sq); return round((la - m[0]) * FINE), round((lo - m[1]) * FINE)
@@ -451,11 +455,12 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     words = lru_cache(1 << 20)(lambda text: frozenset(re.findall(r'[^\W_]+', fold(text)))); squares = defaultdict(list); inside = lambda sq: not only or own_area or (only[0] <= middle(sq)[1] < only[2] and only[1] <= middle(sq)[0] < only[3])
     for i, sq in enumerate(mine):
         if i not in gone and inside(sq): squares[sq].append(i)
-    behind = defaultdict(list)
+    behind, plugged = defaultdict(list), ['|'.join([fold(n), *also]) for n, also in [nameless.terms(country, fold)['charge']]][0]
     for k, g in zip(keys, gate): behind[k[0]].append((k[1], *doors[k], g))
     def line(i, sq):
         kind, name, _, _, la, lo, famous, also = rows[i]; y, x = shift(sq, la, lo); name = ' '.join(name.split())  # kaynaktaki satır sonu ve bölünmez boşluk
         more = within[i] if not (kind == 'town' and famous > 6) and within[i] not in (name, *details[i].split('|')) else ''
+        if kind == 'charge': also = '|'.join(dict.fromkeys(filter(None, [*also.split('|'), *plugged.split('|')])))  # "iberdrola recarga", "zes şarj istasyonu"
         # Yunan ve Kiril harflerinin aksanını telefondaki dizin atamaz; sadesi de yazılır.
         if foreign(name): also = '|'.join(dict.fromkeys([fold(name).replace('|', ' '), *filter(None, also.split('|'))]))
         if foreign(details[i] + more): more = f'{more} {fold(details[i] + " " + more)}'

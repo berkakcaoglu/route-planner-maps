@@ -16,6 +16,7 @@ es-madrid    Madrid: açık dükkânların günlük sayımı (Ayuntamiento de Ma
 us-chicago   Chicago: geçerli işyeri ruhsatları (City of Chicago Data Portal)
 us-food      New York eyaleti ve kenti: denetlenen lokantalar (health.data.ny.gov, NYC Open Data)
 nl-charge    Hollanda: herkese açık şarj noktaları (NDW, CC0)
+ocm-charge   kendi kütüğü olmayan ülkeler: şarj istasyonları (Open Charge Map, CC BY 4.0; aktardığı devlet ve işletmeci listeleriyle)
 atp          bütün ülkeler: altı bin zincirin kendi sitelerindeki şube listeleri (AllThePlaces, CC0); her ülke için bir dosya
 """
 import csv, difflib, gzip, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
@@ -196,7 +197,7 @@ def us_charge(folder):
         if not name: continue
         if not re.search(r'charg|supercharg|electri|recharge|\bev\b', name, re.I): name += ' EV Charging'
         by['ca' if r.get('Country') == 'CA' else 'us'].append((name, *p, title(r['Street Address'] or ''), title(r['City'] or '')))
-    for country, points in by.items(): write(folder, f'{country}-charge', [dict(name=n, kind='fuel', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
+    for country, points in by.items(): write(folder, f'{country}-charge', [dict(name=n, kind='charge', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
 
 
 # ---------------------------------------------------------------- Almanya, Fransa
@@ -210,7 +211,7 @@ def de_charge(folder):
         name = sign(r.get('Anzeigename (Karte)') or r.get('Betreiber') or '')
         if len(name) < 2: continue
         points.append((name if PLUGWORD.search(name) else f'{name} Ladestation', *p, f"{r.get('Straße', '')} {r.get('Hausnummer', '')}".strip(), r.get('Ort', '')))
-    print(url.rsplit('/', 1)[-1], len(points), 'nokta'); write(folder, 'de-charge', [dict(name=n, kind='fuel', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
+    print(url.rsplit('/', 1)[-1], len(points), 'nokta'); write(folder, 'de-charge', [dict(name=n, kind='charge', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
 
 
 def fr_charge(folder):
@@ -222,13 +223,13 @@ def fr_charge(folder):
         name = sign(r.get('nom_enseigne') or r.get('nom_operateur') or '')
         if len(name) < 2: continue
         points.append((name if PLUGWORD.search(name) else f'{name} Recharge', *p, title(re.sub(r',?\s*\d{5}.*$', '', r.get('adresse_station') or '')), r.get('consolidated_commune') or ''))
-    print(len(points), 'istasyon'); write(folder, 'fr-charge', [dict(name=n, kind='fuel', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
+    print(len(points), 'istasyon'); write(folder, 'fr-charge', [dict(name=n, kind='charge', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
 
 
 # ---------------------------------------------------------------- haritaya katmak (places.py çağırır)
 CHARGER = re.compile(r'sarj|charg|lade|laad|ladd|recharge|\bbornes?\b|\bev\b|tesla|ionity|fastned|allego|enbw|electri|elektro|izivia|driveco|reveo|freshmile|mobilize|aral pulse|power ?dot|carga|\bblink\b|\bflo\b|evgo|semaconnect|opconnect|swtch|shell recharge')
 NETS = re.compile(r'\b(tesla|ionity|fastned|allego|enbw|electrify|evgo|chargepoint|blink|flo|izivia|driveco|electra|aral pulse|shell recharge|totalenergies|evcs|rivian|circuit electrique|lidl|aldi|ewe go|mer|e on|power ?dot)\b')
-FAMILY = {k: f for f, names in dict(eat='food coffee', buy='groceries shop fuel pharmacy hardware garden', care='health', stay='hotel food', learn='school', cash='bank', mail='post').items() for k in names.split()} | {'food': 'eat', 'hotel': 'stay'}
+FAMILY = {k: f for f, names in dict(eat='food coffee', buy='groceries shop fuel pharmacy hardware garden', plug='charge', care='health', stay='hotel food', learn='school', cash='bank', mail='post').items() for k in names.split()} | {'food': 'eat', 'hotel': 'stay'}
 metres = lambda a, b, c, d: math.hypot(a - c, (b - d) * math.cos(math.radians(a))) * 111195
 
 
@@ -252,7 +253,7 @@ def alike(a, b, least):
 def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=lambda *_: None):
     """Listelerdeki yerlerden haritada olmayanlar [(tür, ad, sokak, numara, enlem, boylam, ün, kent, öteki adlar)] ve adı değişmiş olanlar {satır: yeni ad}.
     rows: haritadaki bütün yerler (places.py'nin satırları); have: overture.Known; judge: overture.Doors; doors_of({(sokak, numara)}): o kapıların yerleri; first: numara sokağın önünde mi yazılır."""
-    import glob; import numpy as np
+    import glob, plug; import numpy as np
     w, s, e, n = box; fresh, renamed, log = [], {}, []; grid = defaultdict(list); told = Counter()
     split = lambda name: [t[:-1] if len(t) > 3 and t[-1] == 's' else t for t in re.findall(r'[^\W_]+', fold(name).replace("'", ''))]; plain = lambda name: ' '.join(split(name))
     def core(name): t = split(name); return frozenset(x for x in t if x not in GENERIC) or frozenset(t)
@@ -260,7 +261,7 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
     slim = 1500 * math.cos(math.radians(min(80, max(abs(s), abs(n))))); wide, sought = {}, set()
     def put(i, kind, name, also, la, lo):
         c = core(name); told.update(c); x = (i, kind, la, lo, c, f' {plain(name)} {plain(also)} ', ''.join(split(name))); grid[int(la * 1500), int(lo * slim)].append(x)
-        if kind in ('fuel', 'bank'): grid[kind, int(la * 200), int(lo * slim / 7.5)].append(x)
+        if kind in ('fuel', 'bank', 'charge'): grid[kind, int(la * 200), int(lo * slim / 7.5)].append(x)
         spread(x)
     def spread(x):
         """Zincir adlarında geçen sözcükler: şubeyi 500 metre içinde ararken bütün yerlere bakılmaz."""
@@ -278,6 +279,7 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
         else: a, b, r = int(la * 1500), int(lo * slim), int(reach / 74) + 1; found = [x for i in range(a - r, a + r + 1) for j in range(b - r, b + r + 1) for x in grid.get((i, j), ())]
         k = math.cos(math.radians(la)); out = []
         for x in found:
+            if x[1] == 'charge' != kind and not names: continue  # şarj istasyonu yanındaki dükkânın karşılığı olamaz
             d = math.hypot(la - x[2], (lo - x[3]) * k) * 111195
             if d < reach: out.append((d, x))
         out.sort(key=lambda e: (e[0], e[1][0])); return out
@@ -302,6 +304,8 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
         for r in everything:
             for o in r.get('old', ()) if 'name' not in r else (): former[plain(o)] = r['brand']; former.setdefault(bare(plain(o)), r['brand'])
         mine = [r for r in everything if 'name' in r and w <= r['lon'] <= e and s <= r['lat'] <= n]; del everything
+        for r in mine:
+            if r['kind'] == 'fuel': r['kind'] = 'charge' if source.endswith('charge') else plug.kind('fuel', fold(r['name']))
         if own and mine: mine = [r for r, k in zip(mine, own(np.array([r['lat'] for r in mine]), np.array([r['lon'] for r in mine]))) if k]
         apart = defaultdict(list); once = []
         for r in mine:
@@ -315,28 +319,28 @@ def place(folder, box, own, rows, gone, have, judge, doors_of, first, fold, say=
                     for x in cell: spread(x)
         def rivals(r):
             """Zincirin bu şubesi olabilecek yerler: (uzaklık, sıra)."""
-            la, lo, kind, c, p = r['lat'], r['lon'], r['kind'], core(r['name']), plain(r['name']); words = p.split(); plug = kind == 'fuel' and bool(CHARGER.search(p))
+            la, lo, kind, c, p = r['lat'], r['lon'], r['kind'], core(r['name']), plain(r['name']); words = p.split()
             for d, x in near(la, lo, 500 if FAMILY.get(kind) == 'buy' and kind != 'fuel' else 300, names=c | set(words[:1])):  # büyük mağazanın adresi yoldadır, kendisi otoparkın dibinde
-                if kind == x[1] == 'fuel' and plug != bool(CHARGER.search(x[5])): continue
+                if (kind == 'charge') != (x[1] == 'charge'): continue
                 if f' {p} ' in x[5] or ((c <= x[4] or x[4] <= c) and (FAMILY.get(x[1]) == FAMILY.get(kind) or d < 60)): yield d, x[0]
         # Haritadaki bir yer, zincirin iki şubesinin birden karşılığı olamaz: yan yana sokaklarda iki Starbucks olabilir.
-        pairs = sorted((d, k, i) for k, r in enumerate(mine) if r['name'] in chains and r['kind'] != 'bank' and not source.endswith('charge') for d, i in rivals(r)); found = set()
+        pairs = sorted((d, k, i) for k, r in enumerate(mine) if r['name'] in chains and r['kind'] not in ('bank', 'charge') for d, i in rivals(r)); found = set()
         for d, k, i in pairs:
             if k not in found and i not in taken: found.add(k); taken.add(i)
         crowded = {k for _, k, _ in pairs} - found
         for k, r in enumerate(mine):
             name, kind, la, lo = r['name'], r['kind'], r['lat'], r['lon']; family, c, tight, chain = FAMILY.get(kind), core(name), ''.join(split(name)), name in chains
-            if source.endswith('charge') or (kind == 'fuel' and PLUGWORD.search(name)):
-                net = NETS.search(plain(name)); there = [x for _, x in near(la, lo, 60, 'fuel') if CHARGER.search(x[5])]
-                hit = any(not net or not (m := NETS.search(x[5])) or m[0] == net[0] for x in there) or (net and any(net[0] in x[5] for _, x in near(la, lo, 200, 'fuel')))
+            if kind == 'charge':
+                net = NETS.search(plain(name)); there = [x for _, x in near(la, lo, 60, 'charge')]
+                hit = any(not net or not (m := NETS.search(x[5])) or m[0] == net[0] for x in there) or (net and any(net[0] in x[5] for _, x in near(la, lo, 200, 'charge')))
             elif kind == 'bank':
                 there = [(d, x) for d, x in near(la, lo, 350, 'bank') if ' atm ' not in x[5]]; hit = any(d < 90 or c <= x[4] or x[4] <= c for d, x in there)
                 for d, x in there:  # birleşen bankanın şubesi hâlâ eski adıyla yazıyor
                     if d < 90 and x[0] < len(rows) and x[0] not in renamed and former.get(plain(rows[x[0]][1])) == name: renamed[x[0]] = name; count['adı yenilenen'] += 1
             # Haritadaki şubeyi listenin başka satırı aldıysa bu ikinci bir şubedir; ama dibindeyse aynı yer iki kez yazılmıştır (Mercedes-Benz ile Mercedes-Benz Vans).
-            elif k in found or k in crowded: hit = k in found or any(c <= x[4] or x[4] <= c or (kind == x[1] == 'fuel' and not CHARGER.search(x[5])) or same(name, c, tight, family, False, d, x) for d, x in near(la, lo, 25 if kind == 'post' else 60))
+            elif k in found or k in crowded: hit = k in found or any(c <= x[4] or x[4] <= c or kind == x[1] == 'fuel' or same(name, c, tight, family, False, d, x) for d, x in near(la, lo, 25 if kind == 'post' else 60))
             else:
-                hit = have.find(name, kind, la, lo, r.get('town', ''), True) or any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 200 if family == 'learn' else 60)) or (chain and any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 300, names=c))) or (kind == 'fuel' and any(not CHARGER.search(x[5]) for _, x in near(la, lo, 50, 'fuel')))
+                hit = have.find(name, kind, la, lo, r.get('town', ''), True) or any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 200 if family == 'learn' else 60)) or (chain and any(same(name, c, tight, family, chain, d, x) for d, x in near(la, lo, 300, names=c))) or (kind == 'fuel' and bool(near(la, lo, 50, 'fuel')))
             # Zincir olmayan bir dükkânın adaşı bir kilometre içindeyse aynı dükkândır: iki kaynaktan birinin konumu kabadır ya da dükkân taşınmıştır.
             if not hit and not chain and kind not in ('fuel', 'bank', 'post') and 0 < len(twins := alone.get((c, family), ())) < 4: hit = min(metres(la, lo, *p) for p in twins) < 1000
             if hit: count['zaten var'] += 1; continue
@@ -368,7 +372,7 @@ def nl_charge(folder):
     for f in json.loads(gzip.decompress(get('https://opendata.ndw.nu/charging_point_locations.geojson.gz')))['features']:
         q = f['properties']; x = f['geometry']['coordinates']; p = spot(x[1], x[0]); name = sign(next((q[k] for k in ('operatorName', 'operator_name', 'operator', 'cpo', 'ownerName', 'owner_name', 'subOperatorName') if isinstance(q.get(k), str) and q[k].strip()), ''))
         if p and len(name) > 1: points.append((name if PLUGWORD.search(name) else f'{name} Laadpaal', *p, q.get('address') or '', q.get('city') or ''))
-    print(len(points), 'nokta'); write(folder, 'nl-charge', [dict(name=n, kind='fuel', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
+    print(len(points), 'nokta'); write(folder, 'nl-charge', [dict(name=n, kind='charge', lat=la, lon=lo, address=a, town=t) for n, la, lo, a, t, _ in sites(points)])
 
 
 # ---------------------------------------------------------------- zincirlerin kendi listeleri
@@ -437,6 +441,42 @@ def atp(folder):
                 if key not in seen: seen.add(key); rows.append(r)
             os.remove(part)
         write(folder, f'{land}-atp', rows)
+
+
+# ---------------------------------------------------------------- şarj istasyonları, bütün ülkeler
+HOUSING = re.compile(r'\b(site|sitesi|siteleri|konut(lar)?i?|toki|residen[cz]e|residans|rezidans|apart\w*|apt|evleri|villalari|as oy|asunto oy|asoy|taloyhtio|brf|bostadsratt\w*|condomini\w*|comunidad de propietarios)\b')  # kapısı yalnız oturanlara açık olabilir
+CODES = re.compile(r'\s*\bAsset No\.?\s*\w*|\b[A-Z]{2,4}-\d{4,6}(/\d+)*\b')
+CURRENT = re.compile(r'(?i)[\s,|–—-]*\b((ac|dc|hpc)\b[\s\d.,x]*(kw)?|\d+([.,]\d+)?\s*kw)\s*$|\s*[#(\[]\s*\d*\s*[)\]]?\s*$')
+def ocm_charge(folder):
+    """Kendi kütüğü olmayan ülkeler. Yalnız açık lisanslı katkılar alınır; kaldırılmış, tasarlanan ve herkese açık olmayan istasyonlar girmez, yıllardır doğrulanmayanlar az emin sayılır."""
+    import tarfile; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from overture import tidy; from plug import CYCLE
+    raw, about = defaultdict(list), {}
+    with tarfile.open(fileobj=io.BytesIO(get('https://codeload.github.com/openchargemap/ocm-export/tar.gz/refs/heads/main')), mode='r:gz') as t:
+        for m in t:
+            part = m.name.split('/')
+            if not m.isfile() or not m.name.endswith('.json') or part[1] != 'data': continue
+            if part[-1] == 'referencedata.json': about = json.load(t.extractfile(m)); continue
+            if part[2].lower() in LANDS - {'us', 'ca', 'de', 'fr', 'nl'}:
+                try: raw[part[2].lower()].append(json.load(t.extractfile(m)))
+                except ValueError: pass
+    free = {p['ID'] for p in about['DataProviders'] if (p.get('IsOpenDataLicensed') or re.fullmatch(r'CC.?(0|BY)', p.get('License') or '')) and not re.search(r'non.?commercial|by-nc', p.get('License') or '', re.I)}
+    runs = {o['ID']: re.sub(r'\s*\([^)]*\)\s*$', '', o['Title'] or '').strip() for o in about['Operators']}; homes = {o['ID'] for o in about['Operators'] if 'Private Residence' in (o['Title'] or '')}
+    for land, items in sorted(raw.items()):
+        points, drop = [], Counter()
+        for r in items:
+            a = r.get('AddressInfo') or {}; p = spot(a.get('Latitude'), a.get('Longitude')); state = r.get('StatusTypeID') or 0; seen = (r.get('DateLastVerified') or r.get('DateLastStatusUpdate') or r.get('DateCreated') or '')[:4]
+            why = 'lisans' if r.get('DataProviderID') not in free else 'yeri yok' if not p else 'çalışmıyor' if state not in (0, 10, 20, 30, 50, 75) else 'herkese açık değil' if r.get('UsageTypeID') in (2, 3, 6) or r.get('OperatorID') in homes else 'eski' if seen < '2018' else None
+            if why: drop[why] += 1; continue
+            net = runs.get(r.get('OperatorID'), ''); name = re.sub(r'\s+', ' ', a.get('Title') or '').strip(' ,;|-–"\''); line = re.sub(r'\s+', ' ', a.get('AddressLine1') or '').strip(' ,'); town = (a.get('Town') or '').strip()
+            for _ in range(2): name = CURRENT.sub('', CODES.sub('', name)).strip(' ,;|-–')
+            # Baştan sona büyük harfle yazılmış parçalar okunur yazıma çevrilir; işletmecinin adı kendi yazılışıyla kalır.
+            name = ' - '.join(net if net and fold(p) == fold(net) else tidy(p, land == 'tr') if sum(c.isupper() for c in p) > 4 and p == p.upper() else p for p in re.split(r'\s+[-–|]+\s+', name) if p); name = re.sub(r'^(\w+) \1\b', r'\1', name)
+            if not name or fold(name) in (fold(line), fold(town)) or re.match(r'\d+[ ,]', name) or name.startswith(('http', 'www')): name = net or name
+            if net and net.lower() not in name.lower() and not ((f := fold(net).split()) and (f[0] in fold(name).split() or ''.join(f) in fold(name).replace(' ', ''))): name = f'{net} {name}'
+            name = name[:80].strip()
+            if not name or len(name) < 2 or CYCLE.search(fold(name)): drop['adı yok'] += 1; continue
+            points.append((name, *p, line[:90], (town[:40], seen < '2022' or state in (0, 30) and r.get('DataProviderID') == 18 or bool(HOUSING.search(fold(name))))))
+        print(land, len(items), dict(drop)); write(folder, f'{land}-ocm-charge', [dict(name=n, kind='charge', lat=la, lon=lo, address=a, town=t[0], doubt=1 if t[1] else None) for n, la, lo, a, t, _ in sites(points)])
 
 
 # ---------------------------------------------------------------- işyeri kütükleri
@@ -566,7 +606,7 @@ def us_chicago(folder):
     write(folder, 'us-chicago', [r for r in rows if crowd[r['lat'], r['lon']] <= 15])
 
 
-SOURCES = {'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
+SOURCES = {'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'ocm-charge': ocm_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
 if __name__ == '__main__':
     if sys.argv[1] == 'list': print(json.dumps(list(SOURCES)))
     else: SOURCES[sys.argv[1]](sys.argv[2])

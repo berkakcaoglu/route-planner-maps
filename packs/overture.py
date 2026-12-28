@@ -12,7 +12,7 @@ import math, os, re, sys, unicodedata
 from collections import Counter, defaultdict
 import numpy as np, shapely
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import foursquare
+import foursquare, plug
 
 RELEASE = '2026-12-16.0'
 # Güven, yerin hâlâ var olma olasılığıdır; konumun doğruluğuyla ilgisi yok (OSM'deki aynı yerle karşılaştırıldı: 0,3 diliminin iğnesi 0,8 dilimininki kadar doğru).
@@ -25,7 +25,7 @@ KINDS = {k: kind for kind, names in {
     'coffee': 'cafe coffee_shop non_alcoholic_beverage_venue smoothie_juice_bar',
     'food': 'restaurant casual_eatery fast_food_restaurant bar food_court food_truck_stand lounge brewery alcoholic_beverage_venue food_and_drink winery distillery',
     'groceries': 'food_and_beverage_store convenience_store superstore warehouse_club_store farmers_market market',
-    'fuel': 'gas_station fueling_station ev_charging_station',
+    'fuel': 'gas_station fueling_station', 'charge': 'ev_charging_station',
     'pharmacy': 'pharmacy_and_drug_store',
     'health': 'hospital dental_clinic outpatient_care_facility behavioral_or_mental_health_clinic diagnostics_imaging_or_lab_service health_care physical_medicine_and_rehabilitation medical_service specialized_health_care surgery emergency_department '
               'vision_or_eye_care_clinic complementary_and_alternative_medicine reproductive_perinatal_and_womens_care primary_care_or_general_clinic emergency_or_urgent_care_facility specialized_medical_facility pediatric_clinic urgent_care_clinic specialty_hospital',
@@ -170,14 +170,17 @@ class Known:
         words = re.findall(r'[^\W_]+', self.fold(name)); place = set(re.findall(r'[^\W_]+', self.fold(town))); core = frozenset(w for w in words if w not in FILLER and w not in place)
         return ''.join(words), core or frozenset(words)
 
+    @staticmethod
+    def away(kind): return 1000000 * (kind == 'charge')  # marketin otoparkındaki "Lidl" şarj istasyonu marketin kendisi değildir: ayrı ızgarada durur
+
     def add(self, name, kind, la, lo, town='', ref=None, fame=0):
-        tight, core = self.shape(name, town); at, me = (int(la * 400), int(lo * 300)), (core, kind, la, lo, ref, self.trade(name, kind), tight, self.said(name, kind))
+        tight, core = self.shape(name, town); at, me = (int(la * 400) + self.away(kind), int(lo * 300)), (core, kind, la, lo, ref, self.trade(name, kind), tight, self.said(name, kind))
         if kind == 'town' and fame > 5: self.cities.add(tight)
         for key in {tight, ''.join(sorted(core))}: self.same[at, key].append(me)
         for w in core: self.word[at, w].append(me)
         if core: self.first[at, min(core)].append(me)
         if MOSQUE & set(re.findall(r'[^\W_]+', self.fold(name))): self.holy[at].append(me)
-        if ref is not None and ref >= 0:  # haritadaki yer: herkesin bildiği yer ülkede, kurum ise kentinde o adla tektir
+        if ref is not None and ref >= 0 and kind != 'charge':  # haritadaki yer: herkesin bildiği yer ülkede, kurum ise kentinde o adla tektir
             if fame > 1 and len(tight) > 6: self.famous[tight].append((me, 120000))
             elif kind in INSTITUTION and len(tight) > 11: self.famous[tight].append((me, 15000))
 
@@ -187,7 +190,7 @@ class Known:
 
     def find(self, name, kind, la, lo, town='', loose=False, free=None):
         """Aynı yerin satırı ya da None. `loose`: türü ve iğnesi kabaca verilmiş kaynak; aynı ad 250 metre içinde aynı yer sayılır. `free`: verilirse aynı adlılardan önce onun kabul ettiklerinin en yakını (başka şubenin karşılığı olmuş yer atlanır)."""
-        tight, core = self.shape(name, town); a, b, k = int(la * 400), int(lo * 300), math.cos(math.radians(la)); keys, trade = {tight, ''.join(sorted(core))}, self.trade(name, kind)
+        tight, core = self.shape(name, town); a, b, k = int(la * 400) + self.away(kind), int(lo * 300), math.cos(math.radians(la)); keys, trade = {tight, ''.join(sorted(core))}, self.trade(name, kind)
         around = [(i, j) for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1)]
         near = lambda e, reach: math.hypot(e[2] - la, (e[3] - lo) * k) * 111195 < reach
         said, more = self.said(name, kind), {w for w in re.findall(r'[^\W_]+', self.fold(name)) if w not in SETTLED and w not in self.cities} - set(re.findall(r'[^\W_]+', self.fold(town)))
@@ -221,7 +224,7 @@ class Known:
             around_me = [(math.hypot(e[2] - la, (e[3] - lo) * k) * 111195, n, e) for n, at in enumerate(around) for e in self.holy.get(at, ())]
             if around_me and min(around_me, key=lambda x: x[:2])[0] < 60: return min(around_me, key=lambda x: x[:2])[2]
         # Aynı adlı uzak iğnesi başka bir yer değildir: 20 km ötedeki "Galata Kulesi", kentin öbür ucundaki "Sinop Devlet Hastanesi".
-        for e, reach in self.famous.get(tight, ()):
+        for e, reach in self.famous.get(tight, ()) if kind != 'charge' else ():
             if near(e, reach) and (e[1] == kind or kind in ('place', 'sight', 'transit', 'park', 'office') or len(tight) > 11): return e
         return None
 
@@ -349,6 +352,7 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
         if atm and 'atm' not in fold(name): name += ' ATM'
         # Bankamatik, içinde durduğu yerin türüyle yazılmış olabilir: istasyondaki "Akbank ATM" yakıt arayana çıkmasın.
         if kind != 'bank' and re.search(r'\batm$|\bbankamatik\b', fold(name)): kind = 'bank'
+        kind = plug.kind(kind, fold(name))
         ready.append((kind, name, address, la, lo, sure, town or '', crowd((round(la, 5), round(lo, 5))), country, loose))
     say('hazır', len(ready))
     first = {'US', 'CA', 'GB', 'FR', 'IE', 'AU'}; groups = defaultdict(list)
