@@ -1,0 +1,39 @@
+name: 2b · collect official open lists
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: 'names of single lists (see packs/official.py); empty: all of them', default: '' }
+permissions: { contents: write }
+env: { GH_TOKEN: '${{ github.token }}', ONLY: '${{ inputs.only }}' }
+jobs:
+  names:
+    runs-on: ubuntu-latest
+    outputs: { jobs: '${{ steps.names.outputs.jobs }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - id: names
+        run: |
+          gh release view lists > /dev/null 2>&1 || gh release create lists --prerelease --title 'Official open lists' --notes 'Places from official open registers and from the store lists of chains, one file per country. Made by packs/official.py, read by packs/place.sh. Sources and licences are in the README.'
+          if [ -n "$ONLY" ]; then echo "jobs=$(jq -cn '$ARGS.positional' --args $ONLY)"; else echo "jobs=$(python3 -I packs/official.py list)"; fi >> "$GITHUB_OUTPUT"
+  list:
+    needs: names
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 6, matrix: { name: '${{ fromJson(needs.names.outputs.jobs) }}' } }
+    env: { NAME: '${{ matrix.name }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.14' }
+      - run: pip install -q -r requirements.txt
+      - run: |
+          source packs/hub.sh; python3 -I packs/official.py "$NAME" out; ls -la out
+          for f in out/*.jsonl.gz; do put lists "$f"; done
+  # place.sh hangi listelerin olduğunu buradan okur.
+  names-file:
+    needs: list
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: source packs/hub.sh; gh release view lists --json assets --jq '.assets[].name' | grep '\.jsonl\.gz$' | sort > lists.txt; cat lists.txt; put lists lists.txt

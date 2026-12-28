@@ -4,6 +4,7 @@
     python3 -I regions.py jobs <regions.json> <en çok MB> [bölge …]     bölgeleri işlere dağıtır: ["a b c", "d", …]
     python3 -I regions.py url <regions.json> <bölge>                    ham verinin adresi, tarihsiz
     python3 -I regions.py country <regions.json> <bölge>                iki harfli ülke kodu
+    python3 -I regions.py lands <regions.json> <bölge>                  ülkesi ve dosyasında yerleri geçebilecek küçük komşuları
     python3 -I regions.py ids <regions.json> <america|europe>
     python3 -I regions.py areas <index-v1.json> <regions.json> <ülke sınırları.parquet> <areas.json.gz>     her bölgenin kendi alanı (bkz. own)
 
@@ -114,6 +115,7 @@ def main():
     if what != 'make':
         found = json.load(open(path)); every = {r['id']: r for rows in found.values() for r in rows}
         if what in ('url', 'country'): return print(every[rest[0]][what])
+        if what == 'lands': c = every[rest[0]]['country']; return print(' '.join(dict.fromkeys([c, *ALLIES.get(c, '').lower().split()])))
         if what == 'ids': return print(' '.join(r['id'] for r in found[rest[0]]))
         return print(json.dumps(jobs([every[i] for i in rest[1:]] if len(rest) > 1 else list(every.values()), float(rest[0]))))
     found = regions(json.load(open(path))); sizes = json.load(open(rest[1])) if len(rest) > 1 else {}

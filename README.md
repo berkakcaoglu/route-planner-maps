@@ -17,7 +17,20 @@ The files are attached to the [releases](../../releases). An app reads `world.js
 
 The road tiles are built with [Valhalla](https://github.com/valhalla/valhalla). The data files in the releases are databases derived from OpenStreetMap and are available under the ODbL 1.0.
 
-Branches of shops and banks in Türkiye come from [All the Places](https://www.alltheplaces.xyz) (CC0 1.0).
+Branches of shops, banks, hotels and other chains in all countries come from [All the Places](https://www.alltheplaces.xyz) (CC0 1.0), which reads the store lists on the chains' own sites.
+
+Places that none of the sources above has yet are added from official open registers (`packs/official.py`, release `lists`):
+
+| Country | Register | Licence |
+| --- | --- | --- |
+| United Kingdom | [Food Hygiene Rating Scheme](https://ratings.food.gov.uk/open-data) of the Food Standards Agency, [care directory](https://www.cqc.org.uk/about-us/transparency/using-cqc-data) of the Care Quality Commission. Contains public sector information licensed under the Open Government Licence v3.0. | [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
+| France | [Sirene](https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/) and its [geolocation](https://www.data.gouv.fr/datasets/geolocalisation-des-etablissements-du-repertoire-sirene-pour-les-etudes-statistiques/) by INSEE, [charging points](https://www.data.gouv.fr/datasets/fichier-consolide-des-bornes-de-recharge-pour-vehicules-electriques/) by data.gouv.fr | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) |
+| Germany | Ladesäulenregister, [Bundesnetzagentur.de](https://www.bundesnetzagentur.de/ladeinfrastruktur) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Norway | [Enhetsregisteret](https://data.brreg.no/enhetsregisteret/) by Brønnøysundregistrene, addresses © [Kartverket](https://www.kartverket.no) | [NLOD 2.0](https://data.norge.no/nlod/en/2.0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Netherlands | [Charging points](https://opendata.ndw.nu) by NDW | CC0 1.0 |
+| United States, Canada | [FDIC](https://banks.data.fdic.gov) bank branches, [USDA](https://www.fns.usda.gov/snap/retailer-locator) SNAP retailers, [AFDC](https://afdc.energy.gov) charging stations, food service inspections of [New York State](https://health.data.ny.gov) and [New York City](https://opendata.cityofnewyork.us) | public domain and open data |
+
+Names were tidied, doubles merged, private persons left out and addresses placed on the map.
 
 Driving speeds are not the posted limits but typical speeds per country, surroundings and road class, combined with the posted limit and the surface of each road (`packs/speeds.py`). The averages come from [OpenStreetMapSpeeds](https://github.com/OpenStreetMapSpeeds/schema) (MIT License, Copyright (c) 2021 OpenStreetMapSpeeds).
 
@@ -27,7 +40,7 @@ Other lists in the same folder hold only names, kinds and addresses that the ins
 
 ## How the files are made
 
-Four GitHub Actions workflows, run in this order with the same Geofabrik day:
+GitHub Actions workflows, run in this order with the same Geofabrik day (`lists` collects the official registers and store lists, `links` connects long ferries between road blocks; `join` calls it when needed):
 
 1. `cut` keeps only the roads of each region (release `cut-<day>`)
 2. `roads` builds the routing tiles in blocks of 4 degrees

@@ -325,7 +325,7 @@ def tight(names):
 UPPER = {'fr': '6', 'it': '6', 'es': '6', 'gb': '6', 'ie': '6', 'be': '6', 'fi': '6', 'cz': '6', 'hu': '6', 'hr': '6', 'pt': '6', 'gr': '5', 'rs': '6', 'lt': '4', 'lv': '5', 'ee': '6'}
 
 
-def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None, region=None):
+def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None, region=None, registers=None):
     """only: (batı, güney, doğu, kuzey) ya da bölgenin kendi alanı (regions.Area)."""
     turkish, mark, own_area = country == 'tr', '<' if country in FIRST else '', only if callable(only) else None; region = region or country; start = time.time(); say = lambda *a: print(f'[{time.time() - start:5.0f} sn]', *a, flush=True)
     places, streets, houses, areas, cities, roads, named, terminals, parks, malls = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
@@ -404,6 +404,19 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             if level == 0 and re.match(r'\d', number): spots[street_name, number].append((la, lo))
             told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, mall(name) if kind == 'shop' else ''))
         for ref, name, street_name, number in merged: also_called(ref if ref >= 0 else first - 1 - ref, [fold(name).strip().replace('|', ' ')], street_name, number)
+
+        if registers and os.path.isdir(registers):
+            # Devletlerin ülke çapındaki listeleri en son gelir: yalnız hâlâ eksik olanları ekler, birleşmiş bankaların adını yeniler.
+            import official
+            def doors_of(keys):
+                found = defaultdict(list)
+                for (street_id, number), spot in doors.items():
+                    if (key := (street_of(street_id), number.upper())) in keys: found[key].append(spot)
+                for key in keys & spots.keys(): found[key] += spots[key]
+                return found
+            new, renamed = official.place(registers, box, own_area, rows, gone, have, overture.Doors(named, spoken, types), doors_of, country in FIRST, fold, say)
+            for i, name in renamed.items(): old = rows[i]; rows[i] = (old[0], name, *old[2:7], '|'.join(dict.fromkeys(filter(None, [fold(old[1]), *old[7].split('|')]))))
+            for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(also)))
 
         # OSM'de olmayan kapı numaraları, o adresteki işletmelerden öğrenilir. Aynı numara iki ayrı yerdeyse hangisinin doğru olduğu bilinmez, alınmaz.
         learnt = 0
@@ -493,7 +506,7 @@ def main():
                 sys.exit(any(done))
             only = Area(path, region); region = region.replace('@', '.').replace(',', '_')
         else: only = tuple(map(float, sys.argv[4].split(',')))
-    print(country, write_places(pbf, out, country, extra, more, only, beside + '.lists', region), flush=True)
+    print(country, write_places(pbf, out, country, extra, more, only, beside + '.lists', region, beside + '.official'), flush=True)
 
 
 if __name__ == '__main__': main()
