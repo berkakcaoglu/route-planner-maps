@@ -11,7 +11,7 @@ for id in "$@"; do
   python3 -I packs/overture.py raw.overture.parquet "$area"; python3 -I packs/foursquare.py raw.foursquare.parquet "$country" "$area"
   if [ -d "lists/$country" ]; then mkdir raw.lists; cp "lists/$country"/*.jsonl raw.lists/ 2>/dev/null || true; python3 -I packs/listed.py raw.lists "$country"; fi
   # Devletlerin ve zincirlerin ülke çapındaki listeleri (bkz. official.py, lists.yml); komşu küçük ülkelerinki de gerekebilir (Monako, Cebelitarık).
-  lands=$(python3 -I packs/regions.py lands regions.json "$id"); mkdir raw.official; curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors "$HUB/lists/lists.txt" | grep -E "^(${lands// /|})-" | take lists raw.official
+  lands=$(python3 -I packs/regions.py lands regions.json "$id"); mkdir raw.official; curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors "$HUB/lists/lists.txt" | { grep -E "^(${lands// /|})-" || true; } | take lists raw.official
   /usr/bin/time -f '%M KB bellek, %E' python3 -I packs/places.py "$country" raw.osm.pbf out "$area"; rm -f raw.osm.pbf
   python3 -I packs/world.py part site "$id" out; mv "site/$id.json" "site/p-$id.json"; python3 -I packs/world.py known "site/known-$id.json" out
   # Dizin parçası en son yüklenir: o varsa bölge tamamdır.
