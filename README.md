@@ -30,7 +30,8 @@ Places that none of the sources above has yet are added from official open regis
 | Germany | Ladesäulenregister, [Bundesnetzagentur.de](https://www.bundesnetzagentur.de/ladeinfrastruktur) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Norway | [Enhetsregisteret](https://data.brreg.no/enhetsregisteret/) by Brønnøysundregistrene, addresses © [Kartverket](https://www.kartverket.no) | [NLOD 2.0](https://data.norge.no/nlod/en/2.0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Netherlands | [Charging points](https://opendata.ndw.nu) by NDW | CC0 1.0 |
-| United States, Canada | [FDIC](https://banks.data.fdic.gov) bank branches, [USDA](https://www.fns.usda.gov/snap/retailer-locator) SNAP retailers, [AFDC](https://afdc.energy.gov) charging stations, food service inspections of [New York State](https://health.data.ny.gov) and [New York City](https://opendata.cityofnewyork.us) | public domain and open data |
+| United States, Canada | [FDIC](https://banks.data.fdic.gov) bank branches, [USDA](https://www.fns.usda.gov/snap/retailer-locator) SNAP retailers, [AFDC](https://afdc.energy.gov) charging stations, food service inspections of [New York State](https://health.data.ny.gov) and [New York City](https://opendata.cityofnewyork.us), business licences of the [City of Chicago](https://data.cityofchicago.org) | public domain and open data |
+| Spain | [Census of premises](https://datos.madrid.es/dataset/200085-0-censo-locales) by Ayuntamiento de Madrid | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Names were tidied, doubles merged, private persons left out and addresses placed on the map.
 

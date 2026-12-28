@@ -12,6 +12,8 @@ fr-charge    Fransa: şarj noktalarının birleşik kütüğü (data.gouv.fr IRV
 fr-sirene    Fransa: tabelası olan işyerleri (INSEE Sirene ve yer verisi, Licence Ouverte 2.0)
 no-register  Norveç: çalışanı olan işyerleri (Brønnøysundregistrene, NLOD 2.0), yerleri resmî adres verisinden (Kartverket, CC BY 4.0)
 gb-care      İngiltere: hastane, muayenehane, bakımevi (Care Quality Commission, OGL v3.0)
+es-madrid    Madrid: açık dükkânların günlük sayımı (Ayuntamiento de Madrid, CC BY 4.0)
+us-chicago   Chicago: geçerli işyeri ruhsatları (City of Chicago Data Portal)
 us-food      New York eyaleti ve kenti: denetlenen lokantalar (health.data.ny.gov, NYC Open Data)
 nl-charge    Hollanda: herkese açık şarj noktaları (NDW, CC0)
 atp          bütün ülkeler: altı bin zincirin kendi sitelerindeki şube listeleri (AllThePlaces, CC0); her ülke için bir dosya
@@ -500,7 +502,46 @@ def us_food(folder):
     write(folder, 'us-food', rows)
 
 
-SOURCES = {'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
+def utm(x, y, zone):
+    """ETRS89/WGS84 UTM (kuzey) → enlem, boylam."""
+    a, f, k0 = 6378137.0, 1 / 298.257223563, .9996; e2 = f * (2 - f); ep = e2 / (1 - e2); e1 = (1 - math.sqrt(1 - e2)) / (1 + math.sqrt(1 - e2)); m = y / k0; mu = m / (a * (1 - e2 / 4 - 3 * e2 ** 2 / 64 - 5 * e2 ** 3 / 256))
+    p = mu + (3 * e1 / 2 - 27 * e1 ** 3 / 32) * math.sin(2 * mu) + (21 * e1 ** 2 / 16 - 55 * e1 ** 4 / 32) * math.sin(4 * mu) + (151 * e1 ** 3 / 96) * math.sin(6 * mu); s, c, t = math.sin(p), math.cos(p), math.tan(p)
+    n = a / math.sqrt(1 - e2 * s * s); r = a * (1 - e2) / (1 - e2 * s * s) ** 1.5; q = ep * c * c; d = (x - 500000) / (n * k0)
+    la = p - n * t / r * (d * d / 2 - (5 + 3 * t * t + 10 * q - 4 * q * q - 9 * ep) * d ** 4 / 24 + (61 + 90 * t * t + 298 * q + 45 * t ** 4 - 252 * ep - 3 * q * q) * d ** 6 / 720)
+    lo = (d - (1 + 2 * t * t + q) * d ** 3 / 6 + (5 - 2 * q + 28 * t * t - 3 * q * q + 8 * ep + 24 * t ** 4) * d ** 5 / 120) / c; return math.degrees(la), zone * 6 - 183 + math.degrees(lo)
+
+
+# İspanya'nın etkinlik kodları Fransa'nınkiyle aynı temelden gelir (NACE), noktasız yazılır: 561001.
+SPANISH = by_code({'food': '5610 5630', 'groceries': '4711 4721 4722 4723 4724 4725 4729 1071', 'fuel': '4730', 'pharmacy': '4773', 'hardware': '4752', 'garden': '4776', 'library': '4761 9101 9105', 'hotel': '551', 'place': '5914 9004 9001 9321 9002', 'health': '861 862 869 750 87', 'laundry': '9601', 'bank': '6419', 'post': '531', 'sport': '9311 9313', 'sight': '9102 9103', 'school': '85 8891',
+                   'shop': '4719 4726 4741 4742 4743 4751 4753 4754 4759 4762 4763 4764 4765 4771 4772 4774 4775 4777 4778 4779 9602 9604 4511 4519 452 4532 454 95 9609', 'office': '84 65 6622 6831 69 7120 771 791'})
+def es_madrid(folder):
+    base = 'https://datos.madrid.es'; found = json.loads(get(f'{base}/api/3/action/package_show?id=200085-0-censo-locales'))['result']['resources']; url = next(r['url'] for r in found if r['name'].startswith('200085-5-')); rows, seen = [], set()
+    for r in csv.DictReader(io.TextIOWrapper(io.BytesIO(get(url if url.startswith('http') else base + url)), encoding='utf-8-sig'), delimiter=';'):
+        name, kind = sign(re.split(r'\s*/\s*(?=antes|ant\.|pto|puesto|local|\d)|\s*\(antes', r['rotulo'] or '', flags=re.I)[0]), SPANISH((r['id_epigrafe'] or '').strip()); key = r['id_local'], kind
+        if r['desc_situacion_local'].strip() != 'Abierto' or not kind or key in seen or len(name) < 2 or re.search(r'^s/?r\b|^s/?n\b|sin (r[oó]tulo|nombre|actividad|identificar)|desconocid|no consta|en obras|vivienda|apartamento tur|comunidad de prop|garaje|\bpuesto \d', name, re.I): continue
+        x, y = (float(r[k] or 0) for k in ('coordenada_x_local', 'coordenada_y_local'))
+        if x < 1e5: x, y = (float(r[k] or 0) for k in ('coordenada_x_agrupacion', 'coordenada_y_agrupacion'))
+        if x < 1e5: continue
+        p = spot(*utm(x, y, 30)); seen.add(key); number = (r['num_edificio'] or '').lstrip('0'); street = title(' '.join(((r['clase_vial_edificio'] or '').strip() + ' ' + (r['desc_vial_edificio'] or '').strip()).split()))
+        rows.append(dict(name=name, kind='coffee' if kind == 'food' and re.search(r'cafeter[ií]a|\bcaf[eé]\b|coffee', f"{name} {r['desc_epigrafe']}", re.I) else kind, lat=p[0], lon=p[1], address=f'{street} {number}'.strip(), town='Madrid'))
+    write(folder, 'es-madrid', rows)
+
+
+def us_chicago(folder):
+    rows, seen, at = [], set(), 0; days = time.strftime('%Y-%m-%d')
+    kinds = [('fuel', r'filling station|gasoline'), ('food', r'dining on premise|consumption of liquor|tavern|restaurant|preparation of food'), ('pharmacy', r'pharmac'), ('groceries', r'perishable food|package goods|liquor|grocer|bakery'), ('school', r"children|day care|school"), ('health', r'hospital|medical|animal care|veterinar'), ('hotel', r'hotel'), ('laundry', r'laundr|dry clean'),
+             ('hardware', r'hardware|building material'), ('sport', r'fitness|gym|athletic'), ('place', r'theat|public place of amusement|bowling|cinema'), ('shop', r'retail sale|hair|nail|skin care|barber|motor vehicle repair|auto|secondhand|tobacco|jewel|furniture|clothing|repair')]
+    while part := json.loads(get(f'https://data.cityofchicago.org/resource/uupf-x98q.json?$select=account_number,site_number,doing_business_as_name,address,license_description,business_activity,license_status,expiration_date,latitude,longitude&$limit=20000&$offset={at}&$order=id')):
+        at += 20000
+        for r in part:
+            p, name, does = spot(r.get('latitude'), r.get('longitude')), sign(r.get('doing_business_as_name') or ''), f"{r.get('license_description', '')} {r.get('business_activity', '')}"; kind = next((k for k, w in kinds if re.search(w, does, re.I)), None); key = r.get('account_number'), r.get('site_number'), FAMILY.get(kind)
+            if not p or not kind or len(name) < 2 or key in seen or r.get('license_status') not in ('AAI', None) or (r.get('expiration_date') or days) < days or re.search(r'peddler|shared kitchen|pop-?up|caterer|wholesale|outdoor patio|mobile food|special event|raffle|valet|towing|vending|home occupation', does, re.I) or CANTEEN.search(name) or re.search(r'heating|cooling|hvac|remodel|construct|cleaning|manage?ment|consult|invest|enterprise|holding|contract|plumb|roofing|electric(al)? |logistic|solutions|services (llc|inc)', name, re.I): continue
+            seen.add(key); rows.append(dict(name=name, kind='coffee' if kind == 'food' and COFFEE.search(name) else kind, lat=p[0], lon=p[1], address=title(re.sub(r'\s+(?:\d+ ?FLOORS?|\d+(?:ST|ND|RD|TH)?(?: FL(?:OOR)?)?|BLDG.*|STE.*|UNIT.*|#.*)$', '', r.get('address') or '')), town='Chicago'))
+    crowd = Counter((r['lat'], r['lon']) for r in rows)  # havalimanının yüz dükkânının hepsi tek noktada yazılı
+    write(folder, 'us-chicago', [r for r in rows if crowd[r['lat'], r['lon']] <= 15])
+
+
+SOURCES = {'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
 if __name__ == '__main__':
     if sys.argv[1] == 'list': print(json.dumps(list(SOURCES)))
     else: SOURCES[sys.argv[1]](sys.argv[2])
