@@ -1,0 +1,590 @@
+{"name": "DenizBank ATM", "kind": "bank", "lat": 41.14966, "lon": 27.834215, "address": "Alipaşa Mahallesi Cumhuriyet Bulvarı No:8/A Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "DenizBank ATM", "kind": "bank", "lat": 41.154602, "lon": 27.848598, "address": "Esentepe Mah. Adnan Doğu Cad. No:26/28 Çorlu/Tekirdağ (Ada:2712 Pafta:47 Parsel:1)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "DenizBank ATM", "kind": "bank", "lat": 41.15933, "lon": 27.803837, "address": "Muhittin Mah. Salih Omurtak Cad. No:57/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "DenizBank ATM", "kind": "bank", "lat": 41.154896, "lon": 27.818401, "address": "Omurtak Cad. Sayid Köymen Apt. No:73 D:1 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "DenizBank ATM", "kind": "bank", "lat": 41.156433, "lon": 27.799326, "address": "Reşadiye Mahallesi, Atatürk Bulvarı, No:97, Uyanık Apt, Çorlu / Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Anadolubank ATM", "kind": "bank", "lat": 41.15271, "lon": 27.83191, "address": "Kazimiye Mah. Omurtak Cad No:26", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Albaraka Türk ATM", "kind": "bank", "lat": 41.152893, "lon": 27.830688, "address": "Kazımiye Mh.Salih Omurtak Cd. No:34/C 59860", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kuveyt Türk ATM", "kind": "bank", "lat": 41.158554, "lon": 27.807306, "address": "Kazimiye Mah.Alipaşa Cad.No:2/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Katılım ATM", "kind": "bank", "lat": 41.152325, "lon": 27.833464, "address": "Kazımıye Mahallesı Salıh Omurtak Caddesı A Blok Apt. No:22-1/2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Vakıf Katılım ATM", "kind": "bank", "lat": 41.15227, "lon": 27.833345, "address": "Salih Omurtak Cad. A Blok Apt. No: 22/1B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Vakıf Katılım ATM", "kind": "bank", "lat": 41.135456, "lon": 27.861382, "address": "Yılmaz Alpaslan Cad. Ss Çorlu Gıda Top. Koop. No: 5/1Ao", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "PTT Matik", "kind": "bank", "lat": 41.161926, "lon": 27.80011, "address": "Ş. Sınan Mah. Omurtak Cad No: 147", "town": "Çorlu", "source": "ulasav.csb.gov.tr", "brand": "PTT"}
+{"name": "PTT Matik", "kind": "bank", "lat": 41.15531, "lon": 27.822004, "address": "Kazımiye Mahallesi, Aşık Veysel Sk. 33/A, 59860 Çorlu/Tekirdağ, Türkiye", "town": "Çorlu", "source": "ulasav.csb.gov.tr", "brand": "PTT"}
+{"name": "PTT Matik", "kind": "bank", "lat": 41.147545, "lon": 27.805101, "address": "Rumeli Mahallesi Çelimli Sokak No:5 Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr", "brand": "PTT"}
+{"name": "PTT Matik", "kind": "bank", "lat": 41.142105, "lon": 27.8326, "address": "Zafer Mahallesi, Cenap Şahabettin Sk. No:13, 59850 Çorlu/Tekirdağ, Türkiye", "town": "Çorlu", "source": "ulasav.csb.gov.tr", "brand": "PTT"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.152077, "lon": 27.831388, "address": "Alipaşa Mah Salih Omurtak Cad No:15 Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.162624, "lon": 27.799463, "address": "Cemaliye Mh. Saray Cd. No:12 Pk:59860 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.15886, "lon": 27.842546, "address": "Hürriyet Mah. (Tapuda Nusratiye) Erim Cad. No:4 Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.152103, "lon": 27.834644, "address": "Kazımiye Mh. Salih Omurtak Cd. No:14 Pk:59860 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.155357, "lon": 27.812775, "address": "Corlu Ulas Beldesı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.158302, "lon": 27.804548, "address": "Reşadiye Mah. Kurşun Cad. Ahmet Kurt Apt.No:2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.155655, "lon": 27.803234, "address": "Reşadiye Mh. Atatürk Blv. No:30 B Pk:59850 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.1601, "lon": 27.800533, "address": "Reşadiye Mh. Şehit Teğmen Yavuzer Cd.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.148457, "lon": 27.8367, "address": "Çorlu / Tekirdağ Zafer Mah. Ticaret Caddesi Çorlu Ticaret Odası", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ziraat Bankası ATM", "kind": "bank", "lat": 41.14238, "lon": 27.83958, "address": "Zafer Mah. Bülent Ecevit Cd. No:33 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.16236, "lon": 27.799753, "address": "Cemaliye Mahallesi Saray Caddesi No:6/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.15448, "lon": 27.845259, "address": "Esentepe Mah Adnan Doğu Cad No 18", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.152905, "lon": 27.830929, "address": "Kazımiye Mah. Omurtak Cad. No:32 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.158344, "lon": 27.80725, "address": "Kazımiye Mahallesi Filbahar Ali Paşa Caddesi No:2-D", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.158825, "lon": 27.805271, "address": "Alipaşa Mh Orıon A.V.M. Omurtak Cad.Derviş Kavşağı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.15952, "lon": 27.80105, "address": "Beledıye Bınası Karsısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.15675, "lon": 27.79856, "address": "Reşadiye Mah Şehit Teymen Yavuzer Cad No 42", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Halkbank ATM", "kind": "bank", "lat": 41.14803, "lon": 27.84178, "address": "Yeni Sanayi Sitesi 3. Ara Yol Sürat Oto Servis Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.150772, "lon": 27.834381, "address": "Omurtak Cad. No:9", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.15855, "lon": 27.841545, "address": "Erim Sok. No:2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.152283, "lon": 27.833496, "address": "Omurtak Cad. No:20/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.15554, "lon": 27.81343, "address": "Atatürk Bulvarı No:1/A-B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.12755, "lon": 27.91053, "address": "Tekirdağ Çorlu Havalimanı Tekirdağ İst.Yolu Üzeri", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.15912, "lon": 27.804077, "address": "Salih Omurtak Cad. No:103-105/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.152176, "lon": 27.779003, "address": "Ali Osman Çelebi Bulvarı No:79/1D", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "VakıfBank ATM", "kind": "bank", "lat": 41.14236, "lon": 27.833466, "address": "Bülent Ecevit Bulvarı Adliye Sarayı No:39/1/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "TEB ATM", "kind": "bank", "lat": 41.150696, "lon": 27.834473, "address": "Alipaşa Mahallesi Salıh Omurtak Cad.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "TEB ATM", "kind": "bank", "lat": 41.1524, "lon": 27.8329, "address": "Kazimiye Mah. Salih Omurtak Caddesi No :22 / B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "TEB ATM", "kind": "bank", "lat": 41.156536, "lon": 27.799015, "address": "Reşadıye Mah. Atatürk Blv No 97", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "TEB ATM", "kind": "bank", "lat": 41.161644, "lon": 27.80034, "address": "Cemaliye Mah. Saray Cad. No :2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.150696, "lon": 27.834473, "address": "Alı Pasa Mahallesı Salıh Omurtak Caddesı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.154346, "lon": 27.844961, "address": "Esentepe Mahallesı Adnan Dogu Caddesı No18", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.152283, "lon": 27.833923, "address": "Kazımıye Mahallesı Omurtak Caddesı Gurbuz Akın Apartmanı No243 4 5", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.154213, "lon": 27.824713, "address": "Kazımıye Mahallesı Salıh Omurtak Caddesı No54B1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.159702, "lon": 27.803135, "address": "Salıh Omurtak Caddesı Tulumenler Is Merkezı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.15523, "lon": 27.816444, "address": "Alı Pasa Mahallesı Salıh Omurtak Caddesı No 15", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.157433, "lon": 27.808718, "address": "Kazımıye Mahallesı Salıh Omurtak Caddesı No138", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.160522, "lon": 27.800903, "address": "Cumhurıyet Meydanı Velımese Corlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.156, "lon": 27.8027, "address": "Resadıye Mahallesı Ataturk Bulvarı No22", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.160183, "lon": 27.800667, "address": "Resadıye Mahallesı Sehıt Tegmen Yavuzer Caddesı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.154945, "lon": 27.798704, "address": "Resadıye Mahallesı Yunus Emra Caddesı No6", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.148586, "lon": 27.780186, "address": "Seyhsınan Mahallesı Ozgurler Caddesı No40 Kervancı Premıum Sıtesı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.15708, "lon": 27.798157, "address": "Seyhsınan Mahallesı Sehıt Er Seyhan Yılmaz Sokak No23", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.148605, "lon": 27.83649, "address": "Zafer Mahallesı Cumhurıyet Bulvarı No3 1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akbank ATM", "kind": "bank", "lat": 41.145065, "lon": 27.832548, "address": "Zafer Mahallesı Cumhurıyet Bulvarı No9 B-1 Armada Cıty 1.Etap", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şekerbank ATM", "kind": "bank", "lat": 41.157288, "lon": 27.80951, "address": "Kazımiye Mah.Omurtak Cd. 136/1-2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.150513, "lon": 27.83429, "address": "Alipaşa Mahallesi Omurtak Caddesi Derviş Kavşağı Çorlu Orion Alışveriş Merkezi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.152164, "lon": 27.831465, "address": "Alipaşa Mh.Salih Omurtak Cad.No:15", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15088, "lon": 27.832275, "address": "Muhittin Mah. Omurtak Cad. No:136", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.162533, "lon": 27.799707, "address": "Cemaliye Saray Cd. No:10", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.148483, "lon": 27.779978, "address": "Şeyhsinan Mah. Bülent Ecevit Bulvarı Çorlu Park Konutları /Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.157494, "lon": 27.838469, "address": "Çorlu Emlak Konutları 1. Kısım Esentepe Mh Adnan Doğu Cd Emlak Konutları 1 C Zambak Apt", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15448, "lon": 27.845093, "address": "Esentepe Mahallesi Adnan Doğu Caddesi Ergene Vadisi Sitesi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.14831, "lon": 27.849081, "address": "Esentepe Mh. Uygarlık Cd. No:14", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15788, "lon": 27.840546, "address": "Hürriyet Çamlıbel Cd. No:1601", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.154335, "lon": 27.824299, "address": "Kazımiye Salih Omurtak Cd. No:54", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15181, "lon": 27.83598, "address": "Omurtak Caddesi No: 9", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.1593, "lon": 27.804077, "address": "Kazımiye Mahallesi Omurtak Caddesi Kılıçoğlu Plaza B Blok No: 5", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.158695, "lon": 27.805645, "address": "Kemlalettin Mahallesi Salih Omurtak Caddesi No: 164 / A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.158386, "lon": 27.805347, "address": "Kemalettin, Salih Omurtak Cd. 162-168, 59860 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15126, "lon": 27.817596, "address": "Muhittin Mah. Çetin Emeç Bulvarı No:42/1 Çorlu /Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15249, "lon": 27.805107, "address": "Muhittin Mahallesi Şinasi Kurşun Caddesi No:67/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.151257, "lon": 27.80499, "address": "Muhittin Şinasi Kurşun Cd. No:79", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15552, "lon": 27.805628, "address": "Muhittin, Atatürk Blv. No:53/1, 59850 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.151276, "lon": 27.817356, "address": "Muhttin Mah. Çetin Emeç Bulvarı No:42/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.15501, "lon": 27.798708, "address": "Reşadiye Mah. Yunus Emre Cad. No:6 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.161087, "lon": 27.791977, "address": "5Q6R+Mh5 Çorlu, Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.16275, "lon": 27.79594, "address": "Cemaliye Mah. Salih Omurtak Cad. No:286 Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.157112, "lon": 27.798088, "address": "Şeyh Sinan Mahallesi Şehit Seyhan Yılmaz Sokak No:23/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.094845, "lon": 27.975695, "address": "Seymen Köyü Kınıklı Deresi Mevkii", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.004864, "lon": 27.699741, "address": "İstiklal Caddesi 3/4B, 59070, Karaevli, Süleymanpaşa/Tekirdağ, Türkiye", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.145306, "lon": 27.832996, "address": "Zafer Mah. Cumhuriyet Bulvarı No:9 Orlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Garanti BBVA ATM", "kind": "bank", "lat": 41.149162, "lon": 27.836662, "address": "Zafer Mah. Şehitler Cd No:6, 59860 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.150696, "lon": 27.83429, "address": "Ali Paşa Mah. Salih Omurtak Cad.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.147045, "lon": 27.850899, "address": "Esentepe Mah. İstanbul Cad. No:19/21 Bele Kışlası", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.15539, "lon": 27.840595, "address": "Esentepe Mahallesi Adnan Doğu Caddesi No:10D 59850 Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.15815, "lon": 27.840628, "address": "Hürriyet Mah. Çamlıbel Cad. No:17", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.152893, "lon": 27.830872, "address": "Kazımiye Mahallesi Salih Omurtak Caddesi No:34B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.154327, "lon": 27.82404, "address": "Salih Omurtak Cad. 54 Kazımiye Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.15239, "lon": 27.805029, "address": "Muhittin Mah.Şinasi Kurşun Cad.No:67/D", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.156033, "lon": 27.878508, "address": "Tekirdağ İli, Çorlu İlçesi, Önerler Mahallesi, Ada Caddesi, No:34/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.159485, "lon": 27.801086, "address": "Kumyol Cad. Atatürk Kültür Merkezi Önü Belediye Önü", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.16298, "lon": 27.788994, "address": "Cemaliye Mahallesi Salih Omurtak Caddesi No:2 D:Apt. No:152 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.1592, "lon": 27.785955, "address": "Reşadiye Mahallesi Atatürk Bulvarı No:91/A-B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.161396, "lon": 27.792131, "address": "Şeyh Sinan Mah. Omurtak Cad. İle Kumyol Cad.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.15717, "lon": 27.798038, "address": "Şeyhsinan Mah. Şehit Er Seyhan Yılmaz Sk. No:23", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.1621, "lon": 27.7995, "address": "Şeyhsinan Mahallesi Salih Omurtak Caddesi No:153/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.14821, "lon": 27.781603, "address": "Tekirdağ İli Çorlu İlçesi Şeyhsinan Mahallesi Bülent Ecevit Bulvarı 272/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye İş Bankası ATM", "kind": "bank", "lat": 41.02086, "lon": 27.721489, "address": "Trakya Birlik Entegre Tesisleri Yenice Mah. Ali Osman Cebeci Bulv.No:246 Çorlu /Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.151985, "lon": 27.831373, "address": "Ali Paşa Mh Salih Omurtak Cd No:15", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.15066, "lon": 27.83428, "address": "Alipaşa Mh Omurtak Cd No:9", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.16166, "lon": 27.800598, "address": "Cemaliye Mh. Eski Hükümet Cd.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.161682, "lon": 27.800476, "address": "Cemaliye Mh. Salih Omurtak Cd. No:254", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.156532, "lon": 27.842339, "address": "Esentepe Mh Adnan Doğu Cd Emlak Konutları 1 C Zambak Apt No:1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.15448, "lon": 27.845259, "address": "Esentepe Mh. Adnan Doğu Cd. No:18", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.158173, "lon": 27.841082, "address": "Hürriyet Mh. Çamlıbel Cd. No:17", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.15202, "lon": 27.83433, "address": "Cemaliye Mh. Salih Omurtak Cd. No:2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.152527, "lon": 27.832886, "address": "Kazımiye Mh. Göreme Sk. B Blok No:2-3", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.15426, "lon": 27.823845, "address": "Kazımiye Mh. Salih Omurtak Cd. No:54", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.158615, "lon": 27.805353, "address": "Kemalettin Mh. Salih Omurtak Cd. Atatürk Meydanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.152374, "lon": 27.805096, "address": "Muhittin Mh. Şinasi Kurşun Cd. No:67", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.15146, "lon": 27.817404, "address": "Muhittin Mh. Çetin Emeç Bulvarı No:42/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.1557, "lon": 27.80371, "address": "Resadiye Mh Atatürk Blv No:69", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.154957, "lon": 27.79873, "address": "Reşadiye Mh. Yunus Emre Cd. No:6", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.16028, "lon": 27.80072, "address": "Reşeadiye Mh. Şehit Teğmen Yavuzer Cd.", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.1615, "lon": 27.791878, "address": "Şeyh Sinan Mh. Kumyol Cd. Çorlu Otogar Önü", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.157124, "lon": 27.798067, "address": "Şeyhsinan Mh Şehit Er Seyhan Yılmaz Sk. No:23 (Carreforusa Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.148415, "lon": 27.780298, "address": "Şeyhsinan Mh. Bülent Ecevit Blv. Özgürler Cd. No:4", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.13974, "lon": 27.85669, "address": "Türkgücü Osb Mh. Bülent Ecevit Blv. No:12", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yapı Kredi ATM", "kind": "bank", "lat": 41.14847, "lon": 27.836887, "address": "Zafer Mh. Şehitler Cd. No:6", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "ING ATM", "kind": "bank", "lat": 41.1596, "lon": 27.8008, "address": "Reşadiye Mh. Şehit Teğmen Yavuzer Cd. No: 3 /1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.150513, "lon": 27.83429, "address": "İstanbul Yolu Üzeri, Bölge Trafik Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.1615, "lon": 27.80072, "address": "Cemaliye Mah. Eski Hükümet Cad. No:2-6/A Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.13534, "lon": 27.762901, "address": "Ali Osman Çelebi Bulvarı N :113 Çorlu 59850", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.158905, "lon": 27.842472, "address": "Erim Cd. No:4A, 59850", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.153233, "lon": 27.828661, "address": "Salih Omurtak Cad.No:48 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.15864, "lon": 27.80579, "address": "Kemalettin Mahallesi Salih Omurtak Caddesi No 160/B Çorlu Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.152424, "lon": 27.805126, "address": "Muhittin Mh., Şinasi Kurşun Cd., No:67/B, 59850", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.151833, "lon": 27.780237, "address": "Anafartalar Cd., No:6, 59850", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.148365, "lon": 27.780283, "address": "Şeyh Sinan, Bülent Ecevit Blv., 59850", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.13881, "lon": 27.863356, "address": "Yılmaz Alpaslan Caddesi No:4/1 59860 Çorlu / Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "QNB ATM", "kind": "bank", "lat": 41.00487, "lon": 27.699957, "address": "Yenice Mahallesi, Istiklal Caddesi 59000", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Alkan Eczanesi", "kind": "pharmacy", "lat": 41.146384, "lon": 27.833031, "address": "Alipaşa Mah.Cumhuriyet Bulvarı Alkan Apt.No:18/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bayram Eczanesi", "kind": "pharmacy", "lat": 41.159198, "lon": 27.803894, "address": "Omurtak Cd. İstanbul Kısmı No:107/B Çorlu (Volkan Kasap Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Eczanesi", "kind": "pharmacy", "lat": 41.160961, "lon": 27.801169, "address": "Cemaliye Mah.Abidin Efendi Sok.No:2/A Çorlu Belediyesi Karşısı - Doğan Taksi Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Nuray Eczanesi", "kind": "pharmacy", "lat": 41.162108, "lon": 27.799982, "address": "Omurtak Cd. Ersözler İş Hanı No:20 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Eda Eczanesi", "kind": "pharmacy", "lat": 41.159334, "lon": 27.80014, "address": "Şeyhsinan Mah. Şht. Teğmen Yavuzer Cd. No:18/A Çorlu (Polis Karakolu Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Meltem Eczanesi", "kind": "pharmacy", "lat": 41.161919, "lon": 27.801488, "address": "Cemaliye Mah. Doktor Hakkı Görenli Sok. No:13/B Eski Vatan Hastanesi Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Evren Eczanesi", "kind": "pharmacy", "lat": 41.155574, "lon": 27.807131, "address": "Muhittin Mah. Atatürk Bulvarı No:41/D", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gülsema Eczanesi", "kind": "pharmacy", "lat": 41.161724, "lon": 27.814428, "address": "Nusratiye Mah.Manolya Sok.No:19bb Nusratiye A.S.M. Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ayan Eczanesi", "kind": "pharmacy", "lat": 41.160864, "lon": 27.804112, "address": "Kemalettin Mah. Mektep Sk. No:19/C Çorlu (Eski Halk Eğitim Merkezi Arkası)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Umut Eczanesi", "kind": "pharmacy", "lat": 41.149894, "lon": 27.834403, "address": "Ali Paşa Mah.Salih Omurtak Cad.No:9 İç Kapı Z10/1 Orion Avm1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Fatih Eczanesi", "kind": "pharmacy", "lat": 41.154389, "lon": 27.813615, "address": "Muhittin Mah.Ahmet Piriştina Cad. No:21/A Eski Aile Sağlığı Merkezi Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İpek Eczanesi", "kind": "pharmacy", "lat": 41.161334, "lon": 27.800445, "address": "Şeyhsinan Mah.Salih Omurtak Cad.No:143/F Çarşı Ptt Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bahçelievler Eczanesi", "kind": "pharmacy", "lat": 41.161917, "lon": 27.814616, "address": "Nusratiye Mah. Manolya Sok. No:19/Ba (5 Nolu Aile Sağlığı Merkezi Karşısı-Eski Ticaret Lisesi Arkası)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Merkez Eczanesi", "kind": "pharmacy", "lat": 41.156906, "lon": 27.799553, "address": "Reşadiye Mah. Atatürk Bulvarı No:58/B Çorlu (Atatürk İ.Ö.Okulu Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Deva Eczanesi", "kind": "pharmacy", "lat": 41.153841, "lon": 27.828733, "address": "Kazimiye Mah. Yakut Sokak No:1/3 Çorlu (Reyap Hastanesi Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Semra Eczanesi", "kind": "pharmacy", "lat": 41.156915, "lon": 27.811, "address": "Kazimiye Mah.Omurtak Cad.Altuğ Apt.No:120/B Millet Bahçesi Karşısı-Çarşı Yolu Üzeri", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Damla Eczanesi", "kind": "pharmacy", "lat": 41.150718, "lon": 27.808416, "address": "Muhittin Mah.Bağlariçi 3.Sok.No:24-1aa Eski Çordaş Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gülçin Eczanesi", "kind": "pharmacy", "lat": 41.158589, "lon": 27.797997, "address": "Şeyhsinan Mah. Hallaçoğlu Sk. Günaydın Apt. No:13/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akay Eczanesi", "kind": "pharmacy", "lat": 41.153808, "lon": 27.814412, "address": "Muhittin Mah. Adnan Kahveci Cad. 1/A Çorlu (Muhittin Aile Sağlığı Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ateş Eczanesi", "kind": "pharmacy", "lat": 41.153259, "lon": 27.814591, "address": "Muhittin Mah. Çağla Sk. No:1/1a Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Berk Eczanesi", "kind": "pharmacy", "lat": 41.144804, "lon": 27.832406, "address": "Zafer Mah. Cumhuriyet Bulvarı No:9-T1/M Çorlu (Armada City)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Orhun Eczanesi", "kind": "pharmacy", "lat": 41.155478, "lon": 27.807477, "address": "Muhittin Mah.Atatürk Bulvarı Birlik Yapı Koop.No.64 (Eski Askeri Hastane Arkası-Bulvar Yolu)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atakent Eczanesi", "kind": "pharmacy", "lat": 41.145479, "lon": 27.831243, "address": "Alipaşa Mah.18 Mart Cad.No:13/1 Yeni Hük. Konağı Bir Üst Sokağı Eski Diş Hast. Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Rumeli Eczanesi", "kind": "pharmacy", "lat": 41.16287, "lon": 27.790783, "address": "Hıdırağa Mah. Çavuş Sk. No:5/B Çorlu (Çırak Bayırı Asm Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dilara Eczanesi", "kind": "pharmacy", "lat": 41.152361, "lon": 27.805091, "address": "Reşadiye Mah. Şinasi Kurşun Cad.No:66/A Güvenç Taksi Karşı Çaprazı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yenigül Eczanesi", "kind": "pharmacy", "lat": 41.158184, "lon": 27.80248, "address": "Muhittin Mah. Bülent Ecevit Bulvarı No:74-78/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Belen Eczanesi", "kind": "pharmacy", "lat": 41.153685, "lon": 27.814666, "address": "Muhittin Mah. Çetin Emeç Bulvarı Hatice Korkmaz Apt. N:21 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeniözveren Eczanesi", "kind": "pharmacy", "lat": 41.161396, "lon": 27.801561, "address": "Cemaliye Mah. Akıncılar Cd. N:4 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Duru Eczanesi", "kind": "pharmacy", "lat": 41.157684, "lon": 27.804513, "address": "Reşadiye Mah. Mandıracı Cd. No:52/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Karaevli Eczanesi", "kind": "pharmacy", "lat": 41.156985, "lon": 27.803351, "address": "Reşadiye Mah.Şinasi Kurşun 1.Sok.No:16/B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dünya Eczanesi", "kind": "pharmacy", "lat": 41.1529, "lon": 27.815937, "address": "Muhittin Mah. Çetin Emeç Bulvarı No:21/F Carrefour Market Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Okay Eczanesi", "kind": "pharmacy", "lat": 41.150264, "lon": 27.845426, "address": "Esentepe Mah. Uygarlık Cad. No:25/F Çorlu Ağız Ve Diş Hastanesi Arkası-Bahçeşehir Koleji Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Burcu Eczanesi", "kind": "pharmacy", "lat": 41.159468, "lon": 27.794881, "address": "Şeyhsinan Mah. Şht. İrfan Atasayar Sk. N:24/C Çorlu (Kumyol Sağlık Ocağı Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gürkan Eczanesi", "kind": "pharmacy", "lat": 41.160617, "lon": 27.80397, "address": "Kemalettin Mah. Mektep Sk. No:20-A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İlker Eczanesi", "kind": "pharmacy", "lat": 41.144936, "lon": 27.832971, "address": "Zafer Mah.Cumhuriyet Bulvarı Mimart Çarşısı T.1 No:12 Hükümet Konağı Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Vera Eczanesi", "kind": "pharmacy", "lat": 41.153446, "lon": 27.814499, "address": "Muhittin Mah. Çetin Emeç Bulvarı No:16-1/C 4 Nolu Çorlu (Sağlık Ocağı Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atalay Eczanesi", "kind": "pharmacy", "lat": 41.15496, "lon": 27.80395, "address": "Reşadiye Mah. Atatürk Bulvarı 1.Sokak No:9/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Müge Eczanesi", "kind": "pharmacy", "lat": 41.150682, "lon": 27.807572, "address": "Muhittin Mah. Bağlariçi 3. Sk. No:24/A Çorlu (Eski Çordaş Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Altınok Eczanesi", "kind": "pharmacy", "lat": 41.147283, "lon": 27.830419, "address": "Alipaşa Mah. 18 Mart Cad. No:11a/B Belediye Konutları-Eski Diş Hastanesi Sırası", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Selen Eczanesi", "kind": "pharmacy", "lat": 41.153943, "lon": 27.828485, "address": "Kazımiye Mah. Göreme Sk. Derin Plaza A Blok No:1 Çorlu (Reyap Hastanesi Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Öznur Eczanesi", "kind": "pharmacy", "lat": 41.15851, "lon": 27.807332, "address": "Nusratiye Mah.Alipaşa Cad. No:19/4 Eski Verem Savaş Dispanseri Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sezgin Eczanesi", "kind": "pharmacy", "lat": 41.161466, "lon": 27.800682, "address": "Cumhuriyet Meydanı No:248 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Erdirik Eczanesi", "kind": "pharmacy", "lat": 41.161121, "lon": 27.801236, "address": "Cemaliye Mah. S.Omurtak Cad. No:236/A Çorlu (Cumhuriyet Meydanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Menekşe Eczanesi", "kind": "pharmacy", "lat": 41.155891, "lon": 27.817982, "address": "Reşadiye Mah. Mustafa Kemal Cad. No:29/A Askent Asm Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Güleryüz Eczanesi", "kind": "pharmacy", "lat": 41.160674, "lon": 27.80401, "address": "Kemalettin Mah. Mektep Sk. No:18/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Birsen Eczanesi", "kind": "pharmacy", "lat": 41.158972, "lon": 27.803162, "address": "Reşadiye Mah. Kumyol Cd. No:21/A Çorlu (İşcanlar Çarşısı Ön Girişi)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Erdem Eczanesi", "kind": "pharmacy", "lat": 41.159717, "lon": 27.800076, "address": "Şeyhsinan Mah. Kumyol Cd. 41/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akgün Eczanesi", "kind": "pharmacy", "lat": 41.149398, "lon": 27.828474, "address": "Alipaşa Mah. Çetin Emeç Bulvarı No:89/1b Kapalı Salı Pazarı Karşısı-File Market Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Eylül Eczanesi", "kind": "pharmacy", "lat": 41.158204, "lon": 27.802339, "address": "Reşadiye Mah.Mandıracı Cad.No:25/B İşcanlar Çarşısı Arkası", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Burcu Semizler Eczanesi", "kind": "pharmacy", "lat": 41.149998, "lon": 27.805058, "address": "Muhittin Mah. Serçe Sok. No:2/A Çorlu (Havuzlar Yolu Üzeri- Dmr Market Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hilal Belen Eczanesi", "kind": "pharmacy", "lat": 41.156989, "lon": 27.804316, "address": "Reşadiye Mah.Şinasi Kurşun Cad.1.Sok.No:11/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Esen Çakır Eczanesi", "kind": "pharmacy", "lat": 41.159247, "lon": 27.795496, "address": "Şeyhsinan Mah. Şehit İrfan Atasayar Sk. No:20/B Çorlu (Kumyol Sağlık Ocağı Yanı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Elif Eczanesi", "kind": "pharmacy", "lat": 41.157006, "lon": 27.804442, "address": "Reşadiye Mah. Şinasi Kurşun 1.Sok.No:6 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dündar Eczanesi", "kind": "pharmacy", "lat": 41.159468, "lon": 27.794869, "address": "Seyhsınan Mah. Sehıt Irfan Atasayar Sk. No:24/C Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Lokman Hekim Eczanesi", "kind": "pharmacy", "lat": 41.151027, "lon": 27.848696, "address": "Esentepe Mah. Eski Bağlar Cad. No:8/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğuş Eczanesi", "kind": "pharmacy", "lat": 41.154181, "lon": 27.792753, "address": "Seyhsınan Mah. Refık Saydam Cad. No:18 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kolbaş Eczanesi", "kind": "pharmacy", "lat": 41.161708, "lon": 27.814407, "address": "Nusratıye Mah.Manolya Sok. No:14-16/A-B Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Deniz Eczanesi", "kind": "pharmacy", "lat": 41.139577, "lon": 27.79873, "address": "Havuzlar Mah. Orhan Kemal Cad.No:50A-B Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çiçek Eczanesi", "kind": "pharmacy", "lat": 41.160411, "lon": 27.801557, "address": "Omurtakcad.Cumhuriyet Meydanı No:13 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gözde Eczanesi", "kind": "pharmacy", "lat": 41.157483, "lon": 27.838432, "address": "Kazımıye Mah. Emlak Konutları Tıcaret Merkezı No.35-36 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Havuzlar Eczanesi", "kind": "pharmacy", "lat": 41.139343, "lon": 27.798484, "address": "Havuzlar Mah.Orhan Kemal Cad. No:/52a Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Begüm Eczanesi", "kind": "pharmacy", "lat": 41.153111, "lon": 27.798002, "address": "Resadıye Mah. Mustafa Kemal Cad.21/4 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Işık Eczanesi", "kind": "pharmacy", "lat": 41.15453, "lon": 27.84415, "address": "Esentepe Mah.Adnan Doğu Cad.No:18 E/5 Ergene Vadisi İş Merkezi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Alipaşa Eczanesi", "kind": "pharmacy", "lat": 41.15249, "lon": 27.798421, "address": "Resadıye Mah.Mustafa Kemal Cad.27/1 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ebru Eczanesi", "kind": "pharmacy", "lat": 41.155333, "lon": 27.842865, "address": "Esentepe Mah. Adnan Doğu Golden Life C Blok Apt.No:11 1/B Zemin 9 Nolu Dükkan", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çeliker Eczanesi", "kind": "pharmacy", "lat": 41.154309, "lon": 27.81369, "address": "Muhittin Mah.Ahmet Priştina Cad. No:19 Çorlu (Toplum Sağlığı Merkezi Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ortaş Eczanesi", "kind": "pharmacy", "lat": 41.160233, "lon": 27.797929, "address": "Şeyhsinan Mah. Şehit İrfan Atasayar Sok. Aksoy Apt. No:23/2 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Demir Eczanesi", "kind": "pharmacy", "lat": 41.156573, "lon": 27.838586, "address": "Esentepe Mah.Adnan Doğu Cad.No:3 Z-7 Emlak Konut Sağlık Ocağı Yanı (Koçtaş Arkası)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Zafer Eczanesi", "kind": "pharmacy", "lat": 41.16249, "lon": 27.797685, "address": "Şeyhsinan Mah. Hülya Sok. Toydemir Apt. No:8 Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Meral Eczanesi", "kind": "pharmacy", "lat": 41.154463, "lon": 27.804991, "address": "Reşadiye Mah. Şinasi Kurşun Cad. No:52/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bahar Eczanesi", "kind": "pharmacy", "lat": 41.156016, "lon": 27.817988, "address": "Kazimiye Mah.Uğur Mumcu Cad.No:4/A Özel Vega Hastanesi Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeni Sağlık Eczanesi", "kind": "pharmacy", "lat": 41.163076, "lon": 27.800334, "address": "Cemaliye Mah. Dr.Ömer Tansuğ Sok.No:9/A (Belediye Binası Ziraat Bankası Arkası-Eski Balık Pazarı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trend Arena Eczanesi", "kind": "pharmacy", "lat": 41.152143, "lon": 27.831194, "address": "Alipaşa Mah. Salih Omurtak Cad. No:15/5 Çorlu (Trend Arena Avm Girişi)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Nurhayat Eczanesi", "kind": "pharmacy", "lat": 41.159444, "lon": 27.794908, "address": "Şeyhsinan Mah.Şehit İrfan Atasayar Sok.No:24/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Özdemir Eczanesi", "kind": "pharmacy", "lat": 41.159562, "lon": 27.795641, "address": "Şeyhsinan Mah. Ali Pehlivan Sok. No:28/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğa Eczanesi", "kind": "pharmacy", "lat": 41.154279, "lon": 27.79303, "address": "Şeyhsinan Mah. Gonca Sok. No:14/B Kıvanç Sağlık Ocağı Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sinem Eczanesi", "kind": "pharmacy", "lat": 41.15947, "lon": 27.794867, "address": "Şeyhsinan Mah.Şehit İrfan Atasayar Sok.No:24/A Kumyol Asm Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Saygı Eczanesi", "kind": "pharmacy", "lat": 41.150001, "lon": 27.849608, "address": "Esentepe Mah. Eskibağlar Cad. No:8 Çorlu (Konsept İstanbul A Blok Zeminkat)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bilge Eczanesi", "kind": "pharmacy", "lat": 41.155785, "lon": 27.817887, "address": "Kazımiye Mah. Uğur Mumcu Cad. No:9/A Çorlu(Özel Vega Hast. Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İlkyaz Eczanesi", "kind": "pharmacy", "lat": 41.160573, "lon": 27.803934, "address": "Kemalettin Mah.Mektep Sok.No:16/1A Eski Halk Eğitim Arkası", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Vatan Eczanesi", "kind": "pharmacy", "lat": 41.148295, "lon": 27.849338, "address": "Esentepe Mah. Deva Sok. No:6/A Çorlu (Özel Çorlu Vatan Hastanesi Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tuğba Eczanesi", "kind": "pharmacy", "lat": 41.160572, "lon": 27.803888, "address": "Kemalettin Mah. Mektep Sok. (Eski Halk Eğitim Merkezi Arkası) No.16/C Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çağdaş Eczanesi", "kind": "pharmacy", "lat": 41.159696, "lon": 27.800147, "address": "Şeyhsinan Mah. Kumyol Cad. 41/A Çorlu (Zabıta Müdürlüğü Karşısı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Melis Eczanesi", "kind": "pharmacy", "lat": 41.150447, "lon": 27.830325, "address": "Alipaşa Mah. Kılıç Alipaşa Cad.No:38/C Özel Optimed Hastanesi Yanı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mete Eczanesi", "kind": "pharmacy", "lat": 41.155487, "lon": 27.842861, "address": "Esentepe Mah. Sancak 2.Sok.No:8-2c", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Defne Eczanesi", "kind": "pharmacy", "lat": 41.15845, "lon": 27.841935, "address": "Hürriyet Mah. Erim Cad.No:2-1A Emlak Konutları", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hürriyet Eczanesi", "kind": "pharmacy", "lat": 41.157702, "lon": 27.8454, "address": "Hürriyet Mah.Çamlıbel Cad.No:27/1c", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Aslı Eczanesi", "kind": "pharmacy", "lat": 41.149239, "lon": 27.781496, "address": "Şeyhsinan Mah. Özgürler Cad. No:53/B (Çorlu Park Evleri Alt Sokağı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gedik Eczanesi", "kind": "pharmacy", "lat": 41.154345, "lon": 27.813656, "address": "Muhittin Mah.Ahmet Piriştina Cad.No:19 Ünilever İş Okulu Çaprazı - Eski Salı Pazarı Caddesi Alt Sokağı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bal Arısı Eczanesi", "kind": "pharmacy", "lat": 41.15413, "lon": 27.805004, "address": "Reşadiye Mah. Şinasi Kurşun Cad. 52-B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hürrem Eczanesi", "kind": "pharmacy", "lat": 41.159128, "lon": 27.803953, "address": "Reşadiye Mah. Salih Omurtak Cad.107/B Çorlu (Heykel Meydanı-Vakıfbank Yanı-Arçelik Karşı Çaprazı)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Altıntaş Eczanesi", "kind": "pharmacy", "lat": 41.162963, "lon": 27.790534, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bilim Eczanesi", "kind": "pharmacy", "lat": 41.147819, "lon": 27.791245, "address": "Çobançeşme Mah.Bülent Ecevit Bulvarı No:188-190c Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ekin Eczanesi", "kind": "pharmacy", "lat": 41.161563, "lon": 27.800294, "address": "Şeyh Sinan Mah.Salih Omurtak Cad.Vakıflar İş Merkezi Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Karagül Eczanesi", "kind": "pharmacy", "lat": 41.161406, "lon": 27.801124, "address": "Cemaliye Mah: Akıncılar Cad: No:4 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Korkmaz Eczanesi", "kind": "pharmacy", "lat": 41.148081, "lon": 27.781849, "address": "Şeyhsinan Mah.Bülent Ecevit Bulvarı Dış Kapı No:268-270/E Çorlu / Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mısra Eczanesi", "kind": "pharmacy", "lat": 41.153848, "lon": 27.79309, "address": "Şeyhsinan Mah.Refik Saydam Cad.No:15/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Selenyum Eczanesi", "kind": "pharmacy", "lat": 41.162077, "lon": 27.80001, "address": "Cemaliye Mah. Salih Omurtak Cad. 272/A Çarşı Postanesi Çaprazı-İş Bankası Karşısı", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tuna Eczanesi", "kind": "pharmacy", "lat": 41.157592, "lon": 27.847388, "address": "Hürriyet Mah. Çamlıbel Cad. Dream City Sitesi No:7", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İlke Eczanesi", "kind": "pharmacy", "lat": 41.153972, "lon": 27.813417, "address": "Muhittin Mah. Ahmet Priştina Cad.No:10/A Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şamiözen Eczanesi", "kind": "pharmacy", "lat": 41.154933, "lon": 27.803456, "address": "Reşadiye Mah.Fevzi Çakmak Cad.No:5/B Çorlu / Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Armada Eczanesi", "kind": "pharmacy", "lat": 41.146738, "lon": 27.833792, "address": "Zafer Mah.Cumhuriyet Bulvarı No:5-73g /Çorlu (Armada Cıty)", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 1 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.156246, "lon": 27.838743, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 2 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.156617, "lon": 27.807695, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 3 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.018114, "lon": 27.716823, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 4 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.156552, "lon": 27.807722, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 5 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.138398, "lon": 27.7996, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 6 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.138398, "lon": 27.7996, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 7 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.148225, "lon": 27.815791, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu 8 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 41.148225, "lon": 27.815791, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğa Çed Çevre Danışmanlık ve İş Sağlığı Güvenliği Hizmetleri Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Asma 1. Sok. No:3/A ve Şair Fuzuli Sok. 5/1B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mega Tek Eğitim Sağlık Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çetin Akademik Ortak Sağlık ve Güvenlik Birimi Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/5", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İris Çevre İş Sağlığı ve Güvenliği Danışmanlık Sanayi ve Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/10", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Parola Ortak Sağlık Güvenlik Birimi Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Adnan Kahveci Cad. Ebcim Apt. No:26/B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Etik İş Sağlığı ve Güvenliği Özel Sağlık Hizmetleri Eğitim ve Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No:76-80 A/B/C", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Özel Çorlu Vatan Hastanesi", "kind": "health", "address": "Esentepe Mahallesi Deva Sokak No:11/A Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Özel Vega Hospital Hastane", "kind": "health", "address": "Kazımiye Mahallesi Uğur Mumcu Caddesi No:6 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mega Tek Eğitim Sağlık Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/B Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğa Çed Çevre Danışmanlık ve İş Sağlığı Güvenliği Hizmetleri Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Asma 1. Sok. No:3/A ve Şair Fuzuli Sok. 5/1B Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çetin Akademik Ortak Sağlık ve Güvenlik Birimi Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/5 Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Detam Çorlu Sağlık Güvenlik Enerji ve Çevre Hizmetleri Denetim Eğitim Danışmanlık ve Mühendislik Anonim Şirketi", "kind": "health", "address": "Kazimiye Mah. Narçiçeği Sok. No:8/A Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yaşam Laboratuvarı İş Sağlığı ve Güvenliği Danışmanlık Hizmetleri Limited Şirketi", "kind": "health", "address": "Şeyhsinan Mah. Kocaağa Sok. No:14/A Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dinamik Group Çorlu İş Sağlığı ve Güvenliği Hizmetleri Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No: 79/81A Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Parola Ortak Sağlık Güvenlik Birimi Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Adnan Kahveci Cad. Ebcim Apt. No:26/B Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Etik İş Sağlığı ve Güvenliği Özel Sağlık Hizmetleri Eğitim ve Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No:76-80 A/B/C Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Panorama Osgb İş Sağlığı ve Güvenliği Eğitim ve Danışmanlık Hizmetleri Limited Şirketi Çorlu Şubesi", "kind": "health", "address": "Kazimiye Mah. Su Deposu Altı 2. Sokak No:20/A Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Devlet Hastanesi", "kind": "health", "address": "Zafer Mahallesi, Bülent Ecevit Blv. No:33 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Özel Optimed Internatıonal Çorlu Hastanesi", "kind": "health", "address": "Alipaşa Mahallesi Kılıçalı Paşa Caddesi No:36/1 Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yaşam Laboratuvarı İş Sağlığı ve Güvenliği Danışmanlık Hizmetleri Limited Şirketi", "kind": "health", "address": "Şeyhsinan Mah. Kocaağa Sok. No:14/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atakaş Osgb İş Sağlığı ve Güvenliği Limited Şirketi", "kind": "health", "address": "Şeyhsinan Mah. Kocaağa Sok. Bayol İş Mer. No:11/3070 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çetin Akademik Ortak Sağlık ve Güvenlik Birimi Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/5 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Detam Çorlu Sağlık Güvenlik Enerji ve Çevre Hizmetleri Denetim Eğitim Danışmanlık ve Mühendislik Anonim Şirketi", "kind": "health", "address": "Kazimiye Mah. Narçiçeği Sok. No:8/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Panorama Osgb İş Sağlığı ve Güvenliği Eğitim ve Danışmanlık Hizmetleri Limited Şirketi Çorlu Şubesi", "kind": "health", "address": "Kazimiye Mah. Su Deposu Altı 2. Sokak No:20/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dinamik Group Çorlu İş Sağlığı ve Güvenliği Hizmetleri Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No: 79/81A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Nil İş Sağlığı ve Güvenliği Çevre Eğitim Limited Şirketi Nil Osgb Çorlu Şubesi", "kind": "health", "address": "Muhittin Mah. Yaprak Sk. No: 8-10B Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Dbk Ortak Sağlık Güvenlik Birimi Sanayi Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Sulh Sok. No:4/B Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Irmak İş Sağlığı ve Güvenliği Eğitim Danışmanlık Hizmetleri Ticaret Limited Şirketi", "kind": "health", "address": "Kazımiye Mah. Dumlupınar Cad. No:6-18b D:51-52 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yarımay Mühendislik İş Sağlığı ve Güvenliği Çevre Danışmanlık Sanayi ve Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Fikir Sok. No:27/14 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Parola Ortak Sağlık Güvenlik Birimi Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Adnan Kahveci Cad. Ebcim Apt. No:26/B Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hekimbey İş Sağlığı ve Güvenliği Anonim Şirketi Çorlu Şubesi", "kind": "health", "address": "Muhittin Mah. Yavuz Selim Cad. No:2/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İris Çevre İş Sağlığı ve Güvenliği Danışmanlık Sanayi ve Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/10 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Site Ortak Sağlık Güvenlik Birimi Özel Eğitim Danışmanlık Hizmetleri Sanayi Ticaret Limited Şirketi Çorlu Şubesi", "kind": "health", "address": "Kazımiye Mah. Dadaloğlu Cad. No:56/A-B-C Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ergene Ortak Sağlık Güvenlik Birimi İş Sağlığı ve Güvenliği Eğitim Danışmanlık Mühendislik Özel Sağlık Hizmetleri Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No:104-106/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İlk Dost Sağlık Hizmetleri Anonim Şirketi Çorlu Şubesi", "kind": "health", "address": "Çobançeşme Mah. Atay Cad. No:15/A Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Aknet Trakya Ortak Sağlık Güvenlik Birimi ve Ticaret Limited Şirketi", "kind": "health", "address": "Kazımiye Mah. Bahçelievler 4. Sok. Karyağdı Apt. No:1/1B Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atahan Osgb İş Sağlığı ve Güvenliği Ticaret Limited Şirketi", "kind": "health", "address": "Şeyhsinan Mah. Atatürk Bul. No:72/C Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Uzunoğlu Ortak Sağlık Güvenlik Birimi Mühendislik Müşavirlik Danışmanlık Anonim Şirketi", "kind": "health", "address": "Hatip Mah. Akasma Sok.No:4/BI Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeni Ekol Ortak Sağlık Güvenlik Birimi Hizmetleri ve Danışmanlık Limited Şirketi", "kind": "health", "address": "Şeyhsinan Mah. Kocaağa Sok. No:11/5114 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğa Çed Çevre Danışmanlık ve İş Sağlığı Güvenliği Hizmetleri Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Asma 1. Sok. No:3/A ve Şair Fuzuli Sok. 5/1b Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ege Gökmen İnşaat Araç Kiralama Ortak Sağlık Güvenlik Birimi İş Sağlığı ve Güvenliği Eğitim Hizmetleri Sanayi ve Ticaret Limited Şirketi Çorlu Şubesi", "kind": "health", "address": "Kazımiye Mah. Alipaşa Cad. No:2/206 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorluvizyon Osgb İş Sağlığı ve Güvenliği Çevre Danışmanlık Eğitim Sağlık Mühendislik Hizmetleri Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Adnan Kahveci Cad. No:25/C Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Aır Clınıc İş Güvenliği Hizmetleri Limited Şirketi Çorlu Şubesi", "kind": "health", "address": "Alipaşa Mah. Sülün Cad. No:6/1 Bağımsız Bölüm No:7 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Etik İş Sağlığı ve Güvenliği Özel Sağlık Hizmetleri Eğitim ve Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Alipaşa Mah. Çetin Emeç Bul. No:76-80 A/B/C Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ortak İş Sağlığı ve Güvenliği Hizmetleri Danışmanlık Eğitim Ticaret Limited Şirketi", "kind": "health", "address": "Kazımiye Mh. Dumlupınar Cd. Kılıçoğlu Prestige İş Merkezi Kat: 2 No: 9/11 Daire No: 7 Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mega Tek Eğitim Sağlık Danışmanlık Ticaret Limited Şirketi", "kind": "health", "address": "Muhittin Mah. Salih Omurtak Cad. No:31/B Çorlu(TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Ana Hizmet Binası", "kind": "office", "lat": 41.159993, "lon": 27.800722, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Kültür Binası Kültür, Sanat ve Sosyal İşler Müdürlüğü", "kind": "office", "lat": 41.154446, "lon": 27.780131, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Sosyal Hizmetler Müdürlüğü", "kind": "office", "lat": 41.161372, "lon": 27.798932, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Fen İşleri Müdürlüğü", "kind": "office", "lat": 41.168858, "lon": 27.79101, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Veteriner İşleri Müdürlüğü", "kind": "health", "lat": 41.169881, "lon": 27.792162, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belesiyesi Temizlik İşleri Müdürlüğü", "kind": "office", "lat": 41.141221, "lon": 27.860291, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Belediyesi Yenice Ek Hizmet Binası", "kind": "office", "lat": 41.006607, "lon": 27.705817, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İtfaiye", "kind": "place", "lat": 41.160445, "lon": 27.791712, "address": "Şeyh Sinan, Namazgah Sk. No:14 Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kaymakamlığı", "kind": "office", "lat": 41.145144, "lon": 27.831058, "address": "Alipaşa Mah. Taşkent Cad. No:28 Hükümet Konağı Kat.3 / Çorlu", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Erkek Öğrenci Yurdu", "kind": "school", "address": "Silahtarağa Mah. Üniversite 1. Sok. No:16 Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Öğrenci Yurdu", "kind": "school", "address": "Şeyhsinan Mah. İbrişim Sok. Trend Bulvar Apt. No:68 Çorlu/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Havuzlar Cami", "kind": "place", "address": "Havuzlar Mahallesi Fidan Sokak No: 14 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kocatepe Cami", "kind": "place", "address": "Kemalettin Mahallesi Kocatepe Camii Sokak No: 30 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şeyh Sinan Cami", "kind": "place", "address": "Şeyhsinan Mahallesi Şehit Nedret Çalışkan Sokak No: 49 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bormalı Cami", "kind": "place", "address": "Şeyhsinan Mahallesi Mergup Şinik Sokak No: 24 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tahtalı Cami", "kind": "place", "address": "Cemaliye Mahallesi Salih Omurtak Cadde No: 294 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeni Cami", "kind": "place", "address": "Cemaliye Mahallesi Sinan Dede Cadde No: 18 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Fatih Cami", "kind": "place", "address": "Cemaliye Mahallesi Fatih Cadde No: 17 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Süleymaniye Cami", "kind": "place", "address": "Reşadiye Mahallesi Salih Omurtak Cadde No: 137 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Reşadiye Cami", "kind": "place", "address": "Reşadiye Mahallesi Şinasi Kurşun 6. Sokak No: 23 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bahçelievler Cami", "kind": "place", "address": "Kazımiye Mahallesi Şifa Sokak No: 15 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çalışkan Cami", "kind": "place", "address": "Muhittin Mahallesi Bağlariçi 3. Sokak No: 27 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Esentepe Cami", "kind": "place", "address": "Nusratiye Mahallesi Kömürcü Cadde No: 37 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Fetih Cami", "kind": "place", "address": "Havuzlar Mahallesi Yaşar Kemal Sokak No: 13 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeni Sanayi Cami", "kind": "place", "address": "Zafer Mahallesi Sanayi Alt Yol Sokak No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Selimiye Cami", "kind": "place", "address": "Silahtarağa Mahallesi Bahçeler Cadde No: 20 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mekke Cami", "kind": "place", "address": "Rumeli Mahallesi çağlayan sokak. 23 Nisan Bulvar No: 58 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Demirkaya Siteler Cami", "kind": "place", "address": "Yenice Mahallesi İstiklal Cadde No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Başını Vermeyen Şehit Hüseyin Cami", "kind": "place", "address": "Hıdırağa Mahallesi Çiçek 2. Sokak No: 26 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hz. Ali Cami", "kind": "place", "address": "Havuzlar Mahallesi Orhan Kemal Cadde No: 67 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hz.Ömer Cami", "kind": "place", "address": "Çobançeşme Mahallesi Atay 1. Sokak No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hz. Ebubekir Cami", "kind": "place", "address": "Hürriyet Mahallesi Erim Sokak No: 14 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Karacaahmet Cami", "kind": "place", "address": "Hıdırağa Mahallesi Ihlamur Sokak No: 26 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hacı Samibey Cami", "kind": "place", "address": "Çorlu 1 Osb Bülent Ecevit Bulvar No: 11 /1A Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hacı Bekir Kılıç Cami", "kind": "place", "address": "Alipaşa Mahallesi Ender Sokak No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Deregündüzlü Mh. Cami", "kind": "place", "address": "Deregündüzlü Mahallesi İpekyolu Sokak No: 2 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Maksutlu Mh. Cami", "kind": "place", "address": "Maksutlu Mahallesi Alınteri 1. Sokak No: 3 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yenice Mh. Cami", "kind": "place", "address": "Yenice Mahallesi Ulus 4. Sokak No: 38 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkgücü Mh. Cami", "kind": "place", "address": "Türkgücü Mahallesi Türkgücü 4. Sokak No: 40 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Seymen Mh. Yk. Cami", "kind": "place", "address": "Seymen Mahallesi Harmanlık 1. Sokak No: 14 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şahpaz Mh. Cami", "kind": "place", "address": "Şahpaz Mahallesi Gazi Nadir Ören 3. Sokak No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Seymen Mh. Aşğ. Cami", "kind": "place", "address": "Seymen Mahallesi Ballıca Cadde No: 56 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sarılar Mh. Cami", "kind": "place", "address": "Sarılar Mahallesi Çamlık Cadde No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Önerler Mh. Cami", "kind": "place", "address": "Önerler Mahallesi Ada Cadde No: 36 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yenice Mh. Trakya Birlik Cami", "kind": "place", "address": "Yenice Mahallesi Ali Osman Çelebi Bulvar No: 246 /49 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Merkez Cami", "kind": "place", "address": "Şeyhsinan Mahallesi Garaj 2. Sokak No: 1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hacı Rıza İşbilen Cami", "kind": "place", "address": "Şeyhsinan Mahallesi Memduh Şevket Esendal Cadde No: 7 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hacı Mehmet Şirikçi Cami", "kind": "place", "address": "Kazımiye Mahallesi Gelibolu Cadde No: 17 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Önerler Mh. Bülbüller Cami", "kind": "place", "address": "Önerler Mahallesi Ada Cadde No: 36 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mevlana Cami", "kind": "place", "address": "Nusratiye Mahallesi Yengeç Sokak No: 9 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Anadolu İmam Hatip Lisesi Rasim Açıkgöz Uygulama Cami", "kind": "school", "address": "Şeyhsinan Mahallesi Kılıç Sokak No: 17 /23 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yunus Emre Durgaç Cami", "kind": "place", "address": "Esentepe Mahallesi Seyran Cadde No: 2 /1 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "105.Nci Topçu Alay Cami", "kind": "place", "address": "Önerler Mahallesi 57.alay Cadde No: 2 U Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hz.Osman Cami", "kind": "place", "address": "Hürriyet Mahallesi Başmaslak Cadde No: 17 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ertuğrul Gazi Cami", "kind": "place", "address": "Muhittin Mahallesi Çetin Emeç Bulvar No: 51/57Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Aksa Cami", "kind": "place", "address": "Kemalettin (merkez) Mahallesi İstiklal Marşı Cadde No: 53 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gazze Cami", "kind": "place", "address": "Zafer (merkez) Mahallesi Yazıcı Cadde No: 3 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hacı Mustafa Çakmak Cami", "kind": "place", "address": "Zafer (merkez) Mahallesi Bülent Ecevit Bulvar No: 33 /5 Çorlu / TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçe Mezarlığı ( Emlak Konutları)", "kind": "place", "lat": 41.166026, "lon": 27.827893, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçe Mezarlığı (Asri)", "kind": "place", "lat": 41.152438, "lon": 27.825202, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçe Mezarlığı (Havuzlar)", "kind": "place", "lat": 41.115979, "lon": 27.786708, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçe Mezarlığı (Musevi)", "kind": "place", "lat": 41.171915, "lon": 27.80355, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Deregündüzlü Mahalle Mezarlığı", "kind": "place", "lat": 41.096748, "lon": 27.67136, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Maksutlu Mahalle Mezarlığı", "kind": "place", "lat": 41.076853, "lon": 27.663837, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Önerler Mahalle Mezarlığı", "kind": "place", "lat": 41.158527, "lon": 27.872048, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sarılar Mahalle Mezarlığı (1)", "kind": "place", "lat": 41.137594, "lon": 27.668376, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sarılar Mahalle Mezarlığı (2)", "kind": "place", "lat": 41.134889, "lon": 27.654182, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Seymen Mahalle Mezarlığı", "kind": "place", "lat": 41.090573, "lon": 27.949351, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şahpaz Mahalle Mezarlığı", "kind": "place", "lat": 41.079841, "lon": 27.879953, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkgücü Mahalle Mezarlığı", "kind": "place", "lat": 41.082379, "lon": 27.809218, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yenice Mahalle Mezarlığı", "kind": "place", "lat": 41.104764, "lon": 27.705477, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atatürk Evi", "kind": "sight", "lat": 41.152434, "lon": 27.835586, "address": "Kazımiye Mahallesi Salih Omurtak Cd. No:12", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yılmaz Büyükerşen Balmumu Heykeller Müzesi", "kind": "sight", "lat": 41.162692, "lon": 27.798942, "address": "Cemaliye Mahallesi Salih Omurtak Caddesi No: 276", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğanca Muhacir Evi Müzesi", "kind": "sight", "lat": 41.163753, "lon": 27.801891, "address": "Cemaliye Mah. Hastane Çeşme Sok. No:2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Uğur Mumcu Heykel ve Parkı", "kind": "park", "lat": 41.1626, "lon": 27.797021, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atatürk Heykeli", "kind": "sight", "lat": 41.158444, "lon": 27.804958, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şehitlik Anıtı", "kind": "place", "lat": 41.153998, "lon": 27.826826, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Göç Anıtı", "kind": "sight", "lat": 41.144922, "lon": 27.803239, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ali Paşa Mah. Tenis Kompleksi", "kind": "sport", "address": "Hasan Ali Yücel Caddesi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Trap ve Skeet Atış Poligonu", "kind": "sport", "address": "Seymen Mah", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hatip Şehir Stadı", "kind": "sport", "address": "Bedri Rahmi 1. Sk", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mustafa Kemal Atatürk Yarı Olimpik Yüzme Havuzu", "kind": "sport", "address": "Eski Bağlar Caddesi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkgücü Mah. Basketbol Sahası", "kind": "sport", "address": "Türkgücü Mah", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Plajı", "kind": "park", "lat": 41.011117, "lon": 27.723646, "address": "Yenice Mahallesi İstiklal Caddesi Yıldırım Kışlası Yanı Çorlu/Tekirdağ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gençilk Merkezi", "kind": "sport", "lat": 41.159106, "lon": 27.80983, "address": "Kazımiye Mahallesi Şehit Çağatay Şimşek Sokak No:4-1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Kızılay Derneği Çorlu Şubesi", "kind": "place", "address": "REŞADİYE MAH. SİTE ÖZER SK. NO:04/2-4 PK:59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kültür ve Sanat Derneği", "kind": "place", "address": "CEMALİYE MAH. SALİH OMURTAK - CADDE Dış Kapı No:272 ERSOZLER APT. İç Kapı No: 353 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Beyazevler Tatil Sitesi ve Çevresini Güzelleştirme ve Koruma Derneği", "kind": "place", "address": "YENİCE BELDESİ ŞEREFLİ YAZLIK VİLLA 1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Reşadiyeliler Kültür Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. MEHMET AĞA SOK. NO:43", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Muharip Gaziler Derneği Çorlu Şubesi", "kind": "place", "address": "KAZİMİYE MAH. ALİPAŞA CD. NO: 33/A 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Şehir Kulübü Derneği", "kind": "place", "address": "REŞADİYE MAH. SALİH OMURTAK CD. BELEDİYE SARAYI KAT:5 BLOK NO: 139 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Tokatlılar Kültür Dayanışma ve Yardımlaşma Derneği", "kind": "place", "address": "KAZIMİYE MAH. ALİPAŞA - CADDE Dış Kapı No:8 B İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Silahtar Mahallesi Cami Yaptırma Yaşatma ve Onarım Derneği", "kind": "place", "address": "SİLAHTARAĞA MAH. TAHTA KÖPRÜLÜ SOK. NO:9", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Emekli Astsubaylar Derneği Çorlu Şubesi", "kind": "place", "address": "REŞADİYE MAH. İMARET - SOKAK Dış Kapı No:7 AKSAN APT. İç Kapı No: 3 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Umum Emlak Müşavirleri Derneği", "kind": "place", "address": "MUHİTTİN MAH. KANTARCI SOK. ATAMAN HAN NO:1 1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Fenerbahçeliler Derneği", "kind": "place", "address": "ALİPAŞA MAH. BAYDAR SK. MERT HALI SAHA KAT1 SİT. NO: 1/A ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doktorlar Deniz Sitesi Güzelleştirme ve Geliştirme Derneği", "kind": "place", "address": "DEMİRKAYA KARŞISI DOKTORLAR DENİZ SİTESİ 0", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Beşiktaşlılar Derneği", "kind": "place", "address": "KAZİMİYE MAH. DUMLUPINAR CD. KILIÇOĞLU SİT. NO: 2 / 11 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Bayburt Kültür ve Yardım Derneği Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. ŞEHİT TEĞMEN YAVUZER CAD.KAT 5 CD. NO: 18 / 59 59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Esentepe Camii Yapma Yaşatma ve Onarım Derneği", "kind": "place", "address": "NUSRATİYE MAH. KÖMÜRCÜ CAD NO:37", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Havsalılar Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "MUHİTTİN MAH. ÇUKURÇEŞME SK. NO:26/B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Bahçelievler Ulucamii Koruma ve Yaşatma Derneği", "kind": "place", "address": "MUHİTTİN MAH. FATİH CAD. NO:6", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Trakyalılar Kültür Derneği", "kind": "place", "address": "MUHİTTİN MAH. ASLAN SOKAK. KURTMUSTAFA ÇIKMAZI SK. NO:2/2 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Evcil Kanatlıları Sevenler Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. MESCİT-SOKAK DISKAPINO:11 B-FAZLIOĞLU- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çağdaş Yaşamı Destekleme Derneği Çorlu Şubesi", "kind": "place", "address": "CEMALİYE MAH. SALİH OMURTAK CD. DOĞANLAR İŞ MERKEZİ SİT. NO: 212 / 302 59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Şeyhsinan Mahallesi Cami Onarım ve Yaşatma Derneği", "kind": "place", "address": "ŞEYH SİNAN MAH. ARPALIK 1 SK. NO:51", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Rotaract Derneği", "kind": "place", "address": "REŞADİYE MAH. ATATÜRK 1.-SOKAK DISKAPINO:2 /2-- İÇKAPINO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Erzurumlular Kültür Dayanışma ve Yardımlaşma Derneği", "kind": "place", "address": "NUSRATİYE MAH. KIRKOVA CAD. NO:16", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Marmara Bölgesi Un Sanayicileri Derneği", "kind": "place", "address": "KAZIMİYE MAH. DUMLUPINAR CD. KILIÇOĞLUDANIŞTOWERS SİT. D BL BLOK NO: 16 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Girişimci İş Adamları Derneği", "kind": "place", "address": "MUHİTTİN MAH. HACI SALİH SK. SEZER APT NO:18/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Atatürkçü Düşünce Derneği Çorlu Şubesi", "kind": "place", "address": "NUSRATİYE MAH. KARADENİZ - CADDE Dış Kapı No:40 İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Uzunköprü Kültürünü Yayma ve Yaşatma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. ATATÜRK BLV. MERKEZ ÇARŞI SİT. NO: 15 59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ordulular Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. YUNUS EMRE ARALIĞI SK. İSMAİL KAYAN APT. SİTESİ. NO:24/B-2 PK:59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ordu İli Aybastı İlçesi Hisarcık Köyü Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. YENİEVLER 4. SK. ÇATALKAYA APT. SİT. NO: 24 / 3 59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sinoplular Kültür Dayanışma ve Yardımlaşma Derneği", "kind": "place", "address": "CEMALİYE MAH. DERE MEYDANI NO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sanat Merkezi ve Müzik Derneği", "kind": "place", "address": "ESENTEPE MAH. ÇAMLIBEL-CADDE DISKAPINO:8 -EMLAK KONUTLARI TİCARET MERKEZ- İÇKAPINO:18 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kamu Yararına Çalışan Türkiye Polis Emeklileri Sosyal Yardım Derneği Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAHALLESİ MAH. HÜLYA SOKAK CD. ÖNSİPAHİ OĞLU İŞ MERKEZİ BLOK NO: 6 / 1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sivaslılar Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. DERİNYOL-SOKAK DISKAPINO:7 B-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türk Hava Kurumu Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. KUMYOL - CADDE Dış Kapı No:77 M.KUMYOL APT İç Kapı No: 6 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlim Kültür ve Sosyal Hizmetler Derneği", "kind": "place", "address": "HATİP MAH. ÖZBEK-CADDE DISKAPINO:11 -ÖZEL ÇAMLICA YURDU- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Reşadiye Mahallesi Yardımlaşma Güzelleştirme ve Koruma Derneği", "kind": "place", "address": "REŞADİYE MAH. SONBAHAR-SOKAK DISKAPINO:45 B--ÖZDİLER APT- İÇKAPINO:- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Lions Derneği", "kind": "place", "address": "HÜRRİYET MAH. ERİM SK. SAKLIKONAKLAR SİTESİ. NO:5/E/2 PK:59860 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Rotary Kulübü Derneği", "kind": "place", "address": "REŞADİYE MAH. 5. SK. ATATÜRK BUL. SİT. NO: 2 / 5 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Yardım Sevenler Derneği Çorlu Şubesi", "kind": "place", "address": "CEMALİYE MAH. ABİDİN EFENDİ-SOKAK DISKAPINO:9 -BİLGİN-A İÇKAPINO:6 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Hayrabolulular Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞHT.PİLOT ULAŞ TÜRK CD. NO: 13 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Mali Müşavirler Muhasebeciler Birliği Derneğimali Müşavirler Muhasebeciler Birliği Çorlu Şubesi", "kind": "place", "address": "ÇOBANÇEŞME MAH. YALÇINTEPE-SOKAK DISKAPINO:27 -- İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İş İnsanları ve Sanayiciler Derneği", "kind": "place", "address": "KAZİMİYE MAH. OMURTAK CD. AKIN APT. SİT. KAT:3 BLOK NO: 20 / 14 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Samsunlular Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. ALİ PAŞA CD. ÇARDAKLI ÇEŞME KARŞISI SİT. NO: 14 / B ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Avcılar Derneği", "kind": "place", "address": "REŞADİYE MAH. GÖLCÜK MEYDANI SK. NO: 36 / 1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Süleymaniye Cami Yaşatma ve Güzelleştirme Derneği", "kind": "place", "address": "MUHİTTİN MAH. ÇORLU MÜFTÜLÜK KÜTÜPHANESİ 0", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçesi Hizmet Birimlerini Destekleme ve Yardım Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI CD. NO:32 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Sakatlar Derneği Çorlu Şubesi", "kind": "place", "address": "GÖLCÜK MEYDANI BELEDİYE DÜKKANLARI CD. NO: NO.2 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Eğitim Derneği", "kind": "place", "address": "KAZIMİYE MAH. OMURTAK CAD. SEZER İŞ MERKEZİ NO:13", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Balkan Göçmenleri İktisadi Sosyal Kültürel Araştırma ve Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAHALLESİ ŞEHİT TEĞMEN YAVUZER CADDESİ ARCA İŞ MERKEZİ . NO: 84", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Eğitim Tarih ve Kültür Hizmetlerine Yardım Derneği", "kind": "place", "address": "KAZIMİYE MAH. AŞIK VEYSEL-SOKAK DISKAPINO:10 -- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Çanakkaleliler Yardımlaşma Derneği", "kind": "place", "address": "MUHİTTİN MAH. ATATÜRK BULVARI SÖNMEZ APT NO:25/1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Edirneliler Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI CAD. ÇUKURÇEŞME SK. 1. SK 20", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Nakliyeciler ve Nakliye Komisyoncuları Derneği", "kind": "place", "address": "MUHİTTİN MAH. KAMYON GARAJI NO:1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Posta Güvercini Sevenler ve Yetiştirenler Derneği", "kind": "place", "address": "ŞEHSİNAN MAH. - ÖMER SEYFETTİN SOK. NO:16 -", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Reşadiye Kültür ve Sanatseverler Derneği", "kind": "place", "address": "KAZİMİYE MAH. OMURTAK CADDESİ NO:22", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yüzüncü Yıl Rotary Kulübü Derneği", "kind": "place", "address": "KAZİMİYE MAH BAHÇELİ EVLER 3. SK ORTA APT .", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Balkan Türk Aydınları Kültür ve Dayanışma Derneği", "kind": "place", "address": "ESENTEPE MAH. ADNAN DOĞU-CADDE DISKAPINO:3 -- İÇKAPINO:438 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Balkan Türkleri Derneği", "kind": "place", "address": "CAMİATİK MAH. HÜSMEN KALFA SOK. AVUKATLAR İŞ MERK 9", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Otobüsçüler Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞEHİT AHMET ÇELEKOĞLU-SOKAK DISKAPINO:42 /1A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kuran Kursu ve Tahsil Çağındaki Öğrencilere Hizmet Derneği", "kind": "school", "address": "ŞEYHSİNAN MAH. FAZIL HÜSNÜ DAĞLARCA CAD. BAHARYOLU SOK. 23 01", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türk Ocakları Derneği Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. HÜLYA-SOKAK DISKAPINO:6 -ONSAPAH O LU AR HANI-ONSIPAHIOGLU IŞ HANI İÇKAPINO:7 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Doğal Kaynakları Sevenler Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. FERHAT KALFA-SOKAK DISKAPINO:21 A-- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kantin İşletmecileri Esnaf Derneği", "kind": "place", "address": "ALİPAŞA MAH. KARA ELMAS-SOKAK DISKAPINO:26 --TUNCA APARTMANI İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlçesi Muhtarları Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYSİNAN MAH. -. ESKİ SANAT OKULU ARALIĞI SOKAK NO.1/D", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Gazeteciler Derneği", "kind": "place", "address": "E-80 KARAYOLU ÜZERİ İSTANBUL AFET DENETİM YANI ÇORLU KISMI RENAULT PLAZA K", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Medya Mensupları Derneği", "kind": "place", "address": "MUHİTTİN MAH. OMURTAK CAD. HACI SALİH SOK. HACI SALİH İŞ MERKEZİ NO:4", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sosyal Gelişim Derneği", "kind": "place", "address": "ZAFER MAHALLESİ - APAYDIN SOKAK 28 1", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Muratlılar Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. - ÇUKUR ÇEŞME SOK. NO:16/B", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kartalspor Taraftarlar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. HÜLYA-SOKAK DISKAPINO:24 A-- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yaş Sebze ve Meyve Komisyoncuları Derneği", "kind": "place", "address": "HIDIRAĞA MAH. SEBZE VE MEYVE HALİ NO:4", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Armutlu Karaca Ahmet Cami Yaptırma ve Yaşatma Derneği", "kind": "place", "address": "HIDIRAĞA MAH. CEVİZLİ SK 22/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Genç Trakyalılar Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. YUNUS EMRE CAD. 9.SOK. 46 -", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Gurbetçiler Derneği", "kind": "place", "address": "MUHİTTİN MAHALLESİ CUMHURİYET MEYDANI BELEDİYE İŞ MERKEZİ NO:28", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Memleket Sevdalıları Derneği Çorlu Şubesi", "kind": "place", "address": "OMURTAK CD. DOĞANLAR İŞ MERKEZİ SİT. NO: 76 / 309 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kadının Sosyal Hayatını Araştırma ve İnceleme Derneği Çorlu Şubesi", "kind": "place", "address": "ESENTEPE MAH. ADNAN DOĞU - CADDE Dış Kapı No:2 E İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Zonguldaklılar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KOCAAĞA-SOKAK DISKAPINO:8 -ARCA APT.-E BLOK İÇKAPINO:Z08 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Şeyhsinan Mahallesi Çınaraltı Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. FERHAT KALFA-SOKAK DISKAPINO:21 -- İÇKAPINO:7 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Amatör Deniz ve Gölet Balıkçılığını Sevenler Derneği", "kind": "place", "address": "REŞADİYE MAH. 3. SK. YENİ EVLER SİTESİ. NO:32 -/-/ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Eski Sanayi Sitesi Çalışanları Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. TEKİRDAĞ-CADDE DISKAPINO:10 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Aslıhanlılar Kültür ve Dayanışma Derneği Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. ARPALIK 1.-SOKAK DISKAPINO:7 --H. ERDONMEZ APT İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kemalettin Mahallesi Güzelleştirme ve Yardımlaşma Derneği", "kind": "place", "address": "KEMALETTİN MAH. FABRİKA ARALIĞI-SOKAK DISKAPINO:3 /1-TUHAN APT- İÇKAPINO:Z10 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Avcılar ve Kopaycılar Derneği", "kind": "place", "address": "HAVUZLAR MAH. BAYRAK SK. 27", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Bulvar Yolu Güzelleştirme Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞEHİT PİLOT ULAŞ TÜRK-CADDE DISKAPINO:10 --KIRIMMAN ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Malatya Arapgirliler Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "MUHİTTİN MAH. --- BAĞ İÇİ SOK. NO 34 BC", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tüm A-1 Belgesi ile Yolcu Taşıyan Şirketler Derneği", "kind": "place", "address": "REŞADİYE MAH. ATATÜRK BLV. NO: 59 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Motorlu Taşıtlar Sürücü Kursları Yardımlaşma ve Dayanışma Derneği", "kind": "school", "address": "KAZIMIYE MAH. OMURTAK CAD. KÜÇÜKLER İŞ MERKEZİ KAT:3", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Emlakçılar Derneği", "kind": "place", "address": "ESENTEPE MAH. KILIÇOĞLU DANIŞ TOWERS SİT. B BLOK NO: 4 / 25 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Önerler Mahallesi Yardımlaşma Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI CAD. DOĞAN APT. NO:44/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Aile Hekimleri Derneği", "kind": "place", "address": "MUHİTTİN MAH. KUMYOL CAD. ARSLAN SOK. AYYILDIZ APT. KAT 3/10", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Sanayi ve İş Dünyası Federasyonu", "kind": "place", "address": "KAZIMİYE MAH. SALİH OMURTAK-CADDE DISKAPINO:20 -GÜRBÜZ AKIN-A İÇKAPINO:7 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hasta Haklarını Koruma Derneği Çorlu Şubesi", "kind": "place", "address": "HÜRRİYET MAH. ATILIM - SOKAK Dış Kapı No:12 E İç Kapı No: 26 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kilikadılılar Kültür ve Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. REFİK SAYDAM CAD. - NO:7", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çağdaş Çorlulular Sosyal Yardımlaşma Derneği", "kind": "place", "address": "HIDIRAĞA MAH. İSTASYON CD. NO: 386 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İmam Hatipliler Derneği", "kind": "school", "address": "ŞEYHSİNAN MAH. KOCAAĞA SK. NO: 9 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tüm Kastamonulular Derneği", "kind": "place", "address": "KAZIMİYE MAH. SELANİK - SOKAK Dış Kapı No:7 İç Kapı No: 7 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Halk Müziğini Sevenler Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞEHİT TEĞMEN YAVUZER-CADDE DISKAPINO:27 --ATBUL APT. İÇKAPINO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Hamidiye Öğrenci Yurdu Yaşatma ve Güzelleştirme Derneği", "kind": "school", "address": "CEMALİYE MAH. DR.HAKKI GÖRENLİ - SOKAK Dış Kapı No:8 İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Emniyet ve Asayiş Hizmetlerini Destekleme Derneği", "kind": "place", "address": "ZAFER MAH. DEVLET HASTANESİ KARŞISI NO:3/A", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Trakyalılar Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI 1.-SOKAK DISKAPINO:22 A--T. ÇAKMA APT. İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Arifiye Hizmet Derneği", "kind": "place", "address": "KEMALETTİN MAH. DERE 3. - SOKAK Dış Kapı No:43 İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hasene İlim Kültür ve Yardımlaşma Derneği", "kind": "place", "address": "HATİP MİMAR SİNAN 6 2 2", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Selimiye Eğitim Hizmetleri Derneği", "kind": "place", "address": "KAZIMİYE MAH. PİRİ REYİS CAD. NO 4", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kırım Tatarları Kültür ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. OMURTAK CD. VAKIF İŞ MERKEZİ BLOK NO: 312 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Marmara İşadamları Yöneticiler ve Yatırımcılar Derneği", "kind": "place", "address": "HIDIRAĞA MAHALLESİ FATİH CAD. NO:107", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kulhimmet Sosyal Yardımlaşma Eğitim ve Kültür Derneği", "kind": "place", "address": "REŞADİYE MAH. FEVZİ ÇAKMAK-CADDE DISKAPINO:18 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Aşçılar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KOCAAĞA SK. ÇORLU İŞ MERKEZİ SİTESİ. NO:18/51 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Müstakil Sanayici ve İşadamları Derneği Tekirdağ Şubesi", "kind": "place", "address": "REŞADİYE MAH. SALİH OMURTAK CD. HEYKEL MEYDANI SİTESİ. NO:103-105 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Hür ve Kabul Edilmiş Masonlar Derneği Trakya Şubesi", "kind": "place", "address": "KAZIMİYE MAH. DUMLUPINAR CD. KILIÇOĞLU DANIŞ TOWERS SİTESİ. B BLOK. NO:6/18/14 PK:59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Dobrucalılar Yardımlaşma Derneği", "kind": "place", "address": "ÇOBANÇEŞME MAH. ESKİ TEKİRDAĞ-CADDE DISKAPINO:47 B-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Genç Taraftarlar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KOCAAĞA SK. BAYOL İŞ MERKEZİ KAT:5 SİTESİ. NO:11/122 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ergene Fırıncılar Yardımlaşma Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞİNASİ KURŞUN CD ŞEHİT AHMET ÇELENKOĞLU SK. NO:27 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Abdülkadir Geylani Kültür ve Yardımlaşma Derneği", "kind": "place", "address": "NUSRATİYE MAH. MAVİLİ BAHÇE 1. SK. NO: 55 / 2 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Doğayı ve Yaşamı Sevenler Derneği", "kind": "place", "address": "NUSRATİYE MAH. 1 KASIM CD. NO: 2 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Öz Çorlu Romanlar Derneği", "kind": "place", "address": "HIDIRAĞA MAH. 4. SK. NO:19 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Lisanslı Gayrimenkul Müşavirleri ve Danışmanları Derneği", "kind": "place", "address": "MUHİTTİN MAH. SALİH OMURTAK-CADDE DISKAPINO:89 --PEKSOY APT. İÇKAPINO:7 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "İlim Yayma Cemiyeti Çorlu Şubesi", "kind": "place", "address": "NUSRATİYE MAH. KOCATEPE - CADDE Dış Kapı No:2 /6İLİM YAYMA CEMİYETİ İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Rizeliler Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞEHİT AHMET ÇELEKOĞLU 1.-SOKAK DISKAPINO:14 A--ÇAĞDAŞ İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya İş Adamları ve Yöneticileri Derneği", "kind": "place", "address": "KAZİMİYE MAH. DUMLUPINAR CD. KILIÇOĞLU RESİDENCE SİT. KAÇAN BALIK REST ÜSTÜ BLOK NO: 2 / 32 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Araştırma Kültür ve Eğitim Derneği", "kind": "place", "address": "REŞADİYE MAH. ATATÜRK BUL.3. SK. NO: 2 / A ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ozanlar Âşıklar Şairler Derneği", "kind": "place", "address": "MUHİTTİN MAH. MAH. ŞİNASİ KURŞUN CD. TUNER APT SİT. B. BLOK NO: 37 / 5 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Doğa ve Hayvan Severler Derneği", "kind": "place", "address": "MUHİTTİN MAH. OMURTAK CD. ASLAN SOKAK ÖZARAR APT. BLOK NO: 32 / 7 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Hanife Ana Eğitim Hizmetleri Derneği", "kind": "place", "address": "ZAFER MAH. G.O.PAŞA CD. NO: 60 / 62 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Dadaşlar Sosyal Kültür ve Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KOCAAĞA-SOKAK DISKAPINO:18 --ÇORLU IŞ MERKEZI İÇKAPINO:367 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Din Gönüllüleri Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. GARAJ 2 SK. GARAJ CAMİ ALTI SİT. NO: 1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Zonguldaklılar Birlik ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. SALİH OMURTAK - CADDE Dış Kapı No:180 GÜR IŞ MERKEZI İç Kapı No: 355 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gerçek Yoga Eğitmenleri Derneği", "kind": "place", "address": "ERSÖZLER ÇARŞISI MAH. YURTSEVER PASAJI SİT. NO: 23/24 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu İlim ve Hizmet Derneği", "kind": "place", "address": "KAZIMİYE MAH. PİRİREİS CD. NO: 4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Van Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. MENEKŞE - SOKAK Dış Kapı No:8 A İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kardelen Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. SALİH OMURTAK-CADDE DISKAPINO:180 -GÜR İŞ MERKEZİ- İÇKAPINO:Z10 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Öz Edirneliler Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI 1.-SOKAK DISKAPINO:20 A-- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Akıl Oyunları Derneği", "kind": "place", "address": "ESENTEPE MAH. ÇAMLIBEL - CADDE Dış Kapı No:8 İç Kapı No: 25 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sarılar Mahallesi Doğayı Koruma ve Güzelleştirme Derneği", "kind": "place", "address": "SARILAR MAH. ÇAMLIK CD. NO: 37 / 1 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Seymen Mahallesi Doğayı Koruma ve Güzelleştirme Derneği", "kind": "place", "address": "SEYMEN MAH. BALLICA CD. NO: 3/1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sıla İlim Kültür Yardımlaşma Derneği", "kind": "place", "address": "KEMALETTİN MAH. TRAFO KARŞISI ESKİ ÇERKEZKÖY CD. NO: 54 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Umudunu Kaybetme Elim Sende Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. İMARET-SOKAK DISKAPINO:3 --KULECİ İŞ MERKEZİ İÇKAPINO:5 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Edirne İlçeleri ve Köyleri Yardımlaşma Dayanışma Kültür Hizmetleri Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. ŞEHİT SEYHAN YILMAZ-SOKAK DISKAPINO:23 D-CENNET- ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Otantik Sahne Sanatları Derneği", "kind": "place", "address": "OLİMPİA İŞ MERKEZİ SALİH OMURTAK CD. NO: 14/11 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Çorumlular Kültür Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ZAFER MAH. ARMADA CİTY 1.ETAP CUMHURİYET BLV. NO: 26 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sinop İli Durağan İlçesi Kızılcapelit Köyü Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "CEMALİYE MAH. METİNER 2.-SOKAK DISKAPINO:6 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Kamp ve Karavan Derneği", "kind": "place", "address": "HÜRRİYET MAH. ÇAMLIBEL CD. K.DANIŞ VİZYON KONAKLARI BLOK NO: 17-21 / 4/A ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Mevlana Camii Yaptırma ve Yaşatma Derneği", "kind": "place", "address": "NUSRATİYE MAH. YENGEÇ SK. NO: 5 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ İş Kadınları Derneği", "kind": "place", "address": "MUHİTTİN MAH. TÜTÜNCÜ CD. NO: 2 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kuzey Kafkas ve Çerkez Kültür Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KUMYOL-CADDE DISKAPINO:39 --A BLOK ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Beşiktaşlı İş Adamları Derneği", "kind": "place", "address": "HATİP MAH. ALİ OSMAN ÇELEBİ - BULVAR Dış Kapı No:108 AA İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Özel Güvenlik Yardımlaşma Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞİNASİ KURŞUN 18.-SOKAK DISKAPINO:7 1-- İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Profesyonel Gastronomi ve Aşçılar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. ATATÜRK-BULVAR DISKAPINO:66 -MERKEZ APT. B BLOK- İÇKAPINO:Z01 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Ünvansız Gönüllüler Derneği", "kind": "place", "address": "KAZIMİYE MAH. YAKUT - SOKAK Dış Kapı No:36 ONAT PLAZA İç Kapı No: 3 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Otizm ve Özel Bireyleri Destekleme Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK-CADDE DISKAPINO:143 -VAKIF HA MERKEZL-VAKIFLAR IŞ MERKEZI ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Şanlıurfalılar Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK - CADDE Dış Kapı No:143 VAKIFLAR İŞ MERKEZİ İç Kapı No: B10 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kemalettin Mahallesi Kocatepe Camii ve Kuran Kursu Yaptırma ve Yaşatma Derneği", "kind": "place", "address": "CEMALİYE MAH. METİNER-SOKAK DISKAPINO:5 A--H.BORA ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Kötü Alışkanlıklardan Kurtulma ve İslam Ahlakını Yaşatma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SANAYİ ÇARŞISI 1.-SOKAK DISKAPINO:13 -- İÇKAPINO:3 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Trakya Sevdalıları Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK-CADDE DISKAPINO:143 -- İÇKAPINO:117 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ayşin Bedri Selvi Kültür Sanat Derneği", "kind": "place", "address": "ALİPAŞA MAH. SÜLÜN - CADDE Dış Kapı No:9 İç Kapı No: 2 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yenice Mahallesi Siteler Derneği", "kind": "place", "address": "YENİCE MAH. 30 AĞUSTOS 1.-SOKAK DISKAPINO:6 /88-ONURKENT-770- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trak Motosiklet Kulübü Derneği", "kind": "place", "address": "CEMALİYE MAH. SALİH OMURTAK-CADDE DISKAPINO:234 -KÜÇÜKLER- İÇKAPINO:245 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Emniyet Hizmetlerini Destekleme ve Güçlendirme Derneği", "kind": "place", "address": "ZAFER MAH. ACENTE 1.-SOKAK DISKAPINO:1 -YÖNETİM- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Gülden Kaya Sanat Araştırma ve Eğitim Derneği", "kind": "place", "address": "ESENTEPE MAH. ÇAMLIBEL-CADDE DISKAPINO:8 -- İÇKAPINO:16 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Paşagücü Gençlik Spor Kulübü Derneği", "kind": "place", "address": "MUHİTTİN MAH. ACUN-SOKAK DISKAPINO:10 B-İREM-İREN A BLOK İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Amatör Kulüpler Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. HÜLYA-SOKAK DISKAPINO:6 --ÖNSİPAHİOĞLU İŞ MRK. İÇKAPINO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Edirneliler Derneği", "kind": "place", "address": "CEMALİYE MAH. SALİH OMURTAK - CADDE Dış Kapı No:272 ERSOZLER APT. İç Kapı No: Z31 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Esnaf Girişim Derneği", "kind": "place", "address": "CEMALİYE MAH. SALİH OMURTAK-CADDE DISKAPINO:272 --ERSOZLER APT. İÇKAPINO:463 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Kara Gün Dostu Derneği", "kind": "place", "address": "MUHİTTİN MAH. BAĞLARİÇİ 1.-SOKAK DISKAPINO:11 B--KAŞIKOĞLU APT. İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yerel Yönetimleri Geliştirme Derneği", "kind": "place", "address": "KEMALETTİN MAH. İSTİKLAL MARŞI - CADDE Dış Kapı No:60 CGK9 İç Kapı No: 3 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Küçük Mucitler Bilim Derneği", "kind": "place", "address": "ESENTEPE MAH. SANCAK-CADDE DISKAPINO:2 -- İÇKAPINO:9 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Doğada Yaşam Kamp ve Karavan Derneği", "kind": "place", "address": "CEMALİYE MAH. AKINCILAR-CADDE DISKAPINO:14 --DAYANIKLI APT. İÇKAPINO:6 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Kayserililer Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. PAPATYA 1.-SOKAK DISKAPINO:14 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Hıdırağa Gençlik Taraftarlar Derneği", "kind": "place", "address": "HIDIRAĞA MAH. ÇİÇEK 2.-SOKAK DISKAPINO:23 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yaratıcı Drama ve Sanat Derneği", "kind": "place", "address": "HÜRRİYET MAH. BİLECİK 1. - SOKAK Dış Kapı No:7 /2AB BLOKUZUNÇAM KONUTLARI İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Ehli Beyt İlim ve Kültür Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI 2. 3. ARALIK-SOKAK DISKAPINO:27 -- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya İmece Düşünce ve Araştırma Derneği", "kind": "place", "address": "REŞADİYE MAH. SALİH OMURTAK-CADDE DISKAPINO:119 --İHSAN YEĞEN İŞ MERKEZİ İÇKAPINO:10 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Medya ve İletişim Mensupları Derneği", "kind": "place", "address": "REŞADİYE MAH. KUMYOL-CADDE DISKAPINO:29 --AKDOĞAN PASAJI İÇKAPINO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yeni Şehir Kulübü Derneği", "kind": "place", "address": "REŞADİYE MAH. İMARET-SOKAK DISKAPINO:3 --KULECİ İŞ MERKEZİ İÇKAPINO:5 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tasarı ve İzlem Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KUMYOL-CADDE DISKAPINO:96 --ÖMÜR APT İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Evcil ve Kümes Hayvanları Severler Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KARANFİL 3.-SOKAK DISKAPINO:58 /1A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Müzisyenler Dayanışma Derneği", "kind": "place", "address": "CEMALİYE MAH. DR.ÖMER TANSUĞ-SOKAK DISKAPINO:1 A-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Büyük Ağrı Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "CEMALİYE MAH. BALIK PAZARI-CADDE DISKAPINO:30 --YURTSEVERLER ÇARŞISI İÇKAPINO:233 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Malatyalılar Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "MUHİTTİN MAH. ADNAN KAHVECİ-CADDE DISKAPINO:27 -29A--SAÇAR VE KULA APT İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Antikacılar Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK-CADDE DISKAPINO:143 --VAKIFLAR İŞ MERKEZİ İÇKAPINO:B20 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Erzurumlu İş İnsanları Derneği", "kind": "place", "address": "HATİP MAH. ŞAMDAN-SOKAK DISKAPINO:6 -- İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Günebakan Rotary Derneği", "kind": "place", "address": "CEMALİYE MAH. HAKKI EFENDİ-SOKAK DISKAPINO:3 -- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Özel Mesleki Eğitim Derneği", "kind": "place", "address": "TÜRKGÜCÜ OSB MAH. YILMAZ ALPASLAN-CADDE DISKAPINO:6 /2-- İÇKAPINO: ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Semerkand Gönüllüleri Derneği", "kind": "place", "address": "HATİP MAH. KOŞUBAYIRI-SOKAK DISKAPINO:16 --SEMERKAND KÜLTÜR MERKEZI İÇKAPINO:1 ÇORLU/TEKİRDAĞ", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Konyalılar Sosyal Yardımlaşma Derneği", "kind": "place", "address": "NUSRATİYE MAH. UĞUR MUMCU - CADDE Dış Kapı No:23 B İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Şehit Metin Arslan Kız Anadolu İmam Hatip Lisesi Mezunları ve Mensupları Derneği", "kind": "school", "address": "CEMALİYE MAH. AKINCILAR ARALIĞI - SOKAK Dış Kapı No:4 B İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya Anadolu İş İnsanları ve Girişimcileri Derneği", "kind": "place", "address": "NUSRATİYE MAH. 1 KASIM - CADDE Dış Kapı No:1 /1B BLOKÇETIN APT İç Kapı No: 1 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Hakikat Derneği", "kind": "place", "address": "HAVUZLAR MAH. BEYAZGÜL - SOKAK Dış Kapı No:50 AMERHABA ALTINDAĞ APT İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Balkan Göçmenleri Derneği", "kind": "place", "address": "HAVUZLAR MAH. YENİDOĞAN - CADDE Dış Kapı No:11 B İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yüzüncü Yıl Rotaract Derneği", "kind": "place", "address": "TÜRKGÜCÜ OSB MAH. YILMAZ ALPASLAN - CADDE Dış Kapı No:5 /1SS ÇORLU GIDA TOP KOOP. İç Kapı No: 6 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Sinop İli Durağan İlçesi Yukarı Karacaören Köyü Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "NUSRATİYE MAH. FİLBAHAR - SOKAK Dış Kapı No:17 A İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Emekli Uzman Erbaşlar Derneği Tekirdağ Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. HÜSMEN KALFA - SOKAK Dış Kapı No:5 AVUKATLAR İŞ MERKEZİ İç Kapı No: 59 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Malkaralılar Derneği", "kind": "place", "address": "CEMALİYE MAH. ESEN 2. - SOKAK Dış Kapı No:12 A İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Asel Sanat ve Müzik Derneği", "kind": "place", "address": "CEMALİYE MAH. DR.TEKİN GÜRMEN - SOKAK Dış Kapı No:5 -7 İç Kapı No: 5 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Umayana Gebe ve Lohusa Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KAZIMİYE MAH. DUMLUPINAR - CADDE Dış Kapı No:6 /18C İç Kapı No: 32 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Trakya ve Rumeliler Kültür Dayanışma Derneği", "kind": "place", "address": "MUHİTTİN MAH. SALİH OMURTAK - CADDE Dış Kapı No:83 İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Kütahyalılar Kültür Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. ŞEHİT İRFAN ATASAYAR - SOKAK Dış Kapı No:15 BGÜNDÜZLÜ APT İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Umudum Sensin Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. KOCAAĞA - SOKAK Dış Kapı No:9 HAŞIM SÜREL İŞ MERKEZİ İç Kapı No: 576 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çocuk Sünneti Farkındalık Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK - CADDE Dış Kapı No:143 VAKIFLAR İŞ MERKEZİ İç Kapı No: 412 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkiye Beyazay Derneği Çorlu Şubesi", "kind": "place", "address": "ŞEYHSİNAN MAH. HACI SALİH - SOKAK Dış Kapı No:3 GÜRGÜN İŞ MERKEZİ İç Kapı No: 340 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Yükseköğretim Kurumları Yaptırma Yaşatma ve Destekleme Derneği", "kind": "place", "address": "ALİPAŞA MAH. BAYDAR - SOKAK Dış Kapı No:7 İç Kapı No: 18 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Birliğe Doğru İlim Kültür ve Sosyal Yardımlaşma Derneği", "kind": "place", "address": "REŞADİYE MAH. ŞEHİT PİLOT ULAŞ TÜRK - CADDE Dış Kapı No:9 AGÜNAYDIN APT. İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Tekirdağ Vanlılar İli ve İlçeleri Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. FABRİKA - SOKAK Dış Kapı No:12 ACEMAL POYRAZ APT. İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Önerler Mahallesi Kültür Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "ÖNERLER MAH. İSTİKBAL - SOKAK Dış Kapı No:25 İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Uluslararası Esnaf Birliği Tekirdağ Şubesi", "kind": "place", "address": "CEMALİYE MAH. ZAFER - SOKAK Dış Kapı No:7 İç Kapı No: 1 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Teknik Satın Alma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAH. ŞEHİT PİLOT İHSAN AKSOY - SOKAK Dış Kapı No:1 İSMAIL CIN IŞ MERKEZI İç Kapı No: 446 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Sinop İli Durağan İlçesi Olukbaşı ve Çevre Köyleri Yardımlaşma Kültür Derneği", "kind": "place", "address": "CEMALİYE MAH. DR.TEKİN GÜRMEN - SOKAK Dış Kapı No:6 C İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Marmara Balkan Göçmen Dernekleri Federasyonu", "kind": "place", "address": "ŞEYHSİNAN MAH. SALİH OMURTAK - CADDE Dış Kapı No:143 VAKIFLAR İŞ MERKEZİ İç Kapı No: 305 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Saray Posta Güvercini Sevenler Derneği", "kind": "place", "address": "CEMALİYE MAH. FEHMİ BEY - SOKAK Dış Kapı No:21 İç Kapı No: 1 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Şanlıurfalılar Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. İMARET - SOKAK Dış Kapı No:3 KULECİ İŞ MERKEZİ İç Kapı No: 4 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Gençlerini Koruyan ve Yaşatanlar Derneği", "kind": "place", "address": "REŞADİYE MAH. YUNUS EMRE 2. - SOKAK Dış Kapı No:7 A İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Türkgücü OSB", "kind": "place", "lat": 41.122437, "lon": 27.847245, "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Yeni Sanayi Sitesi", "kind": "office", "lat": 41.147712, "lon": 27.842445, "address": "Zafer Mahallesi Şehit Yüzbaşı Yücel Kenter Caddesi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}
+{"name": "Eski Sanayi Sitesi", "kind": "office", "lat": 41.160444, "lon": 27.78969, "address": "Şeyhsinan Mahallesi Tekirdağ Caddesi", "town": "Çorlu", "source": "ulasav.csb.gov.tr"}

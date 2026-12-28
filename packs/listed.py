@@ -398,13 +398,14 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
             else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
             if not (w <= lo <= e and s <= la <= n): continue
         elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''
-        twin = known.find(name, kind, la, lo, '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60); ref = twin[4] if twin else None
+        twin = known.find(name, kind, la, lo, '' if r['brand'] else r['city'] or '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60); ref = twin[4] if twin else None
         # Haritadaki bir yer, listenin iki şubesinin birden karşılığı olamaz.
         if twin and ref in used and metres(la, lo, *used[ref]) > 60: twin = None
         if twin:
             if ref not in used: merged.append((ref, name, street, number, r['also'])); used[ref] = (la, lo); chains.add(name, kind, *twin[2:4], ref)
             count['zaten var'] += 1; continue
-        ref = known.next + len(fresh); fresh.append((kind, name, street, number, la, lo, level, r['city'], r['also'])); known.add(name, kind, la, lo, '', ref, level); used[ref] = (la, lo); chains.add(name, kind, la, lo, ref); count['eklenen'] += 1
+        ref = known.next + len(fresh); fresh.append((kind, name, street, number, la, lo, level, (r['city'] or '').split('/')[-1], r['also']))  # "Gölcük/Kocaeli": aramada il görünür
+        known.add(name, kind, la, lo, '' if r['brand'] else r['city'] or '', ref, level); used[ref] = (la, lo); chains.add(name, kind, la, lo, ref); count['eklenen'] += 1
     if log := os.environ.get('LISTED_LOG'):  # adresi bulunamayanların dökümü, listeleri düzeltirken bakmak için
         with open(log, 'w', encoding='utf8') as f: f.writelines('\t'.join(m) + '\n' for m in missed)
     say('listeler', len(rows), dict(count)); return fresh, merged, chains

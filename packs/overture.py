@@ -146,10 +146,14 @@ class Doors:
 
 # ---------------------------------------------------------------- yinelenenler
 FILLER = {'cafe', 'kafe', 'coffee', 'kahve', 'restaurant', 'restoran', 'lokantasi', 'market', 'marketi', 'magazasi', 'sube', 'subesi', 'bar', 'pub', 'hotel', 'otel', 'oteli', 've', 'and', 'the', 'co', 'inc', 'llc', 'ltd', 'sti', 'as', 'tic', 'san', 'shop', 'store', 'atm', 'eczanesi', 'eczane',
-          'pharmacy', 'kuafor', 'salonu', 'cadde', 'avm', 'turkiye', 'bistro', 'house', 'roastery', 'official'}
+          'pharmacy', 'kuafor', 'salonu', 'cadde', 'avm', 'turkiye', 'bistro', 'house', 'roastery', 'official', 'ozel'}
 
 
 INSTITUTION = {'health', 'school', 'transit', 'sight', 'park', 'library'}
+# Kurumun türünü söyleyen sözcükler: adı bunlardan başka iki sözcükte tutan iki okul iğnesi, 45 metreden uzak da olsa aynı okuldur.
+SORTS = set('okulu ilkokulu ilkogretim ortaokulu lisesi anaokulu anadolu mesleki teknik imam hatip fen kiz erkek koleji kolej universitesi fakultesi hastanesi devlet merkezi saglik aile mezarligi parki muzesi kutuphanesi halk school elementary primary middle high college university hospital clinic park museum library public community center centre grundschule gymnasium schule ecole lycee college colegio escuela scuola istituto szkola podstawowa '
+            'vergi dairesi mudurlugu baskanligi belediyesi belediye ilce il milli egitim tapu nufus adliyesi kaymakamligi valiligi emniyet polis amirligi jandarma karakolu muhtarligi mahallesi mahalle noterligi noteri hizmet binasi '
+            'toplum agiz dis camii cami mescidi ziraat odasi ofisi'.split())
 MOSQUE = {'camii', 'cami', 'mescidi', 'mescit'}
 # Adın ya da türün söylediği iş: "Fatih Otel" ile "Fatih Eczanesi"nin ayırt edici sözcüğü aynıdır ama ikisi ayrı yerdir.
 TRADE = {w: t for t, names in dict(eat='cafe kafe coffee kahve restaurant restoran lokantasi bar pub bistro roastery kebap pide firin pastanesi', shop='market marketi magazasi shop store', stay='hotel otel oteli motel pansiyon', drugs='eczanesi eczane pharmacy', cash='atm',
@@ -168,6 +172,7 @@ class Known:
     def shape(self, name, town=''):
         """(bitişik yazılışı, ayırt edici sözcükler): "Hidden Back Coffee Yalova" → {hidden, back}."""
         words = re.findall(r'[^\W_]+', self.fold(name)); place = set(re.findall(r'[^\W_]+', self.fold(town))); core = frozenset(w for w in words if w not in FILLER and w not in place)
+        if place and core <= SORTS: core = frozenset(w for w in words if w not in FILLER)  # "Nilüfer Vergi Dairesi": ilçe adı atılırsa geriye ayırt eden bir şey kalmaz
         return ''.join(words), core or frozenset(words)
 
     @staticmethod
@@ -202,9 +207,9 @@ class Known:
             return any(mine and not any(other in FITS.get(t, (other,)) for t in mine) for mine, other in ((said - e[5], e[1]), (e[7] - trade, kind)))
         def part(small, e):
             """Birinin adı ötekinin içindeyse: "Hidden Back" ile "Hidden Back Roastery". Çevrede çok geçen sözcük ("Gemlik") bir yeri anlatmaya yetmez."""
-            if apart(e) or not near(e, 120 if loose else 45): return False
+            if apart(e) or not near(e, 120 if loose or kind in INSTITUTION and e[1] == kind and len(small - SORTS) > 1 else 45): return False
             close = near(e, 45) and e[1] == kind
-            if not close and (not loose or (len(small) < 2 and (len(min(small)) < 7 or not trade & e[5]))): return False
+            if not close and (not (loose or kind in INSTITUTION) or (len(small) < 2 and (len(min(small)) < 7 or not trade & e[5]))): return False
             return sum(small <= o[0] for at in around for o in min((self.word.get((at, w), ()) for w in small), key=len)) <= (6 if close else 3)
         if free and (mine := [e for at in around for key in keys for e in self.same.get((at, key), ()) if (e[6] == tight or not apart(e)) and near(e, 250 if loose else 90 if e[1] == kind else 60) and free(e)]):
             return min(mine, key=lambda e: math.hypot(e[2] - la, (e[3] - lo) * k))

@@ -32,3 +32,8 @@
 {"name": "Kerimbey Apart", "kind": "hotel", "address": "Kumla Mahallesi Abdullah Aslan Caddesi No:129 Gemlik/Bursa", "town": "Gemlik", "also": ["Kerimbey Apart Otel"], "source": "otel kaydı"}
 {"name": "Yeşil Pera Pansiyon", "kind": "hotel", "address": "Kurtoğlu Mahallesi 1. Yeşil Caddesi No:37/1A Yıldırım/Bursa", "town": "Yıldırım", "also": ["Pera Pansiyon"], "source": "otel kaydı"}
 {"name": "Setbaşı Kule Pansiyon", "kind": "hotel", "address": "Namazgah Caddesi No:72 Yıldırım/Bursa", "town": "Yıldırım", "also": ["Kule Pansiyon"], "source": "otel kaydı"}
+{"name": "İznik Rehberlik ve Araştırma Merkezi", "kind": "school", "address": "Çakırca Mah. Çakırca Sok. No:2 İznik/Bursa", "town": "İznik/Bursa", "also": ["İznik RAM"], "source": "kurumun kendi adresi"}
+{"name": "Şehit Selcan Akbaş Ortaokulu", "kind": "school", "address": "Hüdavendigar Mah. 2. Hoşdere Sok. No:2 Osmangazi/Bursa", "town": "Osmangazi/Bursa", "source": "kurumun kendi adresi"}
+{"name": "Köprühisar Atatürk Ortaokulu", "kind": "school", "address": "Köprühisar Mah. Köprühisar Sok. No:41 Yenişehir/Bursa", "town": "Yenişehir/Bursa", "source": "kurumun kendi adresi"}
+{"name": "Özel Bursa Kozalak Anaokulu", "kind": "school", "address": "Bağlaraltı Mah. A163. Sok. No:2/A Yıldırım/Bursa", "town": "Yıldırım/Bursa", "also": ["Kozalak Anaokulu"], "source": "MEB okul listesi"}
+{"name": "Le Chalet Uludağ", "kind": "hotel", "address": "Oteller Bölgesi, 16370 Uludağ Osmangazi/Bursa", "town": "Osmangazi/Bursa", "also": ["Le Chalet Yazıcı"], "source": "otelin ilanı"}

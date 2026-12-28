@@ -8,7 +8,7 @@
 {"name": "Efes (Ephesos) Oktagon", "kind": "sight", "lat": 37.938844, "lon": 27.341338, "address": "Atatürk Mah. Efes Üst Kapı Mevkii", "town": "Selçuk", "source": "acikveri.bizizmir.com"}
 {"name": "Erythrai (Ildırı) Antik Yerleşimi", "kind": "sight", "lat": 38.382776, "lon": 26.480677, "address": "Ildır Mah. 30008 Sokak", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
 {"name": "Foça Ören Yeri", "kind": "sight", "lat": 38.66981, "lon": 26.752313, "address": "Atatürk Mah. Aşıklar No:13", "town": "Foça", "source": "acikveri.bizizmir.com"}
-{"name": "Gryneion Antik Kenti", "kind": "sight", "lat": 38.876928, "lon": 27.062419, "address": "Hacıömerli Mah. Çanakkale", "town": "Aliağa", "source": "acikveri.bizizmir.com"}
+{"name": "Gryneion Antik Kenti", "kind": "sight", "address": "Hacıömerli Mah. Çanakkale", "town": "Aliağa", "source": "acikveri.bizizmir.com"}
 {"name": "İpeklikuyu Höyüğü", "kind": "sight", "lat": 38.446188, "lon": 27.221127, "address": "Mevlana Mah. Ord. Prof. Dr. Muhiddin Erel", "town": "Bornova", "source": "acikveri.bizizmir.com"}
 {"name": "Kadifekale Ören Yeri", "kind": "sight", "lat": 38.413678, "lon": 27.145436, "address": "Kadifekale Mah. Rakım Elkutlu No:306", "town": "Konak", "source": "acikveri.bizizmir.com"}
 {"name": "Karaköse (Karakisse) Harabeleri", "kind": "sight", "lat": 38.092667, "lon": 26.946913, "address": "Payamlı Mah. Baraj No:13/1", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
@@ -78,7 +78,7 @@
 {"name": "Bergama Anaokulu", "kind": "school", "lat": 39.109176, "lon": 27.167206, "address": "Bahçelievler Mah. Sümer No:2/B", "town": "Bergama", "source": "acikveri.bizizmir.com"}
 {"name": "Bergama Bağımsız Anaokulu", "kind": "school", "lat": 39.1081, "lon": 27.190371, "address": "Atatürk Mah. Adnan Saygun No:1", "town": "Bergama", "source": "acikveri.bizizmir.com"}
 {"name": "Bergama Necla-Mithat ÖZTÜRE Anaokulu", "kind": "school", "lat": 39.117273, "lon": 27.198125, "address": "İslamsaray Mah. 930 Sokak No:2/2", "town": "Bergama", "source": "acikveri.bizizmir.com"}
-{"name": "Beyaz Köşk Anaokulu", "kind": "school", "lat": 38.387388, "lon": 27.044424, "address": "Teleferik Mah. Sakarya", "town": "Balçova", "source": "acikveri.bizizmir.com"}
+{"name": "Beyaz Köşk Anaokulu", "kind": "school", "address": "Teleferik Mah. Sakarya", "town": "Balçova", "source": "acikveri.bizizmir.com"}
 {"name": "Bilfen Güzelbahçe Anaokulu", "kind": "school", "lat": 38.362272, "lon": 26.888979, "address": "Çelebi Mah. 435 Sokak No:8", "town": "Güzelbahçe", "source": "acikveri.bizizmir.com"}
 {"name": "Bilnet Okulları Karşıyaka Kampüsü Anaokulu", "kind": "school", "lat": 38.543119, "lon": 27.028119, "address": "29 Ekim Mah. Ova No:27", "town": "Menemen", "source": "acikveri.bizizmir.com"}
 {"name": "Buca Cengiz Sani Anaokulu", "kind": "school", "lat": 38.382466, "lon": 27.142398, "address": "Seyhan Mah. 550 Sokak No:1", "town": "Buca", "source": "acikveri.bizizmir.com"}
@@ -3391,7 +3391,7 @@
 {"name": "Seferihisar Belediyesi", "kind": "office", "lat": 38.197435, "lon": 26.840762, "address": "Camikebir Mah. 52/1 Sokak No:14", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Seferihisar Belediyesi Şantiye Binası", "kind": "office", "lat": 38.081766, "lon": 26.950745, "address": "Bengiler Mah. Cumhuriyet No:13", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Seferihisar Belediyesi Ürkmez Hizmet Noktası", "kind": "office", "lat": 38.079596, "lon": 26.956114, "address": "Bengiler Mah. 6202 Sokak No:9d", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
-{"name": "Seferihisar Duzce", "kind": "office", "lat": 38.241065, "lon": 26.816313, "address": "Düzce Mah. Seferihisar Duzce", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
+{"name": "Seferihisar Duzce", "kind": "office", "address": "Düzce Mah. Seferihisar Duzce", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Seferihisar Gasilhane Şefliği", "kind": "place", "lat": 38.19568, "lon": 26.844784, "address": "Hıdırlık Mah. Necat Hepkon No:40", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Seferihisar İtfaiye İstasyonu", "kind": "place", "lat": 38.193443, "lon": 26.84519, "address": "Hıdırlık Mah. Kocaçay No:2", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Seferihisar Kurs Merkezi", "kind": "school", "lat": 38.194589, "lon": 26.839109, "address": "Hıdırlık Mah. 80.Yıl Cumhuriyet No:1", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
@@ -4573,7 +4573,7 @@
 {"name": "İzfaş Özdemir Sabancı Kültür Merkezi", "kind": "place", "lat": 38.42913, "lon": 27.143056, "address": "Mimar Sinan Mah. 9 Eylül No:9/20", "town": "Konak", "source": "acikveri.bizizmir.com"}
 {"name": "İzkent Kültür Merkezi", "kind": "place", "lat": 38.398275, "lon": 27.191894, "address": "Çağdaş Mah. Ali Şir Nevai", "town": "Buca", "source": "acikveri.bizizmir.com"}
 {"name": "İzmir Devlet Türk Dünyası Dans ve Müzik Topluluğu", "kind": "place", "lat": 38.416201, "lon": 27.131792, "address": "Uğur Mah. 848 Sokak No:46", "town": "Konak", "source": "acikveri.bizizmir.com"}
-{"name": "İzmir Devlet Türk Müziği Rakım Elkutlu Sahnesi", "kind": "place", "lat": 38.464299, "lon": 27.211091, "address": "Ergene Mah. Mustafa Kemal No:+90 (232) 504 07 24", "town": "Bornova", "source": "acikveri.bizizmir.com"}
+{"name": "İzmir Devlet Türk Müziği Rakım Elkutlu Sahnesi", "kind": "place", "lat": 38.464299, "lon": 27.211091, "address": "Ergene Mah. Mustafa Kemal No", "town": "Bornova", "source": "acikveri.bizizmir.com"}
 {"name": "İzmir Gösteri Sanatları Merkezi", "kind": "place", "lat": 38.414516, "lon": 27.124737, "address": "Yeşiltepe Mah. Mithatpaşa No:45/B", "town": "Konak", "source": "acikveri.bizizmir.com"}
 {"name": "Karabağlar Belediyesi Bozyaka Kültür Merkezi", "kind": "place", "lat": 38.386941, "lon": 27.123944, "address": "Bozyaka Mah. 3140 Sokak No:23A", "town": "Karabağlar", "source": "acikveri.bizizmir.com"}
 {"name": "Karşıyaka Belediyesi Konservatuarı", "kind": "place", "lat": 38.467277, "lon": 27.120525, "address": "Bahçelievler Mah. 1851/10 Sokak No:3", "town": "Karşıyaka", "source": "acikveri.bizizmir.com"}
@@ -5582,7 +5582,7 @@
 {"name": "Karakuyu Mahallesi Muhtarlığı", "kind": "place", "lat": 38.132196, "lon": 27.236422, "address": "Karakuyu Mah. 7655 Sokak No:19", "town": "Menderes", "source": "acikveri.bizizmir.com"}
 {"name": "Karakuzu Mahallesi Muhtarlığı", "kind": "place", "lat": 38.761728, "lon": 27.107977, "address": "Karakuzu Mah. Palamut No:2B", "town": "Aliağa", "source": "acikveri.bizizmir.com"}
 {"name": "Karalar Mahallesi Muhtarlığı", "kind": "place", "lat": 39.318039, "lon": 27.322027, "address": "Karalar Mah. Karalar Merkez", "town": "Bergama", "source": "acikveri.bizizmir.com"}
-{"name": "Karaman Mahallesi Muhtarlığı", "kind": "place", "lat": 38.16325, "lon": 28.213541, "address": "Karaman Mah. Karaman", "town": "Kiraz", "source": "acikveri.bizizmir.com"}
+{"name": "Karaman Mahallesi Muhtarlığı", "kind": "place", "address": "Karaman Mah. Karaman", "town": "Kiraz", "source": "acikveri.bizizmir.com"}
 {"name": "Karanfil Mahallesi Muhtarlığı", "kind": "place", "lat": 38.390115, "lon": 27.186752, "address": "Karanfil Mah. 1107 Sokak No:2", "town": "Buca", "source": "acikveri.bizizmir.com"}
 {"name": "Karaoba Mahallesi Muhtarlığı", "kind": "place", "lat": 38.117345, "lon": 28.27101, "address": "Karaoba Mah. Gonca No:35", "town": "Beydağ", "source": "acikveri.bizizmir.com"}
 {"name": "Karaorman Mahllesi Mahallesi Muhtarlığı", "kind": "place", "lat": 38.606344, "lon": 27.231749, "address": "Karaorman Mah. Karaorman No:36", "town": "Menemen", "source": "acikveri.bizizmir.com"}
@@ -5630,7 +5630,7 @@
 {"name": "Kırbaş Mahallesi Muhtarlığı", "kind": "place", "lat": 38.117992, "lon": 27.445421, "address": "Kırbaş Mah. 86. Yıl Cumhuriyet No:78A", "town": "Torbalı", "source": "acikveri.bizizmir.com"}
 {"name": "Kırcalar Mahallesi Muhtarlığı", "kind": "place", "lat": 39.321461, "lon": 27.337041, "address": "Kırcalar Mah. Kırcalar Merkez", "town": "Bergama", "source": "acikveri.bizizmir.com"}
 {"name": "Kırıklar Mahallesi Muhtarlığı", "kind": "place", "lat": 38.318353, "lon": 27.31806, "address": "Kırklar Mah. Mevlana No:26A", "town": "Buca", "source": "acikveri.bizizmir.com"}
-{"name": "Kırköy Mahallesi Muhtarlığı", "kind": "place", "lat": 38.229744, "lon": 28.197306, "address": "Kırköy Mah. Mehmet Niğde", "town": "Kiraz", "source": "acikveri.bizizmir.com"}
+{"name": "Kırköy Mahallesi Muhtarlığı", "kind": "place", "address": "Kırköy Mah. Mehmet Niğde", "town": "Kiraz", "source": "acikveri.bizizmir.com"}
 {"name": "Kıroba Mahallesi Muhtarlığı", "kind": "place", "lat": 39.108878, "lon": 26.956401, "address": "Kıroba Mah. Kıroba Demirciler No:48", "town": "Dikili", "source": "acikveri.bizizmir.com"}
 {"name": "Kırtepe Mahallesi Muhtarlığı", "kind": "place", "lat": 38.110916, "lon": 27.887658, "address": "Kırtepe Mah. Köy Meydanı No:1", "town": "Tire", "source": "acikveri.bizizmir.com"}
 {"name": "Kısık Mahallesi Muhtarlığı", "kind": "place", "lat": 38.277793, "lon": 27.186594, "address": "Kısık Mah. 7700 Sokak No:3A", "town": "Menderes", "source": "acikveri.bizizmir.com"}
@@ -6610,7 +6610,7 @@
 {"name": "Tercan Eczanesi", "kind": "pharmacy", "lat": 38.175061, "lon": 27.350608, "address": "METROPOLİS BULV. TORBALI MAH.NO:52/A-35 Torbalı/İzmir", "town": "Torbalı", "source": "acikveri.bizizmir.com"}
 {"name": "Mustafa Fidan Eczanesi", "kind": "pharmacy", "lat": 38.32486, "lon": 27.138488, "address": "DOKUZEYLÜL MAH. HAVACILAR CAD. NO:3/H Gaziemir/İzmir", "town": "Gaziemir", "source": "acikveri.bizizmir.com"}
 {"name": "Nilüfer Eczanesi", "kind": "pharmacy", "lat": 38.4722, "lon": 27.1876, "address": "OSMANGAZİ MAH. 597 SK. NO:52/A Atatürk/İzmir", "town": "Atatürk", "source": "acikveri.bizizmir.com"}
-{"name": "Özgül Eczanesi", "kind": "pharmacy", "lat": 38.468005, "lon": 27.179724, "address": "TEPEKULE MAH. 2108/13 SK. NO:10/A(05300700615) Bayraklı/İzmir", "town": "Bayraklı", "source": "acikveri.bizizmir.com"}
+{"name": "Özgül Eczanesi", "kind": "pharmacy", "lat": 38.468005, "lon": 27.179724, "address": "TEPEKULE MAH. 2108/13 SK. NO:10/A ) Bayraklı/İzmir", "town": "Bayraklı", "source": "acikveri.bizizmir.com"}
 {"name": "Nadide Eczanesi", "kind": "pharmacy", "lat": 38.4021, "lon": 27.1086, "address": "MURAT REİS MH. 201 SK. NO:50/A Hatay/İzmir", "town": "Hatay", "source": "acikveri.bizizmir.com"}
 {"name": "Nil Eczanesi", "kind": "pharmacy", "lat": 38.4718, "lon": 27.1137, "address": "SOĞUKKUYU MH. GİRNE BLV. NO:200/A Gümüşpala/İzmir", "town": "Gümüşpala", "source": "acikveri.bizizmir.com"}
 {"name": "Akademi Eczanesi", "kind": "pharmacy", "lat": 38.473083, "lon": 27.113378, "address": "İmbatlı mah 6076/4 sok. No:5/B Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
@@ -6789,7 +6789,7 @@
 {"name": "Çelik Eczanesi", "kind": "pharmacy", "lat": 38.325706, "lon": 27.132261, "address": "GAZİ MAH. KEMAL REİS CAD. NO:26/B Gaziemir/İzmir", "town": "Gaziemir", "source": "acikveri.bizizmir.com"}
 {"name": "Arzu Tan Eczanesi", "kind": "pharmacy", "lat": 38.376613, "lon": 27.147495, "address": "FIRAT MAH.287/3 SOK. NO:11 Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
 {"name": "Sener Eczanesi", "kind": "pharmacy", "lat": 38.3683, "lon": 27.1431, "address": "649/7 SK. NO:30 GÖKSU MAH. Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
-{"name": "Serra Eczanesi", "kind": "pharmacy", "lat": 38.361415, "lon": 27.14275, "address": "İNÖNÜ MAH. 670/1 SOK. NO:42/A(5340399972) Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
+{"name": "Serra Eczanesi", "kind": "pharmacy", "lat": 38.361415, "lon": 27.14275, "address": "İNÖNÜ MAH. 670/1 SOK. NO:42/A ) Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
 {"name": "Yeni Gültekin Eczanesi", "kind": "pharmacy", "lat": 38.36185, "lon": 27.145138, "address": "682 SOK. NO:13 GEDIZ Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
 {"name": "Bodur Eczanesi", "kind": "pharmacy", "lat": 38.376666, "lon": 27.148573, "address": "FIRAT MAH. 289 SK. NO:37/2A Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
 {"name": "Sedef Eczanesi", "kind": "pharmacy", "lat": 38.367837, "lon": 27.148508, "address": "YEŞİLBAĞLAR MAHALLESİ 637/4 SOKAK NO:(103-107)B Gediz/İzmir", "town": "Gediz", "source": "acikveri.bizizmir.com"}
@@ -7352,7 +7352,7 @@
 {"name": "Bahar Eczanesi", "kind": "pharmacy", "lat": 38.458765, "lon": 27.097947, "address": "BOSTANLI MAH. CEMAL BÜLBÜL SOK. NO:7/B Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
 {"name": "Özgören Eczanesi", "kind": "pharmacy", "lat": 38.468988, "lon": 27.087838, "address": "YALI MAH. 6440/3 SOK. NO:4/D Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
 {"name": "Bengi Eczanesi", "kind": "pharmacy", "lat": 38.469902, "lon": 27.08915, "address": "YALI MAH. OKAN YÜKSEL CAD. NO:23/A Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
-{"name": "Limon Eczanesi", "kind": "pharmacy", "lat": 38.455935, "lon": 27.106563, "address": "BOSTANLI MAH. GİRNE BULVARI NO:51/3B(05060464245) Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
+{"name": "Limon Eczanesi", "kind": "pharmacy", "lat": 38.455935, "lon": 27.106563, "address": "BOSTANLI MAH. GİRNE BULVARI NO:51/3B ) Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
 {"name": "Girne Nehir Eczanesi", "kind": "pharmacy", "lat": 38.4557, "lon": 27.1066, "address": "GIRNE CAD.NO:51/1B  Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
 {"name": "Bostanlı Şükran", "kind": "pharmacy", "lat": 38.459135, "lon": 27.098465, "address": "BOSTANLI MAH. 1735 SK NO:194/B Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
 {"name": "Site Eczanesi", "kind": "pharmacy", "lat": 38.464012, "lon": 27.09018, "address": "ATAKENT MAH.BESTEKAR SADİ HOŞSES SK. NO:40/A Karşıyaka 3/İzmir", "town": "Karşıyaka 3", "source": "acikveri.bizizmir.com"}
@@ -7639,7 +7639,7 @@
 {"name": "Yeni Ufuk", "kind": "pharmacy", "lat": 38.403501, "lon": 27.164975, "address": "Ufuk Mh. 897 Sk. No:6/A Evka 1/İzmir", "town": "Evka 1", "source": "acikveri.bizizmir.com"}
 {"name": "Tijen", "kind": "pharmacy", "lat": 38.402664, "lon": 27.163287, "address": "Çakmak Cd. No:196 İşçievleri Ufuk Karakol Yanı Evka 1/İzmir", "town": "Evka 1", "source": "acikveri.bizizmir.com"}
 {"name": "Büşra Eczanesi", "kind": "pharmacy", "lat": 38.368956, "lon": 27.126423, "address": "KARABAĞLAR İLÇESİ YUNUS EMRE MAH. 4229 SOK. NO:46/A Karabağlar/İzmir", "town": "Karabağlar", "source": "acikveri.bizizmir.com"}
-{"name": "Furkan Kuznek Eczanesi", "kind": "pharmacy", "lat": 38.457332, "lon": 27.110907, "address": "AKSOY MH.1671 SK. NO:117/5 (0554 434 05 15) Karşıyaka 1/İzmir", "town": "Karşıyaka 1", "source": "acikveri.bizizmir.com"}
+{"name": "Furkan Kuznek Eczanesi", "kind": "pharmacy", "lat": 38.457332, "lon": 27.110907, "address": "AKSOY MH.1671 SK. NO:117/5 ) Karşıyaka 1/İzmir", "town": "Karşıyaka 1", "source": "acikveri.bizizmir.com"}
 {"name": "Güngör", "kind": "pharmacy", "lat": 38.470079, "lon": 27.105742, "address": "Dedebaşı Mh. 6120 Sk. No:8/G Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
 {"name": "Örnekköy Eczanesi", "kind": "pharmacy", "lat": 38.473134, "lon": 27.113217, "address": "İMBATLI MH. 6076/4 SK. NO:5/E Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
 {"name": "Anıt Eczanesi", "kind": "pharmacy", "lat": 38.477822, "lon": 27.140901, "address": "ORG. NAFİZ GÜRMAN MAH. ATATÜRK CAD. NO:270/B Gümüşpala/İzmir", "town": "Gümüşpala", "source": "acikveri.bizizmir.com"}
@@ -7779,17 +7779,17 @@
 {"name": "Merve Polat Eczanesi", "kind": "pharmacy", "lat": 38.469617, "lon": 27.129583, "address": "EMEK MH. 7233 SK. NO:38/A Gümüşpala/İzmir", "town": "Gümüşpala", "source": "acikveri.bizizmir.com"}
 {"name": "Yazgan Eczanesi", "kind": "pharmacy", "lat": 39.091322, "lon": 27.349776, "address": "FATIH MAH. M.AKIF ERSOY CAD. NO:29/A    KINIK-IZMIR Kınık/İzmir", "town": "Kınık", "source": "acikveri.bizizmir.com"}
 {"name": "Eczanecan Eczanesi", "kind": "pharmacy", "lat": 38.430093, "lon": 27.412098, "address": "8 EYLÜL MAH. 134 SOK. NO:11/A Kemalpaşa/İzmir", "town": "Kemalpaşa", "source": "acikveri.bizizmir.com"}
-{"name": "Gülsever Eczanesi", "kind": "pharmacy", "lat": 38.0954, "lon": 27.719, "address": "FATİH MH. CAN EGELİ SK. NO:14/A Z-7 Urla/İzmir", "town": "Urla", "source": "acikveri.bizizmir.com"}
+{"name": "Gülsever Eczanesi", "kind": "pharmacy", "address": "FATİH MH. CAN EGELİ SK. NO:14/A Z-7 Urla/İzmir", "town": "Urla", "source": "acikveri.bizizmir.com"}
 {"name": "Yeni Nevin Eczanesi", "kind": "pharmacy", "lat": 38.39012, "lon": 27.175632, "address": "YAYLACIK MAH. BASARI CAD. NO:98 Buca 1/İzmir", "town": "Buca 1", "source": "acikveri.bizizmir.com"}
 {"name": "Özge Eczanesi", "kind": "pharmacy", "lat": 39.113411, "lon": 27.177683, "address": "MALTEPE MAH. BÖBLINGEN CAD. NO:62/A Bergama/İzmir", "town": "Bergama", "source": "acikveri.bizizmir.com"}
 {"name": "Zakkum Eczanesi", "kind": "pharmacy", "lat": 39.072715, "lon": 26.889969, "address": "İSMETPAŞA MAH. 3/1 SOK. NO:11/A Dikili/İzmir", "town": "Dikili", "source": "acikveri.bizizmir.com"}
 {"name": "Seyhun Eczanesi Eczanesi", "kind": "pharmacy", "lat": 38.459169, "lon": 27.115984, "address": "BAHARİYE MH. ZÜBEYDE HANIM CD. NO:30/A Yeni Şakran/İzmir", "town": "Yeni Şakran", "source": "acikveri.bizizmir.com"}
 {"name": "Çörekotu Eczanesi", "kind": "pharmacy", "lat": 38.486038, "lon": 27.055551, "address": "ATAŞEHİR MH. 8019/11 SK. NO:38/C Eşrefpaşa/İzmir", "town": "Eşrefpaşa", "source": "acikveri.bizizmir.com"}
-{"name": "Derman Vereseli Eczanesi", "kind": "pharmacy", "lat": 38.227354, "lon": 27.967668, "address": "ÖDEMİŞ İLÇESİ ÜÇ EYLÜL MAH GENÇLİK CAD. NO:2/A Seferihisar/İzmir", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
+{"name": "Derman Vereseli Eczanesi", "kind": "pharmacy", "address": "ÖDEMİŞ İLÇESİ ÜÇ EYLÜL MAH GENÇLİK CAD. NO:2/A Seferihisar/İzmir", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Alsancak Marin Eczanesi", "kind": "pharmacy", "lat": 38.430747, "lon": 27.139756, "address": "KÜLTÜR MAH. ŞEVKET ÖZÇELİK SOK. NO:22/B Alsancak/İzmir", "town": "Alsancak", "source": "acikveri.bizizmir.com"}
 {"name": "Çiğli Ege Eczanesi", "kind": "pharmacy", "lat": 38.486529, "lon": 27.062996, "address": "ATAŞEHİR MH. 8258/2 SK. NO:2AB Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
 {"name": "Kemalpaşa Eczanesi", "kind": "pharmacy", "lat": 38.427806, "lon": 27.416516, "address": "MEHMET AKİF ERSOY MH. ATATÜRK BULV. NO:9/D Kemalpaşa/İzmir", "town": "Kemalpaşa", "source": "acikveri.bizizmir.com"}
-{"name": "Vereseli Soyuer Eczanesi", "kind": "pharmacy", "lat": 38.231914, "lon": 27.987275, "address": "ZAFER MH. ORTAÇ SK. NO:13/C Seferihisar/İzmir", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
+{"name": "Vereseli Soyuer Eczanesi", "kind": "pharmacy", "address": "ZAFER MH. ORTAÇ SK. NO:13/C Seferihisar/İzmir", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
 {"name": "Nar Eczanesi", "kind": "pharmacy", "lat": 38.461513, "lon": 27.207452, "address": "KAZIM DİRİK MH. 185 SK. NO:17/A Bornova 2/İzmir", "town": "Bornova 2", "source": "acikveri.bizizmir.com"}
 {"name": "Ulukaya Eczanesi", "kind": "pharmacy", "lat": 38.613306, "lon": 27.068215, "address": "MERMERLİ MH. 1415 SK. NO:11/B Menemen/İzmir", "town": "Menemen", "source": "acikveri.bizizmir.com"}
 {"name": "Ada Eczanesi", "kind": "pharmacy", "lat": 38.461347, "lon": 27.120343, "address": "BAHARİYE MH. HİDAYET ERZEYBEK CD. NO:55/B Karşıyaka 2/İzmir", "town": "Karşıyaka 2", "source": "acikveri.bizizmir.com"}
@@ -7929,7 +7929,7 @@
 {"name": "Yeni Ceren Eczanesi", "kind": "pharmacy", "lat": 38.484027, "lon": 27.134004, "address": "ONUR MAH. 7371 SOK. NO:46/A Gümüşpala/İzmir", "town": "Gümüşpala", "source": "acikveri.bizizmir.com"}
 {"name": "Efecan Eczanesi", "kind": "pharmacy", "lat": 38.326091, "lon": 26.410306, "address": "ŞİFNE MAH. 6000 SOK. NO:75/A Çeşme/İzmir", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
 {"name": "İclal Eczanesi", "kind": "pharmacy", "lat": 38.43588, "lon": 27.146422, "address": "KÜLTÜR MAH. ŞAİR EŞREF BULVARI NO:83/A Alsancak/İzmir", "town": "Alsancak", "source": "acikveri.bizizmir.com"}
-{"name": "Özge Eczanesi", "kind": "pharmacy", "lat": 38.375789, "lon": 27.119073, "address": "GÜNALTAY MAH. 4811 SOKAK. NO14/A ESKİ ÇAĞDAŞ EĞİTİM KOLLEJİ KARŞISI  /6/ NOLU AİLE SAĞLIĞI MERKEZİ  0535 467 95 37 Karabağlar/İzmir", "town": "Karabağlar", "source": "acikveri.bizizmir.com"}
+{"name": "Özge Eczanesi", "kind": "pharmacy", "lat": 38.375789, "lon": 27.119073, "address": "GÜNALTAY MAH. 4811 SOKAK. NO14/A ESKİ ÇAĞDAŞ EĞİTİM KOLLEJİ KARŞISI /6/ NOLU AİLE SAĞLIĞI MERKEZİ Karabağlar/İzmir", "town": "Karabağlar", "source": "acikveri.bizizmir.com"}
 {"name": "Bornova Güler Eczanesi", "kind": "pharmacy", "lat": 38.475015, "lon": 27.191977, "address": "ATATÜRK MAH. FEHMİ YİĞİN CAD. NO:12/A Atatürk Osmangazi/İzmir", "town": "Atatürk Osmangazi", "source": "acikveri.bizizmir.com"}
 {"name": "Yaşam Eczanesi", "kind": "pharmacy", "lat": 38.496193, "lon": 27.055754, "address": "YENİMAHALLE MAH. ÖĞR. EMEL SUBAŞI AY SOK. NO:52A Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
 {"name": "Tarçın Eczanesi", "kind": "pharmacy", "lat": 38.493396, "lon": 27.054524, "address": "YENİ MAHALLE ESKİ HAVAALANI CAD. NO:74/B Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
@@ -8030,7 +8030,7 @@
 {"name": "Aslı Eczanesi", "kind": "pharmacy", "lat": 38.355784, "lon": 26.308199, "address": "DALYAN MAH. 4218 SOK. NO:1/A Çeşme/İzmir", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
 {"name": "Atasoy Eczanesi", "kind": "pharmacy", "lat": 38.325753, "lon": 26.307831, "address": "İSMET İNÖNÜ MAH. 2001 SOK. NO:84/B Çeşme/İzmir", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
 {"name": "Flora Eczanesi", "kind": "pharmacy", "lat": 38.513267, "lon": 27.0392, "address": "BALATÇIK MAH. 8788/7 SOK. NO:4/D Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
-{"name": "Kaan Eczanesi", "kind": "pharmacy", "lat": 38.500018, "lon": 27.051192, "address": "YENİ MAHALLE MAH. 8764/5 SOK. NO:22/B(ÇİĞLİ EĞİTİM ARAŞTIRMA HAST. ACİL ÇIKISI KARŞISI)0507 608 10 60 Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
+{"name": "Kaan Eczanesi", "kind": "pharmacy", "lat": 38.500018, "lon": 27.051192, "address": "YENİ MAHALLE MAH. 8764/5 SOK. NO:22/B(ÇİĞLİ EĞİTİM ARAŞTIRMA HAST. ACİL ÇIKISI KARŞISI) Çiğli/İzmir", "town": "Çiğli", "source": "acikveri.bizizmir.com"}
 {"name": "Güven Eczanesi", "kind": "pharmacy", "lat": 38.240544, "lon": 27.275743, "address": "AYRANCILAR MAH. İZMİR AYDIN CAD. B BLOK NO:118/1A(MEDİFAMA HASTANESİ YANI) Ayrancılar/İzmir", "town": "Ayrancılar", "source": "acikveri.bizizmir.com"}
 {"name": "Yaşam Eczanesi", "kind": "pharmacy", "lat": 38.457774, "lon": 27.119603, "address": "TUNA MAH. 1690 SOK. NO:65/A Karşıyaka 1/İzmir", "town": "Karşıyaka 1", "source": "acikveri.bizizmir.com"}
 {"name": "Irmak Eczanesi", "kind": "pharmacy", "lat": 38.415934, "lon": 27.172843, "address": "ZEYBEK MAH. 2388 SOK. NO:4/A Gültepe/İzmir", "town": "Gültepe", "source": "acikveri.bizizmir.com"}
@@ -8090,7 +8090,7 @@
 {"name": "Pera Eczanesi", "kind": "pharmacy", "lat": 38.472859, "lon": 27.097183, "address": "ŞEMİKLER MAH. ORDU BULVARI NO:171/G Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
 {"name": "Fatoş Eczanesi", "kind": "pharmacy", "lat": 38.467656, "lon": 27.097189, "address": "DEMİRKÖPRÜ MAH. 6182 SOK. NO:2/A Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
 {"name": "Meltem Eczanesi", "kind": "pharmacy", "lat": 38.469988, "lon": 27.223097, "address": "ERZENE MAH. 31 SOK. NO:27 Bornova 1/İzmir", "town": "Bornova 1", "source": "acikveri.bizizmir.com"}
-{"name": "Çagatay Eczanesi", "kind": "pharmacy", "lat": 38.3878, "lon": 27.1546, "address": "EFELER MAH. BARBAROS HAYRETTIN PASA CAD. NO:41/A Çeşme/İzmir", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
+{"name": "Çagatay Eczanesi", "kind": "pharmacy", "address": "EFELER MAH. BARBAROS HAYRETTIN PASA CAD. NO:41/A Çeşme/İzmir", "town": "Çeşme", "source": "acikveri.bizizmir.com"}
 {"name": "Urla Özlem Eczanesi", "kind": "pharmacy", "lat": 38.362531, "lon": 26.772419, "address": "İSKELE MAH. 2124 SOK. NO:1/A Urla 2/İzmir", "town": "Urla 2", "source": "acikveri.bizizmir.com"}
 {"name": "Koza Eczanesi", "kind": "pharmacy", "lat": 38.477761, "lon": 27.110229, "address": "ÖRNEKKÖY MAH. BAŞ PEHLİVAN KARAALİ CAD. NO:22/B Karşıyaka 4/İzmir", "town": "Karşıyaka 4", "source": "acikveri.bizizmir.com"}
 {"name": "Kırlangıç Eczanesi", "kind": "pharmacy", "lat": 38.25117, "lon": 27.136717, "address": "CÜNEYTBEY MAH. ARMUTLUK SOK. NO:16-18E Menderes/İzmir", "town": "Menderes", "source": "acikveri.bizizmir.com"}
@@ -9256,7 +9256,7 @@
 {"name": "Dolphin Veteriner Kliniği", "kind": "health", "lat": 38.453483, "lon": 27.105336, "address": "Bostanlı Mah. Girne No:25", "town": "Karşıyaka", "source": "acikveri.bizizmir.com"}
 {"name": "Dolunay Veteriner Kliniği", "kind": "health", "lat": 38.397997, "lon": 27.079631, "address": "Güzelyalı Mah. 34 Sokak No:11A", "town": "Konak", "source": "acikveri.bizizmir.com"}
 {"name": "Domestic Veterinerlik", "kind": "health", "lat": 38.149436, "lon": 27.360418, "address": "Tepeköy Mah. Hükümet No:9D", "town": "Torbalı", "source": "acikveri.bizizmir.com"}
-{"name": "DoraVet Veteriner Kliniği", "kind": "health", "lat": 38.456013, "lon": 27.200551, "address": "Mansuroğlu Mah. Ankara", "town": "Bayraklı", "source": "acikveri.bizizmir.com"}
+{"name": "DoraVet Veteriner Kliniği", "kind": "health", "address": "Mansuroğlu Mah. Ankara", "town": "Bayraklı", "source": "acikveri.bizizmir.com"}
 {"name": "Doruk Veteriner Kliniği", "kind": "health", "lat": 38.219883, "lon": 27.649749, "address": "Fatih Mah. Hükümet Önü No:18C", "town": "Bayındır", "source": "acikveri.bizizmir.com"}
 {"name": "Dost-Vet Veteriner Kliniği", "kind": "health", "lat": 38.227118, "lon": 27.964127, "address": "Türkmen Mah. Ordu No:50", "town": "Ödemiş", "source": "acikveri.bizizmir.com"}
 {"name": "Duygu Veteriner Kliniği", "kind": "health", "lat": 38.19504, "lon": 26.841932, "address": "Hıdırlık Mah. Necat Hepkon No:16", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
@@ -9764,7 +9764,7 @@
 {"name": "Bostanlı Pazaryeri", "kind": "groceries", "lat": 38.460907, "lon": 27.08733, "address": "Atakent Mah. Hasan Ali Yücel", "town": "Karşıyaka", "source": "acikveri.bizizmir.com"}
 {"name": "Bozdağ Pazaryeri", "kind": "groceries", "lat": 38.338522, "lon": 28.075067, "address": "Bozdağ Mah. İnönü", "town": "Ödemiş", "source": "acikveri.bizizmir.com"}
 {"name": "Bozyaka Kapalı Pazaryeri", "kind": "groceries", "lat": 38.386621, "lon": 27.123896, "address": "Bozyaka Mah. 3140 Sokak No:25", "town": "Karabağlar", "source": "acikveri.bizizmir.com"}
-{"name": "Bölcek Pazaryeri", "kind": "groceries", "lat": 39.182616, "lon": 27.426777, "address": "Bölcek Mah. Sakarya", "town": "Bergama", "source": "acikveri.bizizmir.com"}
+{"name": "Bölcek Pazaryeri", "kind": "groceries", "address": "Bölcek Mah. Sakarya", "town": "Bergama", "source": "acikveri.bizizmir.com"}
 {"name": "Buca Kozağaç Pazaryeri", "kind": "groceries", "lat": 38.38261, "lon": 27.169564, "address": "Kozağaç Mah. 256 Sokak", "town": "Buca", "source": "acikveri.bizizmir.com"}
 {"name": "Buca Pazaryeri", "kind": "groceries", "lat": 38.36826, "lon": 27.184263, "address": "Buca Koop Mah. 1409 Sokak", "town": "Buca", "source": "acikveri.bizizmir.com"}
 {"name": "Camikebir Kapalı Pazaryeri", "kind": "groceries", "lat": 38.211711, "lon": 26.826086, "address": "Necat Hepkon Mah. Sanayi 10 No:51", "town": "Seferihisar", "source": "acikveri.bizizmir.com"}
