@@ -350,13 +350,18 @@ SEATS = [(re.compile(a), re.compile(b)) for a, b in ((r'\bvalilik\b|\bvaliligi\b
          (r'\badliye(si)?\b|\badalet sarayi\b', r'adliyesi$|adaletsarayi$|adliyebinasi$'), (r'\bbelediye(si)? (hizmet )?(binasi|sarayi)\b', r'(?<!buyuksehir)belediyesi$|belediyebinasi$|belediyesarayi$|belediyehizmetbinasi$'))]
 
 
+# Hükümet konağında oturan daireler: konağın kendi iğnesi yoksa ya da tekse yerini bunlar doğrular.
+TENANTS = re.compile(r'(tapu|mal|nufus|milliegitim|tapusicil|tarimveorman|yaziisleri)(mudurlugu|amirligi)$|yardimlasmavedayanismavakfi$|sydv$|nufusidaresi$')
+
+
 class Seats:
-    """Bir ilçedeki hükümet konağı, adliye, belediye binası. Haritadaki yer üç, öteki kaynaklardaki iğne bir oy sayılır; oylar 150 metre içinde toplanır, en az iki oy gerekir."""
+    """Bir ilçedeki hükümet konağı, adliye, belediye binası. Haritadaki yer üç, öteki kaynaklardaki iğne bir oy sayılır; oylar 150 metre içinde toplanır, en az iki oy gerekir.
+    Hükümet konağına içindeki daireler de oy verir. 49 ilçede haritadaki konakla sınandı: iki ayrı ad bir aradaysa ortanca hata 22-70 m, on ilçenin sekizinde 150 m'nin altında; tek adla on ilçenin altısında yanlış."""
     def __init__(self, finder, known, ready):
         self.finder, tight = finder, lambda name: ''.join(re.findall(r'[^\W_]+', finder.fold(name)))
-        spots = {(e[6], e[2], e[3]): 3 for near in known.same.values() for e in near if e[4] is not None and any(b.search(e[6]) for _, b in SEATS)}
+        spots = {(e[6], e[2], e[3]): 3 for near in known.same.values() for e in near if e[4] is not None and (any(b.search(e[6]) for _, b in SEATS) or TENANTS.search(e[6]))}
         for r in ready:
-            if any(b.search(t := tight(r[1])) for _, b in SEATS): spots.setdefault((t, r[3], r[4]), 1)
+            if any(b.search(t := tight(r[1])) for _, b in SEATS) or TENANTS.search(t): spots.setdefault((t, r[3], r[4]), 1)
         self.at = defaultdict(list); keys = list(spots); where = finder.locate(np.array([k[1] for k in keys]), np.array([k[2] for k in keys])) if keys else []
         for k, a in zip(keys, where): self.at[int(a)].append((*k, spots[k]))
 
@@ -365,9 +370,13 @@ class Seats:
         if len(areas) != 1: return None
         for wanted, named in SEATS:
             if not wanted.search(text): continue
-            mine = [s for s in self.at[next(iter(areas))] if named.search(s[0])]; score = lambda s: sum(o[3] for o in mine if metres(s[1], s[2], o[1], o[2]) < 150)
+            here = self.at[next(iter(areas))]; mine = [s for s in here if named.search(s[0])]; score = lambda s: sum(o[3] for o in mine if metres(s[1], s[2], o[1], o[2]) < 150)
             best = max(mine, key=lambda s: (score(s), s[3]), default=None)
             if best and score(best) > 1: return 'K' if best[3] > 1 else 'k', best[1], best[2], '', ''
+            if wanted.pattern.startswith(r'\bhukumet'):
+                mine = [s for s in here if named.search(s[0]) or TENANTS.search(s[0])]; names = lambda s: len({o[0] for o in mine if metres(s[1], s[2], o[1], o[2]) < 150})
+                best = max(mine, key=lambda s: (names(s), bool(named.search(s[0])), s[3]), default=None)
+                if best and names(best) > 1: return 'k', best[1], best[2], '', ''
         return None
 
 

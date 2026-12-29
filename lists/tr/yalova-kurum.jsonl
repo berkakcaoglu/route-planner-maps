@@ -1,29 +1,29 @@
-{"name": "Altınova Kaymakamlığı", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova", "source": "altinova.gov.tr"}
-{"name": "Altınova Sosyal Yardımlaşma ve Dayanışma Vakfı", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova", "also": ["altinova sydv"], "source": "altinova.gov.tr"}
-{"name": "Altınova Mal Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova", "source": "altinova.gov.tr"}
-{"name": "Altınova İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova", "also": ["altinova nufus mudurlugu"], "source": "altinova.gov.tr"}
-{"name": "Altınova Gençlik ve Spor İlçe Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova", "source": "altinova.gov.tr"}
-{"name": "Altınova Sosyal Güvenlik Merkezi", "kind": "office", "address": "Hürriyet Mahallesi Bağlarbaşı Caddesi 14. Sokak No:2 Altınova/Yalova", "town": "Altınova", "also": ["altinova sgk"], "source": "altinova.gov.tr"}
-{"name": "Altınova İlçe Halk Kütüphanesi", "kind": "library", "address": "Cumhuriyet Mah. 7. Sokak No:4 Altınova/Yalova", "town": "Altınova", "source": "altinova.gov.tr"}
-{"name": "Altınova Devlet Hastanesi", "kind": "health", "address": "Hürriyet Mah. Sağlık Cad. No:47 Altınova/Yalova", "town": "Altınova", "source": "altinova.gov.tr"}
-{"name": "Altınova İlçe Sağlık Müdürlüğü", "kind": "office", "address": "Cumhuriyet Mahallesi 74. Sokak No:20 Altınova/Yalova", "town": "Altınova", "source": "yalovaism.saglik.gov.tr"}
-{"name": "Armutlu Kaymakamlığı", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu", "source": "armutlu.gov.tr"}
-{"name": "Armutlu İlçe Milli Eğitim Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu", "source": "armutlu.gov.tr"}
-{"name": "Armutlu İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu", "also": ["armutlu nufus mudurlugu"], "source": "armutlu.gov.tr"}
-{"name": "Armutlu İlçe Emniyet Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu", "source": "armutlu.gov.tr"}
-{"name": "Termal Kaymakamlığı", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal", "source": "termal.gov.tr"}
-{"name": "Termal İlçe Milli Eğitim Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal", "source": "termal.gov.tr"}
-{"name": "Termal İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal", "also": ["termal nufus mudurlugu"], "source": "termal.gov.tr"}
-{"name": "Termal İlçe Müftülüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal", "source": "termal.gov.tr"}
-{"name": "Termal İlçe Emniyet Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal", "source": "termal.gov.tr"}
-{"name": "Çınarcık Kaymakamlığı", "kind": "office", "address": "Belediye Sokak Hükümet Konağı No:11 Çınarcık/Yalova", "town": "Çınarcık", "source": "cinarcik.gov.tr"}
-{"name": "Çınarcık İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Belediye Sokak Hükümet Konağı No:11 Çınarcık/Yalova", "town": "Çınarcık", "also": ["cinarcik nufus mudurlugu"], "source": "cinarcik.gov.tr"}
-{"name": "Çınarcık İlçe Sağlık Müdürlüğü", "kind": "office", "address": "Taşliman Mah. Turgut Kurt Cad. No:25 Çınarcık/Yalova", "town": "Çınarcık", "source": "yalovaism.saglik.gov.tr"}
-{"name": "Çiftlikköy Kaymakamlığı", "kind": "office", "address": "Çiftlik Mah. Atatürk Cad. No:83 Çiftlikköy/Yalova", "town": "Çiftlikköy", "source": "ciftlikkoy.gov.tr"}
+{"name": "Altınova Kaymakamlığı", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova/Yalova", "source": "altinova.gov.tr"}
+{"name": "Altınova Sosyal Yardımlaşma ve Dayanışma Vakfı", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova/Yalova", "also": ["altinova sydv"], "source": "altinova.gov.tr"}
+{"name": "Altınova Mal Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova/Yalova", "source": "altinova.gov.tr"}
+{"name": "Altınova İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova/Yalova", "also": ["altinova nufus mudurlugu"], "source": "altinova.gov.tr"}
+{"name": "Altınova Gençlik ve Spor İlçe Müdürlüğü", "kind": "office", "address": "Hürriyet Mahallesi Okullar Caddesi No:14 Hükümet Konağı Altınova/Yalova", "town": "Altınova/Yalova", "source": "altinova.gov.tr"}
+{"name": "Altınova Sosyal Güvenlik Merkezi", "kind": "office", "address": "Hürriyet Mahallesi Bağlarbaşı Caddesi 14. Sokak No:2 Altınova/Yalova", "town": "Altınova/Yalova", "also": ["altinova sgk"], "source": "altinova.gov.tr"}
+{"name": "Altınova İlçe Halk Kütüphanesi", "kind": "library", "address": "Cumhuriyet Mah. 7. Sokak No:4 Altınova/Yalova", "town": "Altınova/Yalova", "source": "altinova.gov.tr"}
+{"name": "Altınova Devlet Hastanesi", "kind": "health", "address": "Hürriyet Mah. Sağlık Cad. No:47 Altınova/Yalova", "town": "Altınova/Yalova", "source": "altinova.gov.tr"}
+{"name": "Altınova İlçe Sağlık Müdürlüğü", "kind": "office", "address": "Cumhuriyet Mahallesi 74. Sokak No:20 Altınova/Yalova", "town": "Altınova/Yalova", "source": "yalovaism.saglik.gov.tr"}
+{"name": "Armutlu Kaymakamlığı", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu/Yalova", "source": "armutlu.gov.tr"}
+{"name": "Armutlu İlçe Milli Eğitim Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu/Yalova", "source": "armutlu.gov.tr"}
+{"name": "Armutlu İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu/Yalova", "also": ["armutlu nufus mudurlugu"], "source": "armutlu.gov.tr"}
+{"name": "Armutlu İlçe Emniyet Müdürlüğü", "kind": "office", "address": "Karşıyaka Mah. Pazar Sokak No:22 Hükümet Konağı Armutlu/Yalova", "town": "Armutlu/Yalova", "source": "armutlu.gov.tr"}
+{"name": "Termal Kaymakamlığı", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal/Yalova", "source": "termal.gov.tr"}
+{"name": "Termal İlçe Milli Eğitim Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal/Yalova", "source": "termal.gov.tr"}
+{"name": "Termal İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal/Yalova", "also": ["termal nufus mudurlugu"], "source": "termal.gov.tr"}
+{"name": "Termal İlçe Müftülüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal/Yalova", "source": "termal.gov.tr"}
+{"name": "Termal İlçe Emniyet Müdürlüğü", "kind": "office", "address": "Gökçedere Mah. Nizamettin Işıldar Cd. No:6 Hükümet Konağı Termal/Yalova", "town": "Termal/Yalova", "source": "termal.gov.tr"}
+{"name": "Çınarcık Kaymakamlığı", "kind": "office", "address": "Belediye Sokak Hükümet Konağı No:11 Çınarcık/Yalova", "town": "Çınarcık/Yalova", "source": "cinarcik.gov.tr"}
+{"name": "Çınarcık İlçe Nüfus Müdürlüğü", "kind": "office", "address": "Belediye Sokak Hükümet Konağı No:11 Çınarcık/Yalova", "town": "Çınarcık/Yalova", "also": ["cinarcik nufus mudurlugu"], "source": "cinarcik.gov.tr"}
+{"name": "Çınarcık İlçe Sağlık Müdürlüğü", "kind": "office", "address": "Taşliman Mah. Turgut Kurt Cad. No:25 Çınarcık/Yalova", "town": "Çınarcık/Yalova", "source": "yalovaism.saglik.gov.tr"}
+{"name": "Çiftlikköy Kaymakamlığı", "kind": "office", "address": "Çiftlik Mah. Atatürk Cad. No:83 Çiftlikköy/Yalova", "town": "Çiftlikköy/Yalova", "source": "ciftlikkoy.gov.tr"}
 {"name": "Yalova Valiliği", "kind": "office", "address": "Adnan Menderes Mah. Şehit Ömer Faydalı Cad. No:205 Yalova Merkez/Yalova", "town": "Yalova Merkez", "source": "yalova.gov.tr"}
 {"name": "Yalova İl Nüfus ve Vatandaşlık Müdürlüğü", "kind": "office", "address": "Adnan Menderes Mah. Şehit Ömer Faydalı Cad. No:205 Yalova Merkez/Yalova", "town": "Yalova Merkez", "also": ["yalova nufus mudurlugu"], "source": "yalova.gov.tr"}
 {"name": "Yalova Sosyal Yardımlaşma ve Dayanışma Vakfı", "kind": "office", "address": "Rüstempaşa Mahallesi Şahin Sokak No:19 Yalova Merkez/Yalova", "town": "Yalova Merkez", "also": ["yalova sydv"], "source": "yalova.gov.tr"}
-{"name": "Yalova Gümrük Müdürlüğü", "kind": "office", "address": "Merkez Mah. Yalova Kocaeli Yolu Cad. No:4/1 Taşköprü Çiftlikköy/Yalova", "town": "Çiftlikköy", "source": "yalova.gov.tr"}
+{"name": "Yalova Gümrük Müdürlüğü", "kind": "office", "address": "Merkez Mah. Yalova Kocaeli Yolu Cad. No:4/1 Taşköprü Çiftlikköy/Yalova", "town": "Çiftlikköy/Yalova", "source": "yalova.gov.tr"}
 {"name": "Yalova İl Kültür ve Turizm Müdürlüğü", "kind": "office", "address": "Süleymanbey Mahallesi Kurtuluş Sokak No:3 Yalova Merkez/Yalova", "town": "Yalova Merkez", "source": "yalova.ktb.gov.tr"}
 {"name": "Yalova İl Sağlık Müdürlüğü", "kind": "office", "address": "Bahçelievler Mah. Stadyum Cad. No:35 Yalova Merkez/Yalova", "town": "Yalova Merkez", "source": "yalovaism.saglik.gov.tr"}
 {"name": "Yalova Belediyesi Başvuru Merkezi", "kind": "office", "address": "Süleymanbey Mahallesi Cumhuriyet Caddesi No:3 Yalova Merkez/Yalova", "town": "Yalova Merkez", "source": "yalova.bel.tr"}

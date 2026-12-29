@@ -92,10 +92,10 @@
 {"name": "Azapoğlu Camii", "kind": "place", "lat": 39.840591, "lon": 33.505351, "town": "Kırıkkale", "source": "ulasav.csb.gov.tr"}
 {"name": "Nur Camii", "kind": "place", "lat": 39.840864, "lon": 33.50339, "town": "Kırıkkale", "source": "ulasav.csb.gov.tr"}
 {"name": "Çarşı Cami", "kind": "place", "lat": 39.843475, "lon": 33.506654, "town": "Kırıkkale", "source": "ulasav.csb.gov.tr"}
-{"name": "Hasandede Kültür Merkezi", "kind": "place", "lat": 39.766166, "lon": 33.498661, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
-{"name": "Hasandede Türbesi", "kind": "place", "lat": 39.761915, "lon": 33.513008, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
-{"name": "İslamı Değerler Küllıyesı", "kind": "sight", "lat": 39.879934, "lon": 33.537568, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
-{"name": "Kırıkkale Peri Bacaları", "kind": "sight", "lat": 39.764666, "lon": 33.544168, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
-{"name": "Nur Camii", "kind": "place", "lat": 39.840704, "lon": 33.503505, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
-{"name": "Merkez Çarşı", "kind": "sight", "lat": 39.842263, "lon": 33.504087, "town": "Merkez", "source": "ulasav.csb.gov.tr"}
+{"name": "Hasandede Kültür Merkezi", "kind": "place", "lat": 39.766166, "lon": 33.498661, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
+{"name": "Hasandede Türbesi", "kind": "place", "lat": 39.761915, "lon": 33.513008, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
+{"name": "İslamı Değerler Küllıyesı", "kind": "sight", "lat": 39.879934, "lon": 33.537568, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
+{"name": "Kırıkkale Peri Bacaları", "kind": "sight", "lat": 39.764666, "lon": 33.544168, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
+{"name": "Nur Camii", "kind": "place", "lat": 39.840704, "lon": 33.503505, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
+{"name": "Merkez Çarşı", "kind": "sight", "lat": 39.842263, "lon": 33.504087, "town": "Merkez/Kırıkkale", "source": "ulasav.csb.gov.tr"}
 {"name": "Şehit Hakanh Yorulmaz Spor Lise Sahası", "kind": "school", "lat": 39.865341, "lon": 33.48337, "town": "Kırıkkale", "source": "ulasav.csb.gov.tr"}
