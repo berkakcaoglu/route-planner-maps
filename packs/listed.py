@@ -379,10 +379,10 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
         nonlocal finder, seats
         if finder is None:
             doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60] + [(c[0], c[2], r['la'], r['lo']) for r, c in zip(inside, ok) if r['la'] is not None and c and c[2] and c[1] <= 60]
-            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2]], hoods); seats = Seats(finder, known, ready)
+            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2] and r[7] < 3], hoods); seats = Seats(finder, known, ready)
         return finder.find(r['address'], r['city'], r['full'], pins.get(r['name']), r.get('near')) or (None if r['brand'] else seats.find(r['address'], r['city'], r['full']))
     # Konumu olmayan listenin markası öteki kaynaklarda da iğnelenmiştir; adresindeki sokağın üstünde duran iğne onun yeridir.
-    bare = {r['name'] for r in rows if r['la'] is None and r['brand']}; pins = defaultdict(list)
+    bare = {r['name'] for r in rows if r['la'] is None and r['brand']}; pins = defaultdict(list); chains.look = lambda address, city: look(dict(address=address, city=city, full=f'{address} {city}', name=None, brand=True))
     for r in ready:
         if bare and (mark := chains.of(r[1], r[0])) and mark[0] in bare: pins[mark[0]].append((r[3], r[4]))
     pins = {k: np.array(v) for k, v in pins.items()}

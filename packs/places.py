@@ -403,7 +403,15 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             have.next = len(rows); new, met, chains = listed.place(lists, box, named, regions, districts, spoken, overture.windows, types, fold, overture.Doors(named, spoken, types), houses, *ready, [a[1:4] for a in areas if a[0] < 2], have, say)
             for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(dict.fromkeys([*also, *filter(None, [mall(name) if kind == 'shop' else ''])]))))
             for ref, name, street_name, number, also in met: also_called(ref, [fold(name).strip(), *also], street_name, number)
-        fresh, merged, models = overture.places(extra, box, named, have, door, fold, spoken, types, JUNK, say=say, ready=ready, regions=regions, rows=[(rows[i][0], rows[i][1], *rows[i][4:]) for i in own], chains=chains, halls=in_mall); first = len(rows); gone = away | {own[i] for i in models}
+        def seek(address, town, la, lo, c):
+            """İğnesi kent ortasına atılmış yerin yazılı adresindeki kapı (enlem, boylam, sokak, numara) ya da None: iğnenin 12 km çevresinde o sokağın o numarası tekse orası; Türkiye'de ilçesiyle birlikte adres bulucuya sorulur.
+            Bu kayıtların yazılı adresi de çoğu kez yanlıştır: yalnız kapısı bilinenler (A, D, I) öteki az emin kayıtlar kadar doğru çıktı (Bursa'da ölçüldü), sokağın ortası (C) ve ara kapılar (B) alınmaz."""
+            if chains:
+                got = chains.look(address, town); return (*got[1:3], got[3], got[4]) if got and got[0] in 'ADI' and overture.metres((la, lo), got[1:3]) < 30000 else None
+            spots = [p for p in town_doors.get((c[0], c[2]), ()) if overture.metres(p, (la, lo)) < 12000] if c and c[2] else []
+            return (*spots[0], c[0], c[2]) if spots and all(overture.metres(p, spots[0]) < 150 for p in spots) else None
+        log = open(os.environ['OVERTURE_LOG'], 'w', encoding='utf8') if os.environ.get('OVERTURE_LOG') else None; trace = log and (lambda *what: log.write(repr(what) + '\n'))  # her kaydın neden alındığının ya da atıldığının dökümü
+        fresh, merged, models = overture.places(extra, box, named, have, door, fold, spoken, types, JUNK, say=say, trace=trace, ready=ready, regions=regions, rows=[(rows[i][0], rows[i][1], *rows[i][4:]) for i in own], chains=chains, halls=in_mall, seek=seek); first = len(rows); gone = away | {own[i] for i in models}
         for kind, name, street_name, number, la, lo, level, locality in fresh:
             if level == 0 and re.match(r'\d', number): spots[street_name, number].append((la, lo))
             told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, mall(name) if kind == 'shop' else ''))

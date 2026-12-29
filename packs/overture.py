@@ -369,10 +369,10 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
     return ready, checks
 
 
-def places(path, bounds, roads, known, doors, fold, words, types, junk, countries=None, say=lambda *_: None, trace=None, ready=None, more=None, regions=None, rows=(), chains=None, halls=None):
+def places(path, bounds, roads, known, doors, fold, words, types, junk, countries=None, say=lambda *_: None, trace=None, ready=None, more=None, regions=None, rows=(), chains=None, halls=None, seek=None):
     """(OSM'de olmayan yerler: [(tür, ad, sokak, numara, enlem, boylam, ün, kent)], zaten olanlara eklenecekler: [(satır, ad, sokak, numara)], `rows` içinde çıkarılması gereken maketler).
     `regions` ve `rows` verilirse yanlış yere atılmış ünlü adlar da ayıklanır (bkz. strays). `doors(sokak, numara, enlem, boylam, metre)`: o kadar yakındaki OSM kapısının yeri ya da None. `known`: haritadaki yerler (Known); buradan eklenenlerin satırı -1, -2 … olur.
-    `chains`: şube listesi elimizde olan zincirler (bkz. listed.Chains). `halls(enlem, boylam)`: nokta bir alışveriş merkezinin içinde mi."""
+    `chains`: şube listesi elimizde olan zincirler (bkz. listed.Chains). `halls(enlem, boylam)`: nokta bir alışveriş merkezinin içinde mi. `seek(adres, kent, enlem, boylam, adres karşılaştırması)`: yazılı adresin kapısı (enlem, boylam, sokak, numara) ya da None."""
     count = Count(trace); ready, checks = ready or gather(path, bounds, roads, fold, words, types, junk, count, countries, say, more); out, merged, mates = [], [], defaultdict(list)
     for (_, _, _, la, lo, *_), c in zip(ready, checks):
         if c and c[2] and c[1] <= 60: mates[c[0], c[2]].append((la, lo))
@@ -390,7 +390,11 @@ def places(path, bounds, roads, known, doors, fold, words, types, junk, countrie
             # Kent ortasına toplu atılmış iğneler. Türkiye'de aynı noktada üç ayrı yer varsa onda dokuzu 200 metreden çok yanlış, iki yer varsa ve adres noktayı doğrulamıyorsa yarısı;
             # Avrupa'da ve ABD'de ise adresi doğrulanan yığının %8'i, adressizin %10-20'si yanlış (12 kentte OSM'deki yeriyle karşılaştırıldı).
             sound = near if country != 'TR' or stacked == 2 else near and c[2] and c[1] <= 60 and any(5 < metres((la, lo), p) < 60 for p in mates[c[0], c[2]])
-            if not sound and (country == 'TR' or c or stacked > 4): count.note('yığılmış iğne', name, address, (la, lo), stacked); continue
+            if not sound and (country == 'TR' or c or stacked > 4):
+                # İğnesi kent ortasına atılmış ama adresi yazılı olan yer kapısına konur; adresi bulunamayan alınmaz.
+                got = seek(address, town, la, lo, c) if seek and address else None
+                if not got: count.note('yığılmış iğne', name, address, (la, lo), stacked); continue
+                count.note('yığından kapısına', name, address, (la, lo), got[:2]); la, lo, street, number = got; c = None
             level = min(level, -1)
         if c:
             street, far, number = c; house = doors(street, number, la, lo, 150) if number and far <= 60 else None
