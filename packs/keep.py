@@ -8,7 +8,7 @@ kesitler tamamlanınca kurulmaya başlar.
 import json, re, subprocess, sys, tempfile, time
 
 LIMIT = '3.5e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
-TRIES = 30  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir
+TRIES = 80  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir (sayı bütün turların toplamıdır)
 LIVE = {'queued', 'in_progress', 'waiting', 'requested', 'pending'}
 
 
