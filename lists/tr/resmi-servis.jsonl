@@ -2574,7 +2574,6 @@
 {"name": "Omr Elelktrık", "kind": "office", "address": "ISTIKLAL MAH.GANOS SOK.NO:9 A", "town": "Şarköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Omr Elektrik", "kind": "office", "address": "CAMİKEBİR MAH.ARİF HİKMET CAD.NO:25 D:2 ŞARKÖY-TEKİRDAĞ", "town": "Şarköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Korkmaz yetkili servisi"]}
 {"name": "Omr Elektrik", "kind": "office", "address": "CAMİKEBİR MAH. ARİF HİKMET CAD. A BLOK NO:84/1 İÇ KAPI NO:1", "town": "Şarköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Omr Elektrik", "kind": "office", "address": "27.101335550048113", "town": "Şarköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Fakir yetkili servisi"]}
 {"name": "Omr Elektrik", "kind": "office", "address": "CAMIKEBIR MAH.ARIF HIKMET CAD.NO:84/1 A BLOK SARKOY", "town": "Şarköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Deniz Otomotiv", "kind": "shop", "address": "ZAFER MAH. MİDİLLİ 3.SK. NO:4 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Temsa yetkili servisi"]}
 {"name": "Oğuz Lojistik Elektrikli Elektronik Ev", "kind": "shop", "address": "GAZİOSMANPAŞA MAH. BEYAZSU SOK. NO:48", "town": "Çerkezköy/Tekirdağ", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Bosch Siemens Profilo yetkili servisi"]}
@@ -4007,7 +4006,6 @@
 {"name": "Yetişler Kömür Gübre Yem", "kind": "office", "address": "Orhaniye Mah. Halitpaşa Sok. No:32", "town": "Geyve/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Yarıcı Motor", "kind": "shop", "address": "Mahmutbey mahallesi Bağdat caddesi No:35 B - Hendek/Sakarya", "town": "Hendek/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Volta yetkili servisi"]}
 {"name": "Yalçın Makina", "kind": "office", "address": "CUMHURİYET MAH. BAHÇIVAN SOK. NO:31 A", "town": "Adapazarı/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Singer yetkili servisi"]}
-{"name": "Yağız Gıda Maddeleri Tuhafiye Temizlik", "kind": "office", "address": "1274.SK. NO:13", "town": "Adapazarı/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Yağız Gıda Mad Tuhafiye TEM", "kind": "office", "address": "TUZLA MAH.1274 NOLU SOKAK NO:13", "town": "Adapazarı/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Volkan Bisiklet", "kind": "shop", "address": "ÇARK CAD ALTINIŞIK BLOKALRI B BLOK NO:2 SERDİVAN", "town": "Serdivan/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Kron yetkili servisi"]}
 {"name": "Vizyon Elektronik", "kind": "shop", "address": "ÇUKURAHMEDİYE MAHALLESİ Ş.YAŞAR GÜLER CADDESİ NO:8/C (PATATES HALİ YANI)", "town": "Adapazarı/Sakarya", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -5859,7 +5857,6 @@
 {"name": "Gelişim Teknik", "kind": "office", "address": "AYDINLIKEVLER MAH. BARBAROS BULVARI ÇAĞDAŞ APT. NO 52 A/B", "town": "Yenişehir/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Bosch yetkili servisi"]}
 {"name": "Racing Store", "kind": "office", "address": "PİRİREİS MAHALLESİ 1116 SOKAĞI No : 21 A YENİŞEHİR/ MERSİN / YENİŞEHİR", "town": "Yenişehir/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Alper Çiftçi Adı Ort Silifke", "kind": "office", "address": "TOROS MAH. MALAZGİRT BULVARI NO : 4A", "town": "Silifke/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Vestel yetkili servisi"]}
-{"name": "Fa İklimlendirme", "kind": "office", "address": "12557430186", "town": "Silifke/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Üstün Elektronik", "kind": "shop", "address": "YEŞİLYURT MAH.ATATÜRK BUL.EMEKEVLERİ SİTESİ NO:56/5 ANAMUR MERSİN", "town": "Anamur/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Samsung yetkili servisi"]}
 {"name": "Alper Soğutma", "kind": "office", "address": "AKDENİZ MAH. ERDEMOĞLU BULV. OLİMPİYAT SİT. NO: 101/A ERDEMLİ/MERSİN", "town": "Erdemli/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Hitachi York Mitsubishi Heavy Arzum Silverline yetkili servisi"]}
 {"name": "Erkan Elektronik", "kind": "shop", "address": "ANIT MAH. MEHMET AKİF ERSOY CAD. PEKEL APT. NO: 25/D TARSUS/ MERSİN", "town": "Tarsus/Mersin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -6076,7 +6073,6 @@
 {"name": "Paşavat Ticaret", "kind": "office", "address": "HASANAYYAR ÇARŞISI REYHANİYE CAMİİ YANI NO: 24", "town": "Artuklu/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Paşavat Ticaret", "kind": "office", "address": "13 MART MAH. ZAFER CD. EMRE APT NO: 11 A", "town": "Artuklu/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Arzum yetkili servisi"]}
 {"name": "Paşavat Ticaret", "kind": "office", "address": "13 Mart Mah.Ş.Remzi Yersel Cad. Emre Apt.Altı No:1 (Park Hast. civari) Artuklu", "town": "Artuklu/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Şenocak yetkili servisi"]}
-{"name": "Paşavarlar Ticaret", "kind": "office", "address": "1. Cd. No:222", "town": "Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Arnica yetkili servisi"]}
 {"name": "Özmer Otomotiv Tarım", "kind": "shop", "address": "MARDİN YOLU ÜZERİ 13.KM ORGANİZE SANAYİ BÖLGESİ KARŞISI / KIZILTEPE", "town": "Kızıltepe/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Özgür Elektronik", "kind": "shop", "address": "Özmen sitesi E/Blok No:9", "town": "Kızıltepe/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Özçiçek Beyaz Eşya", "kind": "office", "address": "AKÇAKAYA MAH BATMAN YOLU ÜZERİ 182", "town": "Midyat/Mardin", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -15043,7 +15039,6 @@
 {"name": "Altus Bilişim Hizmetleri A.Ş Kayseri", "kind": "office", "address": "HUNAT MAH.ZENNECİ SOKAK MAİDE İŞ MERK.NO.20 MELİKGAZİ", "town": "Melikgazi/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Altuntaş Isıtma Soğutma", "kind": "office", "address": "SÜMER YENİ MAH. 7. CAD. DELİKTAŞ APARTMANI NO: 26 B KOCASİNAN/ KAYSERİ", "town": "Kocasinan/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Baymak yetkili servisi"]}
 {"name": "Altunsoylar Otomotiv Petrol Ürünleri", "kind": "shop", "address": "SARAYCIK MAHALLESİ SARAYCIK CADDESİ NO:541 / İNCESU", "town": "İncesu/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Altunsoylar Otomotiv Petrol Ürünleri", "kind": "shop", "address": "0671131626", "town": "İncesu/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Altınoğlu LPG Dönüşüm Servisi", "kind": "shop", "address": "ŞEKER MAHALLESİ 6123. SOK. NO: 10 KOCASİNAN/KAYSERİ / KOCASİNAN", "town": "Kocasinan/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Alpin Garage", "kind": "office", "address": "SANAYİ MAHALLESİ 3589. SOK. NO: 8 A KOCASİNAN/KAYSERİ / KOCASİNAN", "town": "Kocasinan/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Alphanısıteknik", "kind": "office", "address": "OSMANKAVUNCU MAH. İSTANBULGEÇİDİ SOK. NO:8 MELİKGAZİKAYSERİ", "town": "Melikgazi/Kayseri", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -17724,7 +17719,6 @@
 {"name": "Yener Karagöz Elektro Elektrik", "kind": "office", "address": "ŞİRİNYER ADNAN KAHVECİ CAD. NO:53/A 35140", "town": "Buca/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Philips yetkili servisi"]}
 {"name": "Yelkan Teknik", "kind": "office", "address": "ÇAY MH- 2106 SK 21/A", "town": "Karşıyaka/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Hitachi York yetkili servisi"]}
 {"name": "Yayla Soğutma", "kind": "office", "address": "GAZİ MUSTAFA KEMAL MAH. 4114/2 SK. NO:5/B", "town": "Menemen/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Yavuzsu Dalgıç Pompaları Mekanik Hidrofor", "kind": "office", "address": "1645/7 SK.NO:25/B", "town": "Bayraklı/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Alarko Carrier yetkili servisi"]}
 {"name": "Yavuzhan Elektronik Eşya", "kind": "shop", "address": "KEMALPAŞA MH. 7093 SK NO:13 BORNAOVA İZMİR", "town": "Bornova/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Yatpa Dayanıklı Tüketim Malları", "kind": "office", "address": "TORBALI MAH. CELAL UMUR CAD.NO:10 TORBALI", "town": "Torbalı/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Yaşar Tesisat", "kind": "office", "address": "Mordoğan Mah. İzmir Cad. No:67 İç Kapı No:1 Karaburun", "town": "Karaburun/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -17973,7 +17967,6 @@
 {"name": "Red Güvenlik Sistemler Elektrik Elektronik", "kind": "shop", "address": "İSMET KAPTAN MAHALLESİ 1370 SOKAK NO:18/A KONAK İZMİR / KONAK", "town": "Konak/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Red Güvenlik Sistemler Elektrik Elektronik", "kind": "shop", "address": "HALKAPINAR MAHALLESİ 1082 SOKAK NO:5/K KONAK-İZMİR KONAK", "town": "Konak/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Real İklim Isıtma Soğutma Servis", "kind": "office", "address": "235 SOKAK NO:1/C / BORNOVA", "town": "Bornova/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Real İklim Isı Soğutma Servis", "kind": "office", "address": "2808 SK. NO:41/A", "town": "Bornova/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Ratel Motorlu Araçlar", "kind": "shop", "address": "ATAŞEHİR MAH. 8229/1 SK. NO:38", "town": "Çiğli/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Ratel Motorlu Araçlar", "kind": "shop", "address": "Ataşehir Mah.8281 Sk.Balcılar İş Merkezi No:11/13", "town": "Çiğli/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Suzuki MG yetkili servisi"]}
 {"name": "Rasyonel Hayvancılık", "kind": "office", "address": "ATTATÜRK MAH. 365 SOK. 10/B", "town": "Aliağa/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -18132,7 +18125,6 @@
 {"name": "Motorcu İbrahim", "kind": "shop", "address": "KAZIM BİLİK MH. 377 SK. NO 31 / B", "town": "Aliağa/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Ümit Bisiklet yetkili servisi"]}
 {"name": "Motorcu Hilmi", "kind": "shop", "address": "İSMET PAŞA MAH.121 SOK. NO:17 İÇ KAPI NO:1", "town": "Dikili/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Kuba RKS yetkili servisi"]}
 {"name": "Motorcu Göçmen Bisiklet Motorsiklet", "kind": "shop", "address": "Meriç mh. 5745 SOK. NO.Ç2/1 Diva Sitesi Bornova / İzmir", "town": "Bornova/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Motorcu Göçmen Bis Motor", "kind": "shop", "address": "1396 SK.NO.47", "town": "Konak/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Motorcu Erol", "kind": "shop", "address": "CUMHURİYET MAH. 5008 SK. 1", "town": "Selçuk/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Kuba RKS yetkili servisi"]}
 {"name": "Motopit Motosiklet Servis Hizmetleri", "kind": "office", "address": "DOKUZ EYLÜL MAH. 695 SK. 7-S İNKA İŞ MERKEZİ", "town": "Menderes/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Motopit", "kind": "office", "address": "DOKUZ EYLÜL MAH. 695 SK. 7-S İNKA İŞ MERKEZİ", "town": "Gaziemir/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
@@ -18970,7 +18962,6 @@
 {"name": "Alto Teknoloji Bilişim Çözümleri", "kind": "office", "address": "ŞAİR EŞREF BULVARI NO:6/208 ÇANKAYA - İZMİR", "town": "İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
 {"name": "Altındağ Teknik", "kind": "office", "address": "SEVGİ MAH. ESKİ İZMİR CAD. NO:323/B", "town": "Karabağlar/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Arzum Şenocak yetkili servisi"]}
 {"name": "Altınbulak Ticaret", "kind": "office", "address": "ATİLLA MAH. İNÖNÜ CAD.NO:13B", "town": "Konak/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS"}
-{"name": "Altıkardeş", "kind": "office", "address": "448 SK.NO:17/A", "town": "Buca/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["E.C.A. yetkili servisi"]}
 {"name": "Alsis Isıtma ve Soğutma Sistemleri", "kind": "office", "address": "GÜNEŞLİ MAH. 526/1 SOK. NO:6/A ÜÇYOL", "town": "Konak/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Alarko Carrier yetkili servisi"]}
 {"name": "Alsancak Oto", "kind": "shop", "address": "Siteler Mah.Abdullah Baydar Cad. No: 158 - 35310", "town": "Güzelbahçe/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Suzuki yetkili servisi"]}
 {"name": "Alpha İklimlendirme Isıtma ve Soğutma", "kind": "office", "address": "ÇAMLIKULE MAH. 290 SK. NO:8/A İZMİR-BUCA", "town": "Buca/İzmir", "fame": 0, "source": "T.C. Ticaret Bakanlığı SERBİS", "also": ["Mitsubishi Heavy yetkili servisi"]}
