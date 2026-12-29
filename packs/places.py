@@ -233,7 +233,7 @@ def ring(area):
 
 
 def read(pbf):
-    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], [], []  # `named`: yaya sokakları dahil adı olan bütün yollar
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], [], [], {}  # `marks`: Wikidata numarası → (ad, enlem, boylam), yer sayılmadıysa adı None; `named`: yaya sokakları dahil adı olan bütün yollar
     some = osmium.filter.KeyFilter(*NAMED, 'building', 'natural', 'boundary', 'landuse', 'man_made'); keys = osmium.filter.KeyFilter(*NAMED, *OTHERS, 'highway', 'addr:housenumber')
     for o in osmium.FileProcessor(pbf).with_areas(osmium.filter.KeyFilter('name'), some, osmium.filter.TagFilter(('type', 'multipolygon'), ('boundary', 'national_park'), ('boundary', 'protected_area'))).with_filter(keys):
         # Üniversite, AVM, havalimanı gibi parçalı alanlar ilişki olarak çizilir; düz alanlar zaten yol olarak gelir.
@@ -254,6 +254,7 @@ def read(pbf):
         if t.get('amenity') == 'parking': parks.append(at)
         if t.get('shop') == 'mall': malls.append(shapely.Polygon([flat(*p) for p in shape]) if len(shape) > 3 else shapely.Point(flat(*at)).buffer(90))
         if t.get('aeroway') == 'terminal': terminals.append((fold(name or ''), at, max(math.dist(p, q) for p in shape for q in shape[::4])))
+        if entry := t.get('wikidata'): marks.setdefault(entry, (None, *at))
         if name and o.is_node() and t.get('place') in AREAS:
             areas.append((AREAS[t['place']], name, *at, fame(t), called(t, name, 0)))
             if t['place'] == 'city': cities.append((name, *at))
@@ -263,8 +264,9 @@ def read(pbf):
             houses.extend((street, n.strip(), *at) for n in re.split('[,;]', number) if 0 < len(n.strip()) <= 12)
         if not name and (blank := nameless.what(t)) and nameless.wide(blank, shape): blanks.append((blank, *at, f'{street}|{number or ""}' if street else '|', 0))
         kind = name and plug.kind(kind_of(t), fold(name))
+        if kind and entry: marks[entry] = name, *at
         if kind: famous = fame(t, kind); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
-    return places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks
+    return places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks
 
 
 class Nearest:
@@ -332,7 +334,7 @@ UPPER = {'fr': '6', 'it': '6', 'es': '6', 'gb': '6', 'ie': '6', 'be': '6', 'fi':
 def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None, region=None, registers=None):
     """only: (batı, güney, doğu, kuzey) ya da bölgenin kendi alanı (regions.Area)."""
     turkish, mark, own_area = country == 'tr', '<' if country in FIRST else '', only if callable(only) else None; region = region or country; start = time.time(); say = lambda *a: print(f'[{time.time() - start:5.0f} sn]', *a, flush=True)
-    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks = read(pbf); say('okundu', len(places), 'yer', len(houses), 'kapı'); roads.build()
     if turkish: regions, districts = Regions(pbf), Regions(pbf, '6')
     else: every = Regions(pbf, '4', '5', '6', '7', '8'); regions, districts = every.only(UPPER.get(country, '4')), every
     if own_area:
@@ -365,10 +367,12 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
     known, gates = len(rows), {}
     flats = shapely.points([flat(*p) for p in parks]) if parks else np.array([])
     ports = [t for t in terminals if not re.search('kargo|cargo|askeri|military|vip|eski|general', t[0])]
+    wd = {(name, la, lo): q for q, (name, la, lo) in marks.items() if name}; numbered = dict.fromkeys(wd.values()); spotted = {q: (la, lo) for q, (name, la, lo) in marks.items() if not name}
     for kind, name, address, la, lo, famous, also, air in sorted(places, key=lambda p: -p[5]):  # aynı yer iki kez çizildiyse bilineni kalır
         key = (name, round(la, 3), round(lo, 3), kind == 'charge')
         if key in seen: continue
         seen.add(key)
+        if q := wd.get((name, la, lo)): numbered[q] = len(rows)
         if air in ('aerodrome', 'terminal'):
             # Alanın ortası pisttir; yolcu terminale gider.
             k = math.cos(math.radians(la)); near = [t for t in ports if math.hypot(t[1][0] - la, (t[1][1] - lo) * k) * 111.32 < 3.5] if air == 'aerodrome' else []
@@ -429,6 +433,12 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             new, renamed = official.place(registers, box, own_area, rows, gone, have, overture.Doors(named, spoken, types), doors_of, country in FIRST, fold, say)
             for i, name in renamed.items(): old = rows[i]; rows[i] = (old[0], name, *old[2:7], '|'.join(dict.fromkeys(filter(None, [fold(old[1]), *old[7].split('|')]))))
             for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(also)))
+
+            # Bilinen gezi yerleri ve sanayi tesisleri: Wikidata ve devletlerin tesis kütükleri.
+            import sights
+            new, names = sights.place(registers, box, own_area, rows, gone, numbered, spotted, fold, say)
+            for i, others in names.items(): also_called(i, others)
+            for kind, name, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, '|', hood.find(la, lo), la, lo, level, '|'.join(x for x in dict.fromkeys(also) if x and x != fold(name).strip())))
 
         # OSM'de olmayan kapı numaraları, o adresteki işletmelerden öğrenilir. Aynı numara iki ayrı yerdeyse hangisinin doğru olduğu bilinmez, alınmaz.
         learnt = 0

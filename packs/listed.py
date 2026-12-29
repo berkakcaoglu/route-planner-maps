@@ -5,7 +5,7 @@
 OSM çıkarımının yanındaki `<kimlik>.lists/` klasöründe:
     *.geojson   AllThePlaces taraması; her dosya bir markanın kendi sitesindeki bütün şubeleridir
     *.jsonl     belediyelerin açık verisinden ya da yerin kendi sitesinden elle derlenmiş yerler:
-                {"name", "kind", "lat", "lon", "street", "number", "address", "town", "brand", "also": [..], "source"}; konumu olmayanın adresi haritada aranır,
+                {"name", "kind", "lat", "lon", "street", "number", "address", "town", "brand", "also": [..], "seen": açık kayıtlardaki adı, "source"}; konumu olmayanın adresi haritada aranır,
                 `brand` yazılıysa satır, markanın kendi listesindeki şube sayılır;
                 `near`: [enlem, boylam, metre] yazılıysa sokak yalnız orada aranır (sanayi bölgesi listeleri: aynı sokak adı komşu mahallede de var)
 Konumu yazmayan listelerde (BİM, tapu ve vergi daireleri) şube, adresindeki sokağa ve kapı numarasına (bkz. Finder), "Hükümet Konağı" gibi yalnız binası yazanlar o binaya (bkz. Seats) oturtulur; bulunamayan adres tahmin edilmez, atlanır.
@@ -79,7 +79,7 @@ def read(folder, fold):
         for line in open(path):
             if not line.strip(): continue
             p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
-            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near')))
+            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near'), seen=p.get('seen')))
     return out
 
 
@@ -407,14 +407,17 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
             else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
             if not (w <= lo <= e and s <= la <= n): continue
         elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''
-        twin = known.find(name, kind, la, lo, '' if r['brand'] else r['city'] or '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60); ref = twin[4] if twin else None
+        find = lambda name: known.find(name, kind, la, lo, '' if r['brand'] else r['city'] or '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60)
+        twin = find(name) or (find(r['seen']) if r.get('seen') else None); ref = twin[4] if twin else None
         # Haritadaki bir yer, listenin iki şubesinin birden karşılığı olamaz.
         if twin and ref in used and metres(la, lo, *used[ref]) > 60: twin = None
         if twin:
             if ref not in used: merged.append((ref, name, street, number, r['also'])); used[ref] = (la, lo); chains.add(name, kind, *twin[2:4], ref)
             count['zaten var'] += 1; continue
         ref = known.next + len(fresh); fresh.append((kind, name, street, number, la, lo, level, (r['city'] or '').split('/')[-1], r['also']))  # "Gölcük/Kocaeli": aramada il görünür
-        known.add(name, kind, la, lo, '' if r['brand'] else r['city'] or '', ref, level); used[ref] = (la, lo); chains.add(name, kind, la, lo, ref); count['eklenen'] += 1
+        known.add(name, kind, la, lo, '' if r['brand'] else r['city'] or '', ref, level); used[ref] = (la, lo);
+        if r.get('seen'): known.add(r['seen'], kind, la, lo, r['city'] or '', ref, level)  # sonra gelen açık kayıt aynı yere bağlansın
+        chains.add(name, kind, la, lo, ref); count['eklenen'] += 1
     if log := os.environ.get('LISTED_LOG'):  # adresi bulunamayanların dökümü, listeleri düzeltirken bakmak için
         with open(log, 'w', encoding='utf8') as f: f.writelines('\t'.join(m) + '\n' for m in missed)
     say('listeler', len(rows), dict(count)); return fresh, merged, chains

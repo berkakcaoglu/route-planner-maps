@@ -17,6 +17,8 @@ us-chicago   Chicago: geçerli işyeri ruhsatları (City of Chicago Data Portal)
 us-food      New York eyaleti ve kenti: denetlenen lokantalar (health.data.ny.gov, NYC Open Data)
 nl-charge    Hollanda: herkese açık şarj noktaları (NDW, CC0)
 ocm-charge   kendi kütüğü olmayan ülkeler: şarj istasyonları (Open Charge Map, CC BY 4.0; aktardığı devlet ve işletmeci listeleriyle)
+us-plant     ABD: sanayi tesisleri (EPA Toxics Release Inventory), yakıt ve tren–tır aktarma terminalleri, tır parkları, feribot iskeleleri (BTS NTAD); kamu malı
+ca-plant     Kanada: sanayi tesisleri (Environment and Climate Change Canada, NPRI; Open Government Licence – Canada)
 atp          bütün ülkeler: altı bin zincirin kendi sitelerindeki şube listeleri (AllThePlaces, CC0); her ülke için bir dosya
 """
 import csv, difflib, gzip, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
@@ -606,7 +608,54 @@ def us_chicago(folder):
     write(folder, 'us-chicago', [r for r in rows if crowd[r['lat'], r['lon']] <= 15])
 
 
-SOURCES = {'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'ocm-charge': ocm_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
+# ---------------------------------------------------------------- Sanayi tesisleri ve yük terminalleri: sights.py eşleştirir, ad `title` alanındadır
+FIRM = re.compile(r"[\s,]+(?:l\.?l\.?c|inc|incorporated|corp|corporation|co|company|l\.?p|ltd|limited|ltee|ltée|limitée|limitee|plc|ulc|inc\. ?/ ?ltd)\.?$", re.I)
+def works(name):
+    """Kütükteki unvandan aranacak ad: "POE ASPHALT PAVING INC." → "Poe Asphalt Paving"."""
+    name = re.sub(r'\s+', ' ', (name or '').replace('`', "'")).strip(' "\'.,-*')
+    if m := re.search(r'(?i)[\s(]d\W?b\W?a\b\W*(.{4,})$', name): name = m[1].strip(' )')  # "X Inc dba Pet Dairy": tabelada ikincisi yazar
+    while FIRM.search(name): name = FIRM.sub('', name).strip(' "\'.,-')
+    return title(name)
+
+
+REST = re.compile(r'\b(rest|welcome|service|plaza|truck|parking|weigh|travel|turnout|scenic|visitor|center|area)\b', re.I)
+def ntad(layer):
+    out, base = [], f'https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/{layer}/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=json&resultRecordCount=1000&resultOffset='
+    while True:
+        got = json.loads(get(base + str(len(out)))); out += [{**f['attributes'], 'at': (f['geometry']['y'], f['geometry']['x'])} for f in got.get('features', ()) if f.get('geometry')]
+        if not got.get('exceededTransferLimit'): return out
+
+
+def us_plant(folder):
+    year = time.gmtime().tm_year; rows, seen = [], set()
+    def add(kind, name, at, town):
+        if name and at and len(name) > 3 and (key := (fold(name), round(at[0], 3), round(at[1], 3))) not in seen: seen.add(key); rows.append({'kind': kind, 'title': name, 'lat': at[0], 'lon': at[1], 'town': town})
+    for y in (year - 1, year - 2):  # yıllık bildirim ertesi yazın yayımlanır; son iki yıldan birinde bildiren tesis çalışıyordur
+        for r in csv.DictReader(io.StringIO(get(f'https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/{y}_US/csv').decode('utf8', 'replace'))): add('office', works(r['4. FACILITY NAME']), spot(r['12. LATITUDE'], r['13. LONGITUDE']), title(r['6. CITY']))
+    none = lambda x: '' if str(x or '').strip().upper() in ('NA', 'N/A', 'NONE', 'NULL', '') else str(x).strip()
+    for r in ntad('NTAD_Intermodal_Freight_Facilities_Pipeline_Terminals'): add('office', works(none(r['TERM_NAME']) or none(r['COMP_NAME'])), spot(*r['at']), title(none(r['CITY'])))
+    for r in ntad('NTAD_Intermodal_Freight_Facilities_Rail_TOFC_COFC'): add('transit', works(none(r['TERMINAL'])), spot(*r['at']), title(none(r['CITY'])))
+    for r in ntad('NTAD_Intermodal_Freight_Facilities_Marine_Roll_on_Roll_off'): add('transit', works(none(r['TERMINAL'])), spot(*r['at']), title(none(r['CITY'])))
+    for r in ntad('NTAD_Ferry_Terminals'):
+        if r.get('IN_OPERATION') == 1 and none(r['TERM_COUNTRY']) == 'United States' and (name := none(r['TERMINAL_NAME'])): add('transit', name if re.search(r'ferry|terminal|landing|dock|pier', name, re.I) else f'{name} Ferry Terminal', spot(*r['at']), none(r['TERM_CITY']))
+    for r in ntad('NTAD_Truck_Stop_Parking'):
+        name = ' '.join(none(r['nhs_rest_stop']).split())
+        if re.search('[A-Za-z]{4}', name): add('parking', title(name) if REST.search(name) else f'{title(name)} Rest Area', spot(*r['at']), none(r['municipality']))
+    write(folder, 'us-plant', rows)
+
+
+def ca_plant(folder):
+    raw = get('https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_GeolocationsGeolocalisation_1993-present.csv')
+    rows, seen = [], set(); year = str(time.gmtime().tm_year - 3); table = csv.reader(io.StringIO(raw.decode('utf-8-sig') if raw[:3] == b'\xef\xbb\xbf' else raw.decode('cp1252'))); next(table)
+    for r in table:
+        # Kuyu başları ve küçük doğal gaz istasyonları binlercedir, kimse adıyla aramaz.
+        if len(r) < 15 or r[0] < year or r[14].startswith(('211', '213')) or not (at := spot(r[11], r[12])): continue
+        firm, own = works(r[2]), works(r[3]); alone = len(own) < 4 or re.fullmatch(r'(?i)(head office|main|plant|usine|site|facility)?[\s#\d.-]*', own); name = firm if alone else own if fold(firm).split()[:1] == fold(own).split()[:1] or len(fold(own).split()) > 2 else f'{firm} {own}'
+        if (key := (fold(name), round(at[0], 3), round(at[1], 3))) not in seen: seen.add(key); rows.append({'kind': 'office', 'title': name, 'lat': at[0], 'lon': at[1], 'town': title(r[6])})
+    write(folder, 'ca-plant', rows)
+
+
+SOURCES = {'us-plant': us_plant, 'ca-plant': ca_plant, 'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'ocm-charge': ocm_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
 if __name__ == '__main__':
     if sys.argv[1] == 'list': print(json.dumps(list(SOURCES)))
     else: SOURCES[sys.argv[1]](sys.argv[2])
