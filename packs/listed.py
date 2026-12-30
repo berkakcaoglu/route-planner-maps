@@ -81,7 +81,7 @@ def read(folder, fold):
         for line in open(path):
             if not line.strip(): continue
             p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
-            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near'), hall=p.get('hall'), seen=p.get('seen')))
+            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])) or p['kind'], brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near'), hall=p.get('hall'), seen=p.get('seen')))
     return out
 
 

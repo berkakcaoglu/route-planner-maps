@@ -358,6 +358,7 @@ def gather(path, bounds, roads, fold, words, types, junk, count, countries=None,
         # Bankamatik, içinde durduğu yerin türüyle yazılmış olabilir: istasyondaki "Akbank ATM" yakıt arayana çıkmasın.
         if kind != 'bank' and re.search(r'\batm$|\bbankamatik\b', fold(name)): kind = 'bank'
         kind = plug.kind(kind, fold(name))
+        if not kind: count['peron, kapı'] += 1; continue
         ready.append((kind, name, address, la, lo, sure, town or '', crowd((round(la, 5), round(lo, 5))), country, loose))
     say('hazır', len(ready))
     first = {'US', 'CA', 'GB', 'FR', 'IE', 'AU'}; groups = defaultdict(list)

@@ -27,8 +27,13 @@ def twice(rows, gone, fold):
     return out
 
 
+# Terminalin içindeki peron, kapı ve hat tabelası ("Terminal Peron 7", "Gate 33", "Gleis 4") gidilecek yer değildir; terminalin kendisini aşağı iter.
+BAY = re.compile(r'(?:(?:bus |coach |train )?(?:terminal|otogar|station|istasyon)i? )?(?:peron|platform|plattform|gate|kapi|bay|stand|gleis|bahnsteig|steig|quai|voie|binario|anden|via|spoor|perron)(?: n[or])? ?\d{1,3} ?[a-z]?|\d{1,3} ?(?:nolu |numarali )?peron')
+
+
 def kind(was, name):
-    """Kaynağın türü ve sade adı → asıl türü."""
+    """Kaynağın türü ve sade adı → asıl türü; gidilecek yer değilse yok."""
+    if was == 'transit' and BAY.fullmatch(name): return None
     if was == 'charge' or not was: return was
     if was == 'fuel': return 'charge' if PLUG.search(name) else was
     return 'charge' if was in ('shop', 'office', 'place', 'parking') and SAYS.search(name) and not CYCLE.search(name) else was
