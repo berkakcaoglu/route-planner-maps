@@ -424,7 +424,7 @@
 {"name": "Güce Tapu Müdürlüğü", "kind": "office", "address": "Güce Mahallesi Hükümet Konağı Kat:3", "town": "Güce/Giresun", "province": "Giresun", "source": "tkgm.gov.tr/tasra"}
 {"name": "Güneysu Tapu Müdürlüğü", "kind": "office", "address": "Adnan Menderes Cad. Hükümet Konağı Zemin Kat No: 8/3", "town": "Güneysu/Rize", "province": "Rize", "source": "tkgm.gov.tr/tasra"}
 {"name": "Hayrat Tapu Müdürlüğü", "kind": "office", "address": "Merkez Mahallesi Hükümet Konağı Kat:1", "town": "Hayrat/Trabzon", "province": "Trabzon", "source": "tkgm.gov.tr/tasra"}
-{"name": "Hemşin Tapu Müdürlüğü", "kind": "office", "address": "Ortaköy Mah. Atatürk Cad. Hükümet Konağı Zemin Kat", "town": "Hemşin/Rize", "province": "Rize", "source": "tkgm.gov.tr/tasra"}
+{"name": "Hemşin Tapu Müdürlüğü", "kind": "office", "address": "Ortaköy Mah. Atatürk Cad. Hükümet Konağı Zemin Kat", "town": "Hemşin/Rize", "province": "Rize", "source": "tkgm.gov.tr/tasra", "lat": 41.19135, "lon": 40.98904}
 {"name": "Hopa Tapu Müdürlüğü", "kind": "office", "address": "Merkez Kuledibi Mah. Turgay Ciner Cad. Hükümet Konağı Kat:2", "town": "Hopa/Artvin", "province": "Artvin", "source": "tkgm.gov.tr/tasra"}
 {"name": "İkizdere Tapu Müdürlüğü", "kind": "office", "address": "Çarşı Mah. Cumhuriyet Cad. Kaymakamlık Binası No:61 Kat:4", "town": "İkizdere/Rize", "province": "Rize", "source": "tkgm.gov.tr/tasra"}
 {"name": "İyidere Tapu Müdürlüğü", "kind": "office", "address": "Merkez Mah. Yalı Boyu Cad. Hükümet Konağı No:5/A Kat:1", "town": "İyidere/Rize", "province": "Rize", "source": "tkgm.gov.tr/tasra"}
@@ -779,7 +779,7 @@
 {"name": "Zonguldak Tapu Müdürlüğü", "kind": "office", "address": "Mithatpaşa Mah. Bülent Ecevit Cad. No:29 Merkez/Zonguldak", "town": "Zonguldak", "province": "Zonguldak", "source": "tkgm.gov.tr/tasra"}
 {"name": "Akıncılar Tapu Müdürlüğü", "kind": "office", "address": "Yeni Mah. Cumhuriyet Cad. Hükümet Konağı Kat: 1 Akıncılar/SİVAS", "town": "Akıncılar/Sivas", "province": "Sivas", "source": "tkgm.gov.tr/tasra"}
 {"name": "Almus Tapu Müdürlüğü", "kind": "office", "address": "İstiklal Mah. Özel İdare İşhanı Kat: 3 Almus/TOKAT", "town": "Almus/Tokat", "province": "Tokat", "source": "tkgm.gov.tr/tasra"}
-{"name": "Altınyayla Tapu Müdürlüğü", "kind": "office", "address": "Hükümet Konağı Kat: 3 Altınyayla/SİVAS", "town": "Altınyayla/Sivas", "province": "Sivas", "source": "tkgm.gov.tr/tasra"}
+{"name": "Altınyayla Tapu Müdürlüğü", "kind": "office", "address": "Hükümet Konağı Kat: 3 Altınyayla/SİVAS", "town": "Altınyayla/Sivas", "province": "Sivas", "source": "tkgm.gov.tr/tasra", "lat": 39.27367, "lon": 36.74909}
 {"name": "Artova Tapu Müdürlüğü", "kind": "office", "address": "İstasyon Mahallesi Sağlık Cad. İlçe Emniyet Amirliği Binası Artova/TOKAT", "town": "Artova/Tokat", "province": "Tokat", "source": "tkgm.gov.tr/tasra"}
 {"name": "Başçiflik Tapu Müdürlüğü", "kind": "office", "address": "15 Temmuz Şehitler Meydanı Hükümet Konağı Başçiftlik/TOKAT", "town": "Başçiflik", "province": "Tokat", "source": "tkgm.gov.tr/tasra"}
 {"name": "Divriği Tapu Müdürlüğü", "kind": "office", "address": "Hükumet Konağı DİVRİĞİ / SİVAS", "town": "Divriği/Sivas", "province": "Sivas", "source": "tkgm.gov.tr/tasra"}

@@ -5,7 +5,7 @@
 {"name": "Bursa Prof. Dr. S. Uludağ ve Prof Dr. M. Kara Tasavvuf Kültürü ve Edebiyatı Kütüphanesi", "kind": "library", "address": "Alipaşa Mah. Konuralp Cad. No:24 Üçkurnalar Cami Bitişiği Osmangazi/BURSA", "town": "Osmangazi/Bursa", "source": "bursa.ktb.gov.tr"}
 {"name": "Gürsu İlçe Halk Kütüphanesi", "kind": "library", "address": "Zafer Mah. Karaca Sok. 16580 Gürsu/Bursa", "town": "Gürsu/Bursa", "source": "bursa.ktb.gov.tr"}
 {"name": "İnegöl İshakpaşa İlçe Halk Kütüphanesi", "kind": "library", "address": "Kemalpaşa Mah. Mutlu Sok. No:10 İnegöl/Bursa", "town": "İnegöl/Bursa", "source": "bursa.ktb.gov.tr"}
-{"name": "İznik İlçe Halk Kütüphanesi", "kind": "library", "address": "Beyler Mah. Konak Çarşısı A Blok Kat:1 İznik/Bursa", "town": "İznik/Bursa", "source": "bursa.ktb.gov.tr"}
+{"name": "İznik İlçe Halk Kütüphanesi", "kind": "library", "address": "Beyler Mah. Konak Çarşısı A Blok Kat:1 İznik/Bursa", "town": "İznik/Bursa", "source": "bursa.ktb.gov.tr", "lat": 40.43082, "lon": 29.72262}
 {"name": "Karacabey Sadık Yılmaz İlçe Halk Kütüphanesi", "kind": "library", "address": "Tavşanlı Mah. Sadık Yılmaz Cad. No:25/18 B Blok Karacabey/Bursa", "town": "Karacabey/Bursa", "source": "bursa.ktb.gov.tr"}
 {"name": "Keles İlçe Halk Kütüphanesi", "kind": "library", "address": "Cuma Mah. Tahir Hoca Cad. Belediye Kültür Merkezi No:8 Kat:3 Keles/Bursa", "town": "Keles/Bursa", "source": "bursa.ktb.gov.tr"}
 {"name": "Kestel İlçe Halk Kütüphanesi", "kind": "library", "address": "Avp Mahallesi Gazi Cad. No:10 Kültür Merkezi 1. Kat Kestel/Bursa", "town": "Kestel/Bursa", "source": "bursa.ktb.gov.tr"}

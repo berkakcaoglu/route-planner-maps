@@ -424,7 +424,7 @@
 {"name": "Çorlu İlçesi Hizmet Birimlerini Destekleme ve Yardım Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI CD. NO:32 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Türkiye Sakatlar Derneği Çorlu Şubesi", "kind": "place", "address": "GÖLCÜK MEYDANI BELEDİYE DÜKKANLARI CD. NO: NO.2 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Çorlu Eğitim Derneği", "kind": "place", "address": "KAZIMİYE MAH. OMURTAK CAD. SEZER İŞ MERKEZİ NO:13", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
-{"name": "Balkan Göçmenleri İktisadi Sosyal Kültürel Araştırma ve Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAHALLESİ ŞEHİT TEĞMEN YAVUZER CADDESİ ARCA İŞ MERKEZİ . NO: 84", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
+{"name": "Balkan Göçmenleri İktisadi Sosyal Kültürel Araştırma ve Yardımlaşma Derneği", "kind": "place", "address": "ŞEYHSİNAN MAHALLESİ ŞEHİT TEĞMEN YAVUZER CADDESİ ARCA İŞ MERKEZİ . NO: 84", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr", "lat": 41.15936, "lon": 27.80126}
 {"name": "Çorlu Eğitim Tarih ve Kültür Hizmetlerine Yardım Derneği", "kind": "place", "address": "KAZIMİYE MAH. AŞIK VEYSEL-SOKAK DISKAPINO:10 -- ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Çorlu Çanakkaleliler Yardımlaşma Derneği", "kind": "place", "address": "MUHİTTİN MAH. ATATÜRK BULVARI SÖNMEZ APT NO:25/1", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Çorlu Edirneliler Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI CAD. ÇUKURÇEŞME SK. 1. SK 20", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
@@ -504,7 +504,7 @@
 {"name": "Gerçek Yoga Eğitmenleri Derneği", "kind": "place", "address": "ERSÖZLER ÇARŞISI MAH. YURTSEVER PASAJI SİT. NO: 23/24 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Çorlu İlim ve Hizmet Derneği", "kind": "place", "address": "KAZIMİYE MAH. PİRİREİS CD. NO: 4 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Trakya Van Sosyal Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. MENEKŞE - SOKAK Dış Kapı No:8 A İç Kapı No: ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
-{"name": "Çorlu Kardelen Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. SALİH OMURTAK-CADDE DISKAPINO:180 -GÜR İŞ MERKEZİ- İÇKAPINO:Z10 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
+{"name": "Çorlu Kardelen Yardımlaşma ve Dayanışma Derneği", "kind": "place", "address": "KEMALETTİN MAH. SALİH OMURTAK-CADDE DISKAPINO:180 -GÜR İŞ MERKEZİ- İÇKAPINO:Z10 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr", "lat": 41.15934, "lon": 27.80427}
 {"name": "Çorlu Öz Edirneliler Dayanışma Derneği", "kind": "place", "address": "REŞADİYE MAH. MANDIRACI 1.-SOKAK DISKAPINO:20 A-- ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Akıl Oyunları Derneği", "kind": "place", "address": "ESENTEPE MAH. ÇAMLIBEL - CADDE Dış Kapı No:8 İç Kapı No: 25 ÇORLU/TEKİRDAĞ/TURKIYE", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}
 {"name": "Sarılar Mahallesi Doğayı Koruma ve Güzelleştirme Derneği", "kind": "place", "address": "SARILAR MAH. ÇAMLIK CD. NO: 37 / 1 59850 ÇORLU/TEKİRDAĞ", "town": "Çorlu/Tekirdağ", "source": "ulasav.csb.gov.tr"}

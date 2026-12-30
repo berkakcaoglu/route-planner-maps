@@ -816,7 +816,7 @@
 {"name": "Seydikemer Malmüdürlüğü", "kind": "office", "address": "Cumhurriyet Mah. İnönü Cad.No:4 Hükümet Konağı Kat:1 Seydikemer/MUĞLA", "town": "Seydikemer/Muğla", "province": "Muğla", "source": "gib.gov.tr"}
 {"name": "Muş Vergi Dairesi Müdürlüğü", "kind": "office", "address": "\"Sunay Mahallesi İstasyon Caddesi, Atatürk Bulvar Zümrüt TOVER İş Merkezi Kat 2 Merkez/MUŞ", "town": "Muş", "province": "Muş", "also": ["Muş Vergi Dairesi"], "source": "gib.gov.tr"}
 {"name": "Korkut Malmüdürlüğü", "kind": "office", "address": "Bahçelievler Mah. 2. Cadde No:74 Korkut/ MUŞ", "town": "Korkut/Muş", "province": "Muş", "source": "gib.gov.tr"}
-{"name": "Hasköy Malmüdürlüğü", "kind": "office", "address": "Sunay Mah. Atatürk Bulv. Hükümet Konağı No:34 A Hasköy /MUŞ", "town": "Hasköy/Muş", "province": "Muş", "source": "gib.gov.tr"}
+{"name": "Hasköy Malmüdürlüğü", "kind": "office", "address": "Sunay Mah. Atatürk Bulv. Hükümet Konağı No:34 A Hasköy /MUŞ", "town": "Hasköy/Muş", "province": "Muş", "source": "gib.gov.tr", "lat": 38.74055, "lon": 41.49526}
 {"name": "Malazgirt Malmüdürlüğü", "kind": "office", "address": "Danışmentgazi Mah. Şehit Kaymakam Muhammet Fatih Safitürk Caddesi No:6 Kat:3/32 Malazgirt/MUŞ", "town": "Malazgirt/Muş", "province": "Muş", "source": "gib.gov.tr"}
 {"name": "Varto Malmüdürlüğü", "kind": "office", "address": "Kültür Mah. Jandarma Sok. Varto Hükümet Konağı Kat.1 Varto/MUŞ", "town": "Varto/Muş", "province": "Muş", "source": "gib.gov.tr"}
 {"name": "Bulanık Malmüdürlüğü", "kind": "office", "address": "Zafer Mah. Selehattin Eyyubi Cad. No:67 Bulanık/MUŞ", "town": "Bulanık/Muş", "province": "Muş", "source": "gib.gov.tr"}
@@ -927,7 +927,7 @@
 {"name": "Site Vergi Dairesi Müdürlüğü", "kind": "office", "address": "Yenişehir Mah. 52-9. Sok. No: 4 Defterdarlık Hizmet Binası A Blok Kat: 0-1-2 SİVAS / MERKEZ", "town": "Site", "province": "Sivas", "also": ["Site Vergi Dairesi"], "source": "gib.gov.tr"}
 {"name": "Şarkışla Vergi Dairesi Müdürlüğü", "kind": "office", "address": "Kayalıyokuş Mah. Cumhuriyet Cad. No:3 Şarkışla/SİVAS", "town": "Şarkışla/Sivas", "province": "Sivas", "also": ["Şarkışla Vergi Dairesi"], "source": "gib.gov.tr"}
 {"name": "Akıncılar Malmüdürlüğü", "kind": "office", "address": "Yeni Mah.Cumhuriyet Cad. No: 76 Hükümet Konağı Kat:2 AKINCILAR/SIVAS", "town": "Akıncılar/Sivas", "province": "Sivas", "source": "gib.gov.tr"}
-{"name": "Altınyayla Malmüdürlüğü", "kind": "office", "address": "R,öçten Mah.Cumhuriyet Cad. No:37/2 Hükümet Konağı ALTINYAYLA/SİVAS", "town": "Altınyayla/Sivas", "province": "Sivas", "source": "gib.gov.tr"}
+{"name": "Altınyayla Malmüdürlüğü", "kind": "office", "address": "R,öçten Mah.Cumhuriyet Cad. No:37/2 Hükümet Konağı ALTINYAYLA/SİVAS", "town": "Altınyayla/Sivas", "province": "Sivas", "source": "gib.gov.tr", "lat": 39.27367, "lon": 36.74909}
 {"name": "Divriği Malmüdürlüğü", "kind": "office", "address": "Mercantepe Mh. Dilekçe Sk. No:1 Divriği/SİVAS", "town": "Divriği/Sivas", "province": "Sivas", "source": "gib.gov.tr"}
 {"name": "Doğanşar Malmüdürlüğü", "kind": "office", "address": "Cinci Mah. Hastane Cad. No:5 Kaymakamlık Hizmet Binası Doğanşar/SİVAS", "town": "Doğanşar/Sivas", "province": "Sivas", "source": "gib.gov.tr"}
 {"name": "Gemerek Malmüdürlüğü", "kind": "office", "address": "Bahçeli Mahalle Badem Sokak No:2 Hükümet Konağı Gemerek/SİVAS", "town": "Gemerek/Sivas", "province": "Sivas", "source": "gib.gov.tr"}

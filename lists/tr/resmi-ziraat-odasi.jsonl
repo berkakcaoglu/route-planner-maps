@@ -116,7 +116,7 @@
 {"name": "Savaştepe Ziraat Odası", "kind": "office", "address": "Cumhuriyet Mah. Fırat Sk. No:5 Savaştepe-Balıkesir", "town": "Savaştepe/Balıkesir", "source": "tzob.org.tr"}
 {"name": "Sındırgı Ziraat Odası", "kind": "office", "address": "Camii Kebir Mah. Harmanlık Cad. No:1/B Sındırgı-Balıkesir", "town": "Sındırgı/Balıkesir", "source": "tzob.org.tr"}
 {"name": "Susurluk Ziraat Odası", "kind": "office", "address": "Han Mah. Abdullah Altınbaş Sk. No:1/C Susurluk-Balıkesir", "town": "Susurluk/Balıkesir", "source": "tzob.org.tr"}
-{"name": "Karesi Ziraat Odası", "kind": "office", "address": "Hisariçi Mah. Hasanbaba Çarşısı Kat : 5 Karesi-Balıkesir", "town": "Karesi/Balıkesir", "source": "tzob.org.tr"}
+{"name": "Karesi Ziraat Odası", "kind": "office", "address": "Hisariçi Mah. Hasanbaba Çarşısı Kat : 5 Karesi-Balıkesir", "town": "Karesi/Balıkesir", "source": "tzob.org.tr", "lat": 39.64917, "lon": 27.88101}
 {"name": "Bilecik Ziraat Odası", "kind": "office", "address": "Ertuğrulgazi Mah. Ertuğrulgazi Cad. No:33/3 Bilecik", "town": "Bilecik", "source": "tzob.org.tr"}
 {"name": "Bozüyük Ziraat Odası", "kind": "office", "address": "Yeni Mah. Mercan Sok. No:6/A Bozüyük-Bilecik", "town": "Bozüyük/Bilecik", "source": "tzob.org.tr"}
 {"name": "Gölpazarı Ziraat Odası", "kind": "office", "address": "Orta Mah. Edebali Sk. No : 10 Gölpazarı-Bilecik", "town": "Gölpazarı/Bilecik", "source": "tzob.org.tr"}
@@ -328,7 +328,7 @@
 {"name": "Silifke Ziraat Odası", "kind": "office", "address": "Saray Mah.Sanatçılar 2 Sk. Okur İşhanı Kat :3 No:301 Silifke-Mersin", "town": "Silifke/Mersin", "source": "tzob.org.tr"}
 {"name": "Tarsus Ziraat Odası", "kind": "office", "address": "Şehitkerim Mah. 3409 Sk No 6/ A Tarsus Mersin", "town": "Tarsus/Mersin", "source": "tzob.org.tr"}
 {"name": "Arnavutköy Ziraat Odası", "kind": "office", "address": "Merkez Mah. Nenehatun Cad. No:14 Arnavutköy İstanbul", "town": "Arnavutköy/İstanbul", "source": "tzob.org.tr"}
-{"name": "Başakşehir Ziraat Odası", "kind": "office", "address": "Yenikent Mah. Doğan Araslı Bul. Eskule Avm. No:174 Esenyurt-İstanbul", "town": "Başakşehir/İstanbul", "source": "tzob.org.tr"}
+{"name": "Başakşehir Ziraat Odası", "kind": "office", "address": "Yenikent Mah. Doğan Araslı Bul. Eskule Avm. No:174 Esenyurt-İstanbul", "town": "Başakşehir/İstanbul", "source": "tzob.org.tr", "lat": 41.03449, "lon": 28.68076}
 {"name": "Beykoz Ziraat Odası", "kind": "office", "address": "Akbaba Mah. Kireçli Çıkmazı No:4 Beykoz İstanbul", "town": "Beykoz/İstanbul", "source": "tzob.org.tr"}
 {"name": "Büyükçekmece Ziraat Odası", "kind": "office", "address": "Dizdariye Mah. Ihlamur Sk. Eroğlu Apt. No:8/1 Büyükçekmece-İstanbul", "town": "Büyükçekmece/İstanbul", "source": "tzob.org.tr"}
 {"name": "Çatalca Ziraat Odası", "kind": "office", "address": "Kaleiçi Mah. Teyfik Erdönmez Cad. Özel İdare İş Merkezi No:1/2 Çatalca-İstanbul", "town": "Çatalca/İstanbul", "source": "tzob.org.tr"}
@@ -493,7 +493,7 @@
 {"name": "Nusaybin Ziraat Odası", "kind": "office", "address": "Yeni Turan Mah. Mithat Paşa Sk. Aktaşlar Apt. Kat:2 No:6 Nusaybin-Mardin", "town": "Nusaybin/Mardin", "source": "tzob.org.tr"}
 {"name": "Ömerli Ziraat Odası", "kind": "office", "address": "Yenimahalle Cumhuriyet Cad. Şahin Market Üstü Ömerli-Mardin", "town": "Ömerli/Mardin", "source": "tzob.org.tr"}
 {"name": "Savur Ziraat Odası", "kind": "office", "address": "Devlet Mah. Zeynel Abidin Erdem Cad. No:21 Savur-Mardin", "town": "Savur/Mardin", "source": "tzob.org.tr"}
-{"name": "Artuklu Ziraat Odası", "kind": "office", "address": "13 Mart Mah. 8.Sk. Çağdaş İş Merkezi Bina No:5 Kat.1 No:1 Artuklu Mardin", "town": "Artuklu/Mardin", "source": "tzob.org.tr"}
+{"name": "Artuklu Ziraat Odası", "kind": "office", "address": "13 Mart Mah. 8.Sk. Çağdaş İş Merkezi Bina No:5 Kat.1 No:1 Artuklu Mardin", "town": "Artuklu/Mardin", "source": "tzob.org.tr", "lat": 37.32365, "lon": 40.72322}
 {"name": "Bodrum Ziraat Odası", "kind": "office", "address": "Yokuşbaşı Mah. Külcü Sk. Şeref Konday İşhanı No:49/24 Bodrum-Muğla", "town": "Bodrum/Muğla", "source": "tzob.org.tr"}
 {"name": "Dalaman Ziraat Odası", "kind": "office", "address": "Ege Mah. Hakkı Ege Cad. No:14 Dalaman-Muğla", "town": "Dalaman/Muğla", "source": "tzob.org.tr"}
 {"name": "Fethiye Ziraat Odası", "kind": "office", "address": "Pazar Yeri Mh. Süleyman Demirel Bul. No:232 Fethiye-Muğla", "town": "Fethiye/Muğla", "source": "tzob.org.tr"}

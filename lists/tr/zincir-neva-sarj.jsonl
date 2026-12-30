@@ -1,7 +1,7 @@
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Macun, Fatih Sultan Mehmet Blv No:244", "town": "Yenimahalle/Ankara", "also": ["A City AVM"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Elvan, 1935. Sk. No:5", "town": "Etimesgut/Ankara", "also": ["A Life Hospital / Etimesgut"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Eti Mahallesi, Ali Suavi", "town": "Çankaya/Ankara", "also": ["Ak-Han İş Merkezi"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beşikkaya, 2022. Sk", "town": "Altındağ/Ankara", "also": ["Altınköy Açık Hava Müzesi"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beşikkaya, 2022. Sk", "town": "Altındağ/Ankara", "also": ["Altınköy Açık Hava Müzesi"], "source": "nevasarj.com", "lat": 39.97751, "lon": 32.95635}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Karapürçek, Altınköy At Maneji, 510/1. Sk.", "town": "Altındağ/Ankara", "also": ["Altınköy At Manej Alanı"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Akşemsettin, 215/B, Doğukent Cd.", "town": "Mamak/Ankara", "also": ["Anatolium AVM"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ahi Evran OSB Mah. ASO Bulvarı No:1/101", "town": "Sincan/Ankara", "also": ["ASO 1.OSB Başkanlığı"], "source": "nevasarj.com"}
@@ -11,20 +11,20 @@
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beştepe, Dumlupınar Blv. No:6", "town": "Yenimahalle/Ankara", "also": ["Armada AVM"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Anafartalar, Fuat Börekçi Cd. 70", "town": "Altındağ/Ankara", "also": ["Aski Önü Otopark"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Aso 1. Osb Mahallesi Marifet", "town": "Sincan/Ankara", "also": ["ASO 1. OSB Başkanlığı Marifet Cami Otoparkı"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara Sincan 1. Organize Sanayi Bölgesi 239/2. Sk. No:7", "town": "Sincan/Ankara", "also": ["ASO-SEM Sürekli Eğitim Merkezi"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara Sincan 1. Organize Sanayi Bölgesi", "town": "Sincan/Ankara", "also": ["ASO Teknik Koleji"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara Sincan 1. Organize Sanayi Bölgesi 239/2. Sk. No:7", "town": "Sincan/Ankara", "also": ["ASO-SEM Sürekli Eğitim Merkezi"], "source": "nevasarj.com", "lat": 39.9725, "lon": 32.55716}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara Sincan 1. Organize Sanayi Bölgesi", "town": "Sincan/Ankara", "also": ["ASO Teknik Koleji"], "source": "nevasarj.com", "lat": 39.98221, "lon": 32.55464}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beştepeler Mahallesi, Mevlana Bulvarı, No:82", "town": "Yenimahalle/Ankara", "also": ["Aşti"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kızılırmak, Mevlana Blv. No:148/A", "town": "Çankaya/Ankara", "also": ["Ata Hyundai Plaza"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kardelen Mah Başkent Bulvarı. No: 224 H", "town": "Yenimahalle/Ankara", "also": ["Atlantis Alışveriş Merkezi Açık Otopark"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Vakıfbank önü, Aşkabat Cad. No:41", "town": "Çankaya/Ankara", "also": ["Aşkabat Caddesi"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Gazi, Hipodrom Cd. No:5", "town": "Altındağ/Ankara", "also": ["Başkent Millet Bahçesi"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Yaşamkent, Mehmet Rifat Börekçi No:16/6", "town": "Çankaya/Ankara", "also": ["Besa Nova Plaza"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, Kanuni Sultan Süleyman Blv No:74", "town": "Çankaya/Ankara", "also": ["Bulvar Beytepe"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Yaşamkent, Mehmet Rifat Börekçi No:16/6", "town": "Çankaya/Ankara", "also": ["Besa Nova Plaza"], "source": "nevasarj.com", "lat": 39.8617, "lon": 32.6433}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, Kanuni Sultan Süleyman Blv No:74", "town": "Çankaya/Ankara", "also": ["Bulvar Beytepe"], "source": "nevasarj.com", "lat": 39.8517, "lon": 32.71017}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Prof. Dr. Taner Kışlalı Mah., Alacaatlı Cad. No: 12/1, Çayyolu, Çankaya", "town": "Yenimahalle/Ankara", "also": ["Çayyolu Çağdaş Market Önü"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mustafa Kemal Mahallesi 2123. Cadde", "town": "Çankaya/Ankara", "also": ["Cepa AVM"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mustafa Kemal Mahallesi 2123. Cadde", "town": "Çankaya/Ankara", "also": ["Cepa AVM"], "source": "nevasarj.com", "lat": 39.91113, "lon": 32.77833}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Hypco Burak Petrol Kurbantepe Caddesi No:2", "town": "Çubuk/Ankara", "also": ["Çubuk Benzinlik"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Yeni Batı, 2402. Sk. No:19", "town": "Yenimahalle/Ankara", "also": ["DASİ Motorlu Araçlar"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara, Macun", "town": "Yenimahalle/Ankara", "also": ["Gimat Gross"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ankara, Macun", "town": "Yenimahalle/Ankara", "also": ["Gimat Gross"], "source": "nevasarj.com", "lat": 39.96035, "lon": 32.76757}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Şeker, Şht. Mehmet Çavuş Cd No:2", "town": "Etimesgut/Ankara", "also": ["Gimsa Park Eryaman"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe Mah. Ali Kuşçu Cd. No 2A/2", "town": "Çankaya/Ankara", "also": ["GMG Garaj Beytepe"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Göksu Parkı No:6", "town": "Etimesgut/Ankara", "also": ["Göksu Park ANFA Otopark"], "source": "nevasarj.com"}
@@ -35,14 +35,14 @@
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Akşemsettin, 215/B, Doğukent Cd.", "town": "Mamak/Ankara", "also": ["IKEA Alışveriş Merkezi"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kızılcaşar Mah. İncek Bulvarı", "town": "Gölbaşı/Ankara", "also": ["İncek Vista"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Fatih Sultan Mehmet Mah, Dumlupınar Blv. No:430", "town": "Etimesgut/Ankara", "also": ["İskitler Döner"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Erler, Eskişehir Yolu 14. Km Üstün Dekocity Merkezi 348/A", "town": "Etimesgut/Ankara", "also": ["Gerçek İstanbul Sosyete Pazarı"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Eskişehir Yolu", "town": "Çankaya/Ankara", "also": ["Kentpark AVM"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Erler, Eskişehir Yolu 14. Km Üstün Dekocity Merkezi 348/A", "town": "Etimesgut/Ankara", "also": ["Gerçek İstanbul Sosyete Pazarı"], "source": "nevasarj.com", "lat": 39.90612, "lon": 32.70119}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Eskişehir Yolu", "town": "Çankaya/Ankara", "also": ["Kentpark AVM"], "source": "nevasarj.com", "lat": 39.91031, "lon": 32.77616}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kültür, 20 A, Kızılırmak Cd.", "town": "Çankaya/Ankara", "also": ["Kocatepe Cami Kapalı Otopark"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Cevizlidere, Mevlana Blv.", "town": "Çankaya/Ankara", "also": ["Konya Yolu (Mevlana Bulvarı)"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Gökkuşağı Cad. No:26 Saray", "town": "Kazan/Ankara", "also": ["Koşal İş Merkezi"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, Kanuni Sultan Süleyman Blv", "town": "Çankaya/Ankara", "also": ["Lodumlu Park Liva Karşısı"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, S. Saltoğlu Blv, Çankaya", "town": "Çankaya/Ankara", "also": ["Lodumlu Park Coffee De Madrid Önü"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mustafa Kemal Mah. Dumlupınar Bul. No: 274 D1 Blok 1 Kat No:5", "town": "Çankaya/Ankara", "also": ["Mahall Ankara"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mustafa Kemal Mah. Dumlupınar Bul. No: 274 D1 Blok 1 Kat No:5", "town": "Çankaya/Ankara", "also": ["Mahall Ankara"], "source": "nevasarj.com", "lat": 39.90957, "lon": 32.75314}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Gazi, Hipodrom Cd. No: 9/22", "town": "Yenimahalle/Ankara", "also": ["Merkez Ankara (Öğrenci Yurdu Yanı)"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Gazi, Hipodrom Cd. No: 9/22", "town": "Yenimahalle/Ankara", "also": ["Merkez Ankara L Blok Önü Açık Otopark"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Gazi, Hipodrom Cd. No: 9/22", "town": "Yenimahalle/Ankara", "also": ["Merkez Ankara M Blok Önü Açık Otopark"], "source": "nevasarj.com"}
@@ -53,14 +53,13 @@
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Birlik Mahallesi 448. Cd. No:69 D:C", "town": "Çankaya/Ankara", "also": ["Neva Kurumsal"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Ümit Mahallesi 2532. Cadde No:4, Ümitköy", "town": "Çankaya/Ankara", "also": ["Neva Şarj Genel Merkez"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kızılırmak, Dumlupınar Blv. No:3 D:C1", "town": "Çankaya/Ankara", "also": ["Next Level AVM"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, Beytepe Mh. 5315 Sk. Officium, B Blok No:9", "town": "Çankaya/Ankara", "also": ["Officium Beytepe"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Beytepe, Beytepe Mh. 5315 Sk. Officium, B Blok No:9", "town": "Çankaya/Ankara", "also": ["Officium Beytepe"], "source": "nevasarj.com", "lat": 39.86725, "lon": 32.70973}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Aşağı Eğlence, Etlik Cd No:103/73", "town": "Keçiören/Ankara", "also": ["Osmanlı İş Merkezi"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "İnönü, Batı Blv No:99", "town": "Yenimahalle/Ankara", "also": ["Özel Bilgi Hastanesi"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Çiçekli, Sanatoryum Cd. No:119", "town": "Keçiören/Ankara", "also": ["Özel Sanatoryum Tıp Merkezi"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "İnönü, Batı Blv No:99", "town": "Yenimahalle/Ankara", "also": ["Özel Bilgi Hastanesi"], "source": "nevasarj.com", "lat": 39.95039, "lon": 32.71611}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Çiçekli, Sanatoryum Cd. No:119", "town": "Keçiören/Ankara", "also": ["Özel Sanatoryum Tıp Merkezi"], "source": "nevasarj.com", "lat": 39.982, "lon": 32.85909}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Oran, Kudüs Cd. No:3", "town": "Çankaya/Ankara", "also": ["Panora AVM"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mehmet Akif Ersoy Mah. Bağdat Cad.", "town": "Yenimahalle/Ankara", "also": ["Podium AVM"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Mehmet Akif Ersoy Mah. Bağdat Cad.", "town": "Yenimahalle/Ankara", "also": ["Podium AVM"], "source": "nevasarj.com", "lat": 39.96478, "lon": 32.74902}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kızılırmak, Hasan Celal Güzel Cd.", "town": "Çankaya/Ankara", "also": ["Safa Camii Çukurambar"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Fatih Sultan Mehmet Blv No:389", "town": "Etimesgut/Ankara", "also": ["Şehit Orgeneral Eşref Bitlis Kışlası"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Sincan", "town": "Sincan/Ankara", "also": ["ASO 1.OSB Başkanlığı Otopark"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "İşçi Blokları, Mevlana Blv. No:190/B", "town": "Çankaya/Ankara", "also": ["Taurus AVM"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Güzeltepe, Dikmen Vadisi 3. Etap No: 2", "town": "Çankaya/Ankara", "also": ["Tavacı Recep Usta Park Vadi"], "source": "nevasarj.com"}
@@ -68,11 +67,11 @@
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Barbaros, Tunalı Hilmi Cd. No:123", "town": "Çankaya/Ankara", "also": ["Tunalı Hilmi Caddesi"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Hacettepe, Ulucanlar Cd. No:63", "town": "Altındağ/Ankara", "also": ["Ulucanlar Cezaevi Müzesi Önü"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "İnönü, 1729. Sk. No:4/1", "town": "Yenimahalle/Ankara", "also": ["Velux Ankara"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Istanbul 227. Km Elmalık Mevkii No:5, Anadolu Otoyolu Abant Bağlantısı", "town": "Bolu/Bolu", "also": ["Highway Outlet AVM"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Istanbul 227. Km Elmalık Mevkii No:5, Anadolu Otoyolu Abant Bağlantısı", "town": "Bolu/Bolu", "also": ["Highway Outlet AVM"], "source": "nevasarj.com", "lat": 40.72243, "lon": 31.46628}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Bayır Mahallesi Çavdır-Fethiye", "town": "Çavdır/Burdur", "also": ["Moil Güçler Petrol"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Uluçam, Denizli Cd.", "town": "Kale/Denizli", "also": ["Dur Yolcu Sarıkavak Dinlenme Tesisleri"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Fatih", "town": "Bozkurt/Denizli", "also": ["Ender Dinlenme Tesisleri"], "source": "nevasarj.com"}
-{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kurşunlu, Ankara Eskişehir Yolu", "town": "Eskişehir/Eskişehir", "also": ["Can Osman Dinlenme Tesisleri"], "source": "nevasarj.com"}
+{"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Kurşunlu, Ankara Eskişehir Yolu", "town": "Eskişehir/Eskişehir", "also": ["Can Osman Dinlenme Tesisleri"], "source": "nevasarj.com", "lat": 39.43976, "lon": 31.56364}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Esenler, Yeni Sille Cd. No: 1", "town": "Selçuklu/Konya", "also": ["Konya Dedeman Hotel & Convention Center"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "Alaylar İki, Konya Manavgat Yolu 2171a", "town": "Seydişehir/Konya", "also": ["Konya Seydişehir Günaydın Dinlenme Tesisleri"], "source": "nevasarj.com"}
 {"name": "Neva Şarj", "brand": "Neva Şarj", "kind": "charge", "address": "İyaşPark AVM Otogar Mahallesi Yeni Denizli", "town": "Dinar/Afyonkarahisar", "also": ["Neva Şarj IYAŞ Park AVM"], "source": "nevasarj.com"}

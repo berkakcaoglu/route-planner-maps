@@ -223,7 +223,7 @@
 {"name": "Bozüyük Sağlıklı Hayat Merkezi", "kind": "health", "address": "Kasımpaşa Mah. Dr. İsmail Bakkalcıoğlu Cad. No:22 Bozüyük / BİLECİK", "town": "Bozüyük/Bilecik", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Söğüt Toplum Sağlığı Merkezi Gebe Okulu", "kind": "health", "address": "Türkmenbaşı Mah. Bilecik yolu 2. Küme evleri no:3/1 Söğüt/Bilecik", "town": "Söğüt/Bilecik", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Gölpazarı Toplum Sağlığı Merkezi Gebe Okulu", "kind": "health", "address": "İstiklal, Maraşal, Fevzi Çakmak Cad. 11700 Gölpazarı / BİLECİK", "town": "Gölpazarı/Bilecik", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Pazaryeri Toplum Sağlığı Merkezi Gebe Okulu", "kind": "health", "address": "Yüzbaşı Mah. 19 Mayıs Cad. Pazaryeri Devlet Hastanesi 2. Kat Pazaryeri/BİLECİK", "town": "Pazaryeri/Bilecik", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Pazaryeri Toplum Sağlığı Merkezi Gebe Okulu", "kind": "health", "address": "Yüzbaşı Mah. 19 Mayıs Cad. Pazaryeri Devlet Hastanesi 2. Kat Pazaryeri/BİLECİK", "town": "Pazaryeri/Bilecik", "source": "İl Sağlık Müdürlüğü", "lat": 40.00233, "lon": 29.90099}
 {"name": "Bilecik Merkez Toplum Sağlığı Merkezi", "kind": "health", "address": "BAHÇELİEVLER MAH. GÜNDÜZ SOK. NO:1/2 MERKEZ/BİLECİK", "town": "Merkez/Bilecik", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Solhan İlçe Sağlık Müdürlüğü", "kind": "office", "address": "Yeni Mahalle Erbakan Caddesi No: 20 Solhan/BİNGÖL", "town": "Solhan/Bingöl", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Solhan Merkez Aile Sağlığı Merkezi", "kind": "health", "address": "Yeni Mahalle Erbakan Caddesi No: 20 Solhan/BİNGÖL", "town": "Solhan/Bingöl", "source": "İl Sağlık Müdürlüğü"}
@@ -607,7 +607,7 @@
 {"name": "Çukurca Toplum Sağlığı Merkezi", "kind": "health", "address": "Emirşaban, Cumhuriyet Cad., 30700 Çukurca/HAKKARİ", "town": "Çukurca/Hakkari", "source": "İl Sağlık Müdürlüğü"}
 {"name": "No.lu 112 Acil Sağ.Hiz.İstasyonu İstiklal", "kind": "health", "address": "İstiklal Mh. 104. Cd. No: 30/7 Merkez / Isparta", "town": "Merkez/Isparta", "source": "İl Sağlık Müdürlüğü"}
 {"name": "No.lu 112 Acil Sağ.Hiz.İstasyonu – Hzırbey", "kind": "health", "address": "Hızırbey Mah 1559 sok. No3 Sağlıklı Hayat Merkezi Bahçesi Merkez /Isparta", "town": "Merkez/Isparta", "source": "İl Sağlık Müdürlüğü"}
-{"name": "No.lu 112 Acil Sağ.Hiz.İstasyonu - Çünür", "kind": "health", "address": "Çünür Mh. Çünür Aile Sağlığı Merkezi İçi Yolu No:8 Merkez / Isparta", "town": "Merkez/Isparta", "source": "İl Sağlık Müdürlüğü"}
+{"name": "No.lu 112 Acil Sağ.Hiz.İstasyonu - Çünür", "kind": "health", "address": "Çünür Mh. Çünür Aile Sağlığı Merkezi İçi Yolu No:8 Merkez / Isparta", "town": "Merkez/Isparta", "source": "İl Sağlık Müdürlüğü", "lat": 37.81908, "lon": 30.53077}
 {"name": "No.lu 112 Acil Sağ.Hiz.İstasyonu -Gülistan", "kind": "health", "address": "Gülistan Mh. 2816. Mehmet Ali Karabay Sk. No:15/1/8 Merkez / Isparta", "town": "Merkez/Isparta", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Özel Meddem Hastanesi", "kind": "health", "address": "Çünür Mahallesi 102 Cadde No:179 31 / ISPARTA", "town": "Isparta", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Özel Davraz Yaşam Hastanesi", "kind": "health", "address": "Piri Mehmet Mah.1724 Sokak No:131 / ISPARTA", "town": "Isparta", "source": "İl Sağlık Müdürlüğü"}
@@ -923,7 +923,7 @@
 {"name": "Çarşamba KETEM", "kind": "health", "address": "Orta Mah. Atatürk Bulvarı No:18 İlçe Sağlık Müdürlüğü Binası 5. Kat Çarşamba/SAMSUN", "town": "Çarşamba/Samsun", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Bafra KETEM", "kind": "health", "address": "Kızılırmak Mah. 19 Mayıs Cad. No:6 İlçe Sağlık Müdürlüğü Binası 2. Kat Bafra/SAMSUN", "town": "Bafra/Samsun", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Atakum KETEM", "kind": "health", "address": "Atatürk Cad. Cumhuriyet Mah. No:371 Sağlıklı Hayat Merkezi Kat:2 Atakum/Samsun", "town": "Atakum/Samsun", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Canik KETEM", "kind": "health", "address": "Karşıyaka Mah. Hicret Sok. No:1 Canik Sağlıklı Hayat Merkezi Binası Canik/Samsun", "town": "Canik/Samsun", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Canik KETEM", "kind": "health", "address": "Karşıyaka Mah. Hicret Sok. No:1 Canik Sağlıklı Hayat Merkezi Binası Canik/Samsun", "town": "Canik/Samsun", "source": "İl Sağlık Müdürlüğü", "lat": 41.26667, "lon": 36.34722}
 {"name": "Vezirköprü KETEM", "kind": "health", "address": "Fazıl Ahmet Paşa Mah. 121. Sok. No:1 İlçe Sağlık Müdürlüğü Giriş Katı 55900 Vezirköprü/Samsun", "town": "Vezirköprü/Samsun", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Özel Medikalpark Hastanesi", "kind": "health", "address": "MİMARSİNAN MAH.ALPARSLAN BULV.NO:17 ATAKUM", "town": "Samsun", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Ondokuzmayıs Diyaliz Mrk", "kind": "health", "address": "KÖRFEZ MAH.19 MAYIS BUL.NO: 124 ATAKUM", "town": "Samsun", "source": "İl Sağlık Müdürlüğü"}
@@ -955,11 +955,11 @@
 {"name": "Siirt Şirvan Toplum Sağlığı Merkezi", "kind": "health", "address": "Küfre Mahallesi Şehit Yzb. Hakkı Akyüz Caddesi, Şirvan, Siirt", "town": "Siirt", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Siirt Tillo Toplum Sağlığı Merkezi", "kind": "health", "address": "Hz. Fakirullah Mah., İbrahim Hakkı Çalıpkulu Blv., No:17/A, Tillo, Siirt", "town": "Siirt", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Siirt İL Sağlık Müdürlüğü Arabuluculuk Komisyonu", "kind": "office", "address": "Yeni Mah. Medine Cad. No:8A 56100 Merkez/Siirt 56100 Türkiye KEP", "town": "Siirt", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Ketem", "kind": "health", "address": "Yeni Mah. KYK Yurdu Yanı, Siirt Eğitim ve Araştırma Hastanesi Merkez/Siirt", "town": "Merkez/Siirt", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Ketem", "kind": "health", "address": "Yeni Mah. KYK Yurdu Yanı, Siirt Eğitim ve Araştırma Hastanesi Merkez/Siirt", "town": "Merkez/Siirt", "source": "İl Sağlık Müdürlüğü", "lat": 37.9413, "lon": 41.9375}
 {"name": "Verem Savaş Dispanseri", "kind": "health", "address": "Barış Mahallesi, Şeyh Ebül Vefa Cd. No :30, 56100 Siirt Merkez/Siirt", "town": "Merkez/Siirt", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Siirt Merkez Toplum Sağlığı Merkezi", "kind": "health", "address": "Yeni Mahalle M.Nebil Oktay caddesi no:6", "town": "Siirt", "source": "İl Sağlık Müdürlüğü"}
 {"name": "İlçe Sağlık Müdürlükleri", "kind": "office", "address": "Fırat Mah. Beykent Cad. No:134 Kurtalan/Siirt", "town": "Kurtalan/Siirt", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Sağlıklı Hayat Merkezi", "kind": "health", "address": "Merkez Toplum Sağlığı Merkezi, Yeni Mahalle m.nebil Oktay caddesi no:6 Merkez/Siirt", "town": "Merkez/Siirt", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Sağlıklı Hayat Merkezi", "kind": "health", "address": "Merkez Toplum Sağlığı Merkezi, Yeni Mahalle m.nebil Oktay caddesi no:6 Merkez/Siirt", "town": "Merkez/Siirt", "source": "İl Sağlık Müdürlüğü", "lat": 37.93834, "lon": 41.93772}
 {"name": "Yaykıl Sağlık Evi", "kind": "health", "address": "Resuloğlu Mah. Yaykıl Köyü", "town": "Sinop", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Yenikent Sağlık Evi", "kind": "health", "address": "Yenikent Mah., Yenikent Köyü", "town": "Sinop", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Hacıselli Köyü Sağlık Evi", "kind": "health", "address": "Çiftçi Mah., Hacıselli Köyü", "town": "Sinop", "source": "İl Sağlık Müdürlüğü"}
@@ -1142,7 +1142,7 @@
 {"name": "Merkez Toplum Sağlığı Merkezi", "kind": "health", "address": "Develik Mah.Çamlık Cad.No:9 Merkez/YOZGAT", "town": "Merkez/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Saraykent Toplum Sağlığı Merkezi", "kind": "health", "address": "Fatih Sultan Mehmet Mah. Gazi Mustafa Kemal Cad. Okul Sok. No:3 2. Kat 66320 Saraykent/YOZGAT", "town": "Saraykent/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Şefaatli Toplum Sağlığı Merkezi", "kind": "health", "address": "Fatih Mah. Yozgat Cad. No: 48/1 Şefaatli / YOZGAT", "town": "Şefaatli/Yozgat", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Yenifakılı Toplum Sağlığı Merkezi", "kind": "health", "address": "Mehmet Akif Ersoy Mah. Yenifakılı Devlet Hastanesi Yenifakılı/YOZGAT", "town": "Yenifakılı/Yozgat", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Yenifakılı Toplum Sağlığı Merkezi", "kind": "health", "address": "Mehmet Akif Ersoy Mah. Yenifakılı Devlet Hastanesi Yenifakılı/YOZGAT", "town": "Yenifakılı/Yozgat", "source": "İl Sağlık Müdürlüğü", "lat": 39.19785, "lon": 35.00391}
 {"name": "Akdağmadeni Dr.Vasıf Bülent Oğuz Aile Sağlığı Merkezi", "kind": "health", "address": "İstanbulluoğlu Mah. Nida Tüfekçi Cad. 39/1 Akdağmadeni/YOZGAT", "town": "Akdağmadeni/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Akdağmadeni 2 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Çamlık Mah.Hızır İlyas Cad.No:5 Akdağmadeni/YOZGAT", "town": "Akdağmadeni/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Akdağmadeni Dr.Ali Sinmez 3 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Güneyli Mah. İlkokul Cad. No:9 Akdağmadeni/YOZGAT", "town": "Akdağmadeni/Yozgat", "source": "İl Sağlık Müdürlüğü"}
@@ -1174,7 +1174,7 @@
 {"name": "Sorgun2 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Ahmetefendi Mah. 3043. Sok. No:2 Sorgun/YOZGAT", "town": "Sorgun/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Şefaatli 1 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Yeni Mah. Belediye cad. no:3 Şefaatli/YOZGAT", "town": "Şefaatli/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Şefaatli 2 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Kale Mah.Alpaslan Cad.No/25 D:1 Şefaatli/ YOZGAT", "town": "Şefaatli/Yozgat", "source": "İl Sağlık Müdürlüğü"}
-{"name": "Yenifakılı Aile Sağlığı Merkezi", "kind": "health", "address": "Mehmet Akif Ersoy Mah. Yenifakılı Devlet Hastanesi Yenifakılı/YOZGAT", "town": "Yenifakılı/Yozgat", "source": "İl Sağlık Müdürlüğü"}
+{"name": "Yenifakılı Aile Sağlığı Merkezi", "kind": "health", "address": "Mehmet Akif Ersoy Mah. Yenifakılı Devlet Hastanesi Yenifakılı/YOZGAT", "town": "Yenifakılı/Yozgat", "source": "İl Sağlık Müdürlüğü", "lat": 39.19785, "lon": 35.00391}
 {"name": "Yerköy 1 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Hüyük Mah. Nadir Camii Cad. Bayraktar Sok. 66900 Yerköy /YOZGAT", "town": "Yerköy/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Yerköy 2 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "100. Yıl Mah. Afetevleri Cad. No:1 Yerköy/ YOZGAT", "town": "Yerköy/Yozgat", "source": "İl Sağlık Müdürlüğü"}
 {"name": "Yerköy 3 Nolu Aile Sağlığı Merkezi", "kind": "health", "address": "Erzurum Mah. Sağlık Ocağı Cad. No:10 Yerköy/ YOZGAT", "town": "Yerköy/Yozgat", "source": "İl Sağlık Müdürlüğü"}

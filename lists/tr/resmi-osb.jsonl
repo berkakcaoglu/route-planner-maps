@@ -7842,7 +7842,7 @@
 {"name": "Acs Ankara Cephe Sistemleri", "kind": "office", "address": "1213. Cadde No:23", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ada Matbacılık Yay", "kind": "office", "address": "1577. Cadde No:22", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ada Nature Metal Kons. Baca Sistemleri", "kind": "office", "address": "Atisan Sanayi Sitesi 253.Sokak No:7 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Ada Sızdırmazlık Kauçuk", "kind": "office", "address": "100. Yıl Bulvarı Kosova İş Merkezi No:137 / L Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Ada Sızdırmazlık Kauçuk", "kind": "office", "address": "100. Yıl Bulvarı Kosova İş Merkezi No:137 / L Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.98294, "lon": 32.73995}
 {"name": "Adabağ Yapı", "kind": "office", "address": "1265. Cadde No:18", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Adana Ekspres Beyaz Kılıç Nakliyat", "kind": "office", "address": "1154/1. Cadde No:18", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Adanır Lazer Makina ve Metal Santic", "kind": "office", "address": "Uzayçağı Cad. 1155. Cadde No:2", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -7883,7 +7883,7 @@
 {"name": "Ahed Plastik", "kind": "office", "address": "1232. Cadde No:36", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ahi Kalıp ve Makina", "kind": "office", "address": "1231. Cadde No:16", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ahi Medya Danışmanlık", "kind": "office", "address": "Uzayçağı Cad. No:148 C-11", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Altaşsan Makina", "kind": "office", "address": "İvedik Organize Sanayi Bölgesi, Arı Sitesi 684. Sokak No:39 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500]}
+{"name": "Altaşsan Makina", "kind": "office", "address": "İvedik Organize Sanayi Bölgesi, Arı Sitesi 684. Sokak No:39 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500], "lat": 39.89913, "lon": 32.68976}
 {"name": "Öz Arslan Elektrik", "kind": "office", "address": "Uzay Çağı Caddesi 1251.Sokak No:5 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ahmet Beşler CNC Metal", "kind": "office", "address": "1234. Cadde No:107", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "As Makina", "kind": "office", "address": "1243. Sokak No:18", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -7945,7 +7945,7 @@
 {"name": "Aksagül İnşaat Hırd. Taah", "kind": "office", "address": "1567. Sokak No:38", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Akşam Makina", "kind": "office", "address": "1230/1. Sokak No:14", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Akşam Motor", "kind": "office", "address": "U. Cemal Erkin Cad. No:49", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Aksantek Yapı Malzemeleri", "kind": "office", "address": "OSB Mah. 100.Yıl Bulvarı Ostim Prestij İş Merkezi 55 / A Blok No:11 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500]}
+{"name": "Aksantek Yapı Malzemeleri", "kind": "office", "address": "OSB Mah. 100.Yıl Bulvarı Ostim Prestij İş Merkezi 55 / A Blok No:11 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500], "lat": 39.99284, "lon": 32.7347}
 {"name": "Aksaray Unlu Mam.Gıda", "kind": "office", "address": "1273. Cadde No:8", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Aksis Grup Alüminyum İnşaat", "kind": "office", "address": "1214. Cadde No:23", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Aksu Krom Paslanmaz Çelik Makina İmalat", "kind": "office", "address": "1201. Cadde No:149", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -8212,7 +8212,7 @@
 {"name": "As-Su Su Teknolojileri Madencilik Kimya", "kind": "office", "address": "1264. Sokak No:10", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "As Yılmazlar Otomotiv", "kind": "office", "address": "1201. Cadde No:139", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Asa Grup Makina Petrol İnşaat. Taş", "kind": "office", "address": "1244. Cadde No:24", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Ritek Teknik", "kind": "office", "address": "Ostim Mah. 100.Yıl Bulvarı Bosna İş Merkezi No:35/78 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500]}
+{"name": "Ritek Teknik", "kind": "office", "address": "Ostim Mah. 100.Yıl Bulvarı Bosna İş Merkezi No:35/78 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "near": [39.972, 32.745, 3500], "lat": 39.96724, "lon": 32.74625}
 {"name": "Asal", "kind": "office", "address": "Ahi Evran Cad. No:33-35", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Asan Makine İmalat İnşaat Taah. Otomotiv", "kind": "office", "address": "1171. Cadde No:10", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Asay Lazer Kesim Savunma Sistemleri", "kind": "office", "address": "1185. Cadde No:26", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -8650,7 +8650,7 @@
 {"name": "Arhan Makina", "kind": "office", "address": "Ahi Evran Cad. No:18/1 44", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Cihan Gaz", "kind": "office", "address": "Ahi Evran Cad. No:52", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "İpar Lazer Makina", "kind": "office", "address": "1235. Cadde No:42", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Başkent Temizlik", "kind": "office", "address": "100. Yıl Bulvarı Bosna İş Merkezi No:35/25", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Başkent Temizlik", "kind": "office", "address": "100. Yıl Bulvarı Bosna İş Merkezi No:35/25", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.96724, "lon": 32.74625}
 {"name": "Çilek Kimya ve Boya", "kind": "office", "address": "1567. Sokak No:57", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Çim İnşaat ve Makina", "kind": "office", "address": "1200. Cadde No:3", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Çimkent İnşaat Hayvan", "kind": "office", "address": "1424. Sokak No:6", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -8663,7 +8663,7 @@
 {"name": "CKP Savunma Sistemleri İnşaat", "kind": "office", "address": "Cevat Dündar Cad. No:1/1 72", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Classman Grup Otomotiv", "kind": "office", "address": "1134. Sokak No:9", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "CLK Araç Üstü Ekipmanları", "kind": "office", "address": "1234. Cadde No:9", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Cma Enerji Üretim Yatırım", "kind": "office", "address": "Mah. 100.Yıl Bul. Ostim Prestij İş Merkezi N:55 C Blok D:45", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Cma Enerji Üretim Yatırım", "kind": "office", "address": "Mah. 100.Yıl Bul. Ostim Prestij İş Merkezi N:55 C Blok D:45", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.99284, "lon": 32.7347}
 {"name": "CMD Makina Elektrik", "kind": "office", "address": "1200. Cadde No:117", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Cmıt Bilişim ve Arge", "kind": "office", "address": "Cevat Dündar Cad. No:1/1 24", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "CML Trafik İş Güv. Reklam Org. Metal", "kind": "office", "address": "1183. Cadde No:23", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -8913,8 +8913,8 @@
 {"name": "Ekspres Hidrolik Makina", "kind": "office", "address": "1129 Cadde No:13", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ektaş Kimya Pros", "kind": "office", "address": "1230/1. Sokak No:5", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Ekvator Grup Isıtma Soğutma", "kind": "office", "address": "1155. Cadde No:1 E", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Elbesis Elektronik Savunma Sistemleri", "kind": "office", "address": "Ostim MH. Uzay Çağı CD. Ayık İş Merkezi No:148/2-B12", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Elçi Teknik Akşam Karbon", "kind": "office", "address": "100. Yıl Bulvarı Bosna İş Merkezi No:35/98", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Elbesis Elektronik Savunma Sistemleri", "kind": "office", "address": "Ostim MH. Uzay Çağı CD. Ayık İş Merkezi No:148/2-B12", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.9832, "lon": 32.74888}
+{"name": "Elçi Teknik Akşam Karbon", "kind": "office", "address": "100. Yıl Bulvarı Bosna İş Merkezi No:35/98", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.96724, "lon": 32.74625}
 {"name": "Elecmag Elektromanyetik Selonoid Makina İmalat", "kind": "office", "address": "1219. Cadde No:23", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Electro Zirve Enerji Bilişim", "kind": "office", "address": "1180. Cadde No:12", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Elegan Teknoloji Üretim Medikal", "kind": "office", "address": "Cevat Dündar Cad. No:1/1 83", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -10160,7 +10160,7 @@
 {"name": "NY Trend Boya ve Kimya", "kind": "office", "address": "1213. Cadde No:12 C", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "O Arge Elektrikli Araç Gayrimenkul", "kind": "office", "address": "1232. Cadde No:45", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "S Kaporta Boya", "kind": "office", "address": "1169. Sokak No:60", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Objektif Proje Kopyalama Bilgisayar Kırtasiye", "kind": "office", "address": "Mah. 100. Yıl Bulv. Ostim Prestij İş Merkezi No:55 D Blok No:8", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Objektif Proje Kopyalama Bilgisayar Kırtasiye", "kind": "office", "address": "Mah. 100. Yıl Bulv. Ostim Prestij İş Merkezi No:55 D Blok No:8", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.99284, "lon": 32.7347}
 {"name": "Octagram Makina", "kind": "office", "address": "1189. Sokak No:2", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Odak Kompozit Teknolojileri", "kind": "office", "address": "Çankaya Mahallesi Cinnah Caddesi No:11/5 Çankaya", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Odea Bank", "kind": "office", "address": "100. Yıl Bulvarı No:2", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -10462,7 +10462,7 @@
 {"name": "Revindus Mühendislik", "kind": "office", "address": "Cevat Dündar Cad. No:1/1 43", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Rfsan Savunma Teknolojileri", "kind": "office", "address": "Cevat Dündar Cad. No:1/1 11", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Rftr Elektronik", "kind": "office", "address": "1273. Cadde No:22", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "RGN Sağlık Teknolojileri ve Yatırımları", "kind": "office", "address": "Mahallesi, 100. Yıl BLV Ostim Prestij İş Merkezi No:55 C/4", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "RGN Sağlık Teknolojileri ve Yatırımları", "kind": "office", "address": "Mahallesi, 100. Yıl BLV Ostim Prestij İş Merkezi No:55 C/4", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.99284, "lon": 32.7347}
 {"name": "RH Alüminyum Cephe", "kind": "office", "address": "1232. Cadde No:53", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Rhino İncorporation Makina", "kind": "office", "address": "1234. Cadde No:15", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Rıdvan Türkmen - Teknik Metal Kimya", "kind": "office", "address": "Ahi Evran Cad. No:18/1 43", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -10761,7 +10761,7 @@
 {"name": "Talent Granit Mermer İsan", "kind": "office", "address": "1570. Sokak No:3", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Talin Makina", "kind": "office", "address": "1200. Cadde No:105", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Tam Güven Ağır Vasıta Bakım Servis", "kind": "office", "address": "1164. Sokak No:19", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Tam-Tüp", "kind": "office", "address": "Batı Bulvarı Macun Mah. Atb İş Merkezi No:1/37", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Tam-Tüp", "kind": "office", "address": "Batı Bulvarı Macun Mah. Atb İş Merkezi No:1/37", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.94855, "lon": 32.76955}
 {"name": "Tamer Grup Pano Elektrik", "kind": "office", "address": "C Blok 1135. Sokak No:20", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Tamer İnşaat Çelik Kalıpları", "kind": "office", "address": "1201. Cadde No:13", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Tamer İnşaat Çelik Kalıpları", "kind": "office", "address": "1201. Cadde No:23", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -11097,7 +11097,7 @@
 {"name": "Yaman Kırma Eleme Makina Orman", "kind": "office", "address": "1234. Cadde No:42", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Yaman Kimya ve Boya", "kind": "office", "address": "1135. Sokak No:7", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Yaman Mikronize Makina İnşaat", "kind": "office", "address": "1232. Cadde No:51", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
-{"name": "Yanar Kazan Makina", "kind": "office", "address": "Abdulkadir Geylani Cad. Fatih İş Merkezi No:36 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
+{"name": "Yanar Kazan Makina", "kind": "office", "address": "Abdulkadir Geylani Cad. Fatih İş Merkezi No:36 Ostim", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr", "lat": 39.98298, "lon": 32.73798}
 {"name": "Yanar Metal Sac İşleme Makina", "kind": "office", "address": "1180. Cadde No:19", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Yapitem Krom Çelik İmalat", "kind": "office", "address": "1578. Cadde No:1", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
 {"name": "Yardımcı Ambalaj Malzemeleri Geri Dönüşüm", "kind": "office", "address": "1201. Cadde No:51", "town": "Yenimahalle/Ankara", "source": "ostim.org.tr"}
@@ -12759,7 +12759,7 @@
 {"name": "SCM Grup Tekstil", "kind": "office", "address": "Bağcılar Mah. Çevlik Cad. No:22 Kadoil Petrol İçi Bağlar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
 {"name": "Ozn Tekstil", "kind": "office", "address": "Yenişehir Mah. Diyarbakır Cad. Gümüştay Batıkent Depo 242/1 Silvan", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
 {"name": "Mireva Tekstil Öz. Eğt. Dan", "kind": "office", "address": "Fırat Mah. 558.SK. Kapitol Sit. A Blok No:16 Kayapınar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
-{"name": "Akçay Tekstil Elektronik İnşaat", "kind": "office", "address": "Bağcılar Mah. Karacadağ Bulv. Kantar Kavşağı Köşkler Sitesi Altı No:185/C Bağlar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
+{"name": "Akçay Tekstil Elektronik İnşaat", "kind": "office", "address": "Bağcılar Mah. Karacadağ Bulv. Kantar Kavşağı Köşkler Sitesi Altı No:185/C Bağlar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697], "lat": 37.92955, "lon": 40.18365}
 {"name": "Sezai Ayas Se Tex Tekstil", "kind": "office", "address": "Oyalı OSB Mah. 2.Cad. No:28/1 Eğil", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
 {"name": "Bora Nakış Tekstil İnşaat Otomotiv", "kind": "office", "address": "Selahattin Eyyubi Mah. 320.SK. No:7e Bağlar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}
 {"name": "Serdest Tekstil", "kind": "office", "address": "Peyas Mah. 523.SK. No:14/A Kayapınar", "town": "Yenişehir/Diyarbakır", "source": "dtiosb.org", "near": [38.01643, 40.11969, 1697]}

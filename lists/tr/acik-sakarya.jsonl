@@ -1151,7 +1151,7 @@
 {"name": "Akyazı Özel Eğitim Meslek Okulu", "kind": "school", "address": "İNÖNÜ MAH. 7079 SK. NO:2 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Akyazı Özel Eğitim Uygulama Okulu 1. Kademe", "kind": "school", "address": "BATAKKÖY MAH. BATAKKÖY CAD. NO:196 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Akyazı Özel Eğitim Uygulama Okulu 2. Kademe", "kind": "school", "address": "BATAKKÖY MAH. BATAKKÖY CAD. NO:196 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
-{"name": "Akyazı Rehberlik ve Araştırma Merkezi", "kind": "school", "address": "CUMHURİYET MAH. YUVALAK CAD. ANADOLU KALKINMA VAKFI VE HALK EĞITIM MERKEZI NO: 109 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
+{"name": "Akyazı Rehberlik ve Araştırma Merkezi", "kind": "school", "address": "CUMHURİYET MAH. YUVALAK CAD. ANADOLU KALKINMA VAKFI VE HALK EĞITIM MERKEZI NO: 109 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr", "lat": 40.68518, "lon": 30.61809}
 {"name": "Alaağaç İlkokulu", "kind": "school", "address": "ALAAĞAÇ MAH. ALAAĞAÇ SK. NO: 219 İÇ KAPI NO: 1 AKYAZI / SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Alaağaç Ortaokulu", "kind": "school", "address": "KARAÇALILIK MAH. AKYAZI/ SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Ali Altıparmak İmam Hatip Ortaokulu", "kind": "school", "address": "ALTINDERE MAH. CUMHURİYET CAD. DEĞİRMEN SOK. NO:8 AKYAZI/SAKARYA", "town": "Akyazı/Sakarya", "source": "veri.sakarya.bel.tr"}
@@ -1304,7 +1304,7 @@
 {"name": "Bakırlı Ortaokulu", "kind": "school", "address": "BAKIRLI MAH. FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Borsa İstanbul Recepbey Mesleki ve Teknik Anadolu Lisesi", "kind": "school", "address": "KEMALPAŞA MAH. 130 SK. BORSA ISTANBUL MESLEKI VE TEKNIK ANADOLU LISESI BLOK NO:14C İÇ KAPI NO:3 FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Ferizli Fikret-İsmet Aktekin Anadolu Lisesi", "kind": "school", "address": "KEMAL PAŞA MAH. VATAN CAD. KALICI KONUTLAR KARŞISI 54110 FERİZLİ/SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
-{"name": "Ferizli Halk Eğitimi Merkezi", "kind": "school", "address": "KEMALPAŞA MAH. HALİT MOLLA CAD. HALK EĞİTİM MERKEZİ NO: 3 FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
+{"name": "Ferizli Halk Eğitimi Merkezi", "kind": "school", "address": "KEMALPAŞA MAH. HALİT MOLLA CAD. HALK EĞİTİM MERKEZİ NO: 3 FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr", "lat": 40.90334, "lon": 30.47118}
 {"name": "Ferizli İhsan Eratik Anaokulu", "kind": "school", "address": "KEMAL PAŞA MAH. 105. SOK. NO:32 FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Ferizli Kız Mesleki ve Teknik Anadolu Lisesi", "kind": "school", "address": "KEMALPAŞA MAH. 130. SOK. NO:14B FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}
 {"name": "Ferizli Ortaokulu", "kind": "school", "address": "KEMALPAŞA MAH. CUMHURİYET CAD. NO:13 FERİZLİ / SAKARYA", "town": "Ferizli/Sakarya", "source": "veri.sakarya.bel.tr"}

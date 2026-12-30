@@ -20,7 +20,7 @@
 {"name": "Aslı Eczanesi", "kind": "pharmacy", "address": "100.Yıl Mah. Prof.Dr.Erdal İnönü Cad. No:25/9-I", "town": "Nilüfer/Bursa", "source": "beo.org.tr"}
 {"name": "Gençosman Eczanesi", "kind": "pharmacy", "address": "Kemerçeşme Mah. İstanbul Yolu Cad. No:38/D", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}
 {"name": "Cadde Park Eczanesi", "kind": "pharmacy", "address": "Altıparmak Mah. Altıparmak Cad. No:86/A", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}
-{"name": "Geçit Ali Eczanesi", "kind": "pharmacy", "address": "Geçit Mah. Sanayi Cad. Evke Plaza No:646/A", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}
+{"name": "Geçit Ali Eczanesi", "kind": "pharmacy", "address": "Geçit Mah. Sanayi Cad. Evke Plaza No:646/A", "town": "Osmangazi/Bursa", "source": "beo.org.tr", "lat": 40.2623, "lon": 28.95047}
 {"name": "Genç Eczanesi", "kind": "pharmacy", "address": "Soğukkuyu Mah. 1.Hürriyet Cad. No:36/B", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}
 {"name": "Yüksel Eczanesi", "kind": "pharmacy", "address": "Kükürtlü Mah. Kükürtlü Cad. No:14/B", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}
 {"name": "Prestij Eczanesi", "kind": "pharmacy", "address": "Yunuseli Mah. Recep Tayyip Erdoğan Bulvarı No:7/D", "town": "Osmangazi/Bursa", "source": "beo.org.tr"}

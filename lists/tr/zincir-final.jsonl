@@ -1,6 +1,6 @@
 {"name": "Adana Final Okulları", "kind": "school", "address": "Belediye Evleri Mah. 84186 Sokak No: 1 Çukurova / Adana", "town": "Çukurova/Adana", "source": "finalokullari.com.tr"}
 {"name": "Ankara Batıkent Final Okulları", "kind": "school", "address": "İnönü Mah. 1695 Cad. 1752 Sokak No: 4 Batıkent Yenimahalle / Ankara", "town": "Batıkent Yenimahalle", "source": "finalokullari.com.tr"}
-{"name": "Ankara Park Final Anaokulu", "kind": "school", "address": "Mehmet Akif Ersoy Mah. Park Avenue Sitesi Sm1 Blok No: 25/1 Yenimahalle / Ankara", "town": "Yenimahalle/Ankara", "source": "finalokullari.com.tr"}
+{"name": "Ankara Park Final Anaokulu", "kind": "school", "address": "Mehmet Akif Ersoy Mah. Park Avenue Sitesi Sm1 Blok No: 25/1 Yenimahalle / Ankara", "town": "Yenimahalle/Ankara", "source": "finalokullari.com.tr", "lat": 39.96839, "lon": 32.77231}
 {"name": "Ankara Elvankent Final Okulları", "kind": "school", "address": "Oğuzlar Mah. Necmettin Erbakan Bulvarı 6019 Cad. No: 1 B ve C Blok Elvankent Etimesgut / Ankara", "town": "Elvankent Etimesgut", "source": "finalokullari.com.tr"}
 {"name": "Ankara Keçiören Final Okulları", "kind": "school", "address": "Osmangazi Mah. Aşıkpaşa Cad. No: 125 Keçiören / Ankara", "town": "Keçiören/Ankara", "source": "finalokullari.com.tr"}
 {"name": "Ankara Keçiören Kalaba Final Okulları", "kind": "school", "address": "Güçlükaya Mah. Zileliler Sokak No: 17 Keçiören / Ankara", "town": "Keçiören/Ankara", "source": "finalokullari.com.tr"}

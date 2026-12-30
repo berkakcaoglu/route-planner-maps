@@ -198,7 +198,7 @@
 {"name": "İhsan - Hayriye Hürdoğan İlkokulu", "kind": "school", "address": "Aydınlı Mah. Yankı Sk. İhsan Hayriye Hürdoğan İ.Ö.O Blok No: 3 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "İlçe Milli Eğitim Müdürlüğü", "kind": "office", "address": "Postane Mah. Mühendis Sk. No: 19 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "İtosb Mesleki ve Teknik Anadolu Lisesi", "kind": "school", "address": "Tepeoren İtosb Mah. Recep Bilal Hancı Cadde No:2 Pk:34944 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
-{"name": "İTÜ Minik Denizciler Anaokulu", "kind": "school", "address": "Postane Mah. Manastır Yolu Cad. Itü Denızcılık Fakültesı Blok No: 1/11 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
+{"name": "İTÜ Minik Denizciler Anaokulu", "kind": "school", "address": "Postane Mah. Manastır Yolu Cad. Itü Denızcılık Fakültesı Blok No: 1/11 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr", "lat": 40.94272, "lon": 29.37483}
 {"name": "Kaşif Kalkavan Çok Programlı Anadolu Lisesi", "kind": "school", "address": "Aydınlı Mah. Aydınlık Cadde No:47 Pk:34953 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "Mehmet Tekinalp Anadolu Lisesi", "kind": "school", "address": "Yayla Mah. Subaşı Sokak No:9 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "Mehmetçik Anaokulu", "kind": "school", "address": "İstasyon Mah. Hatboyu Cad. Piyade Okul Komutanlığı Sitesi Kreş Blok No: 198-25 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
@@ -261,7 +261,7 @@
 {"name": "Zübeyde Hanım İlkokulu", "kind": "school", "address": "Aydıntepe Mah. Sevim Sk. Zübeyde Hanım İöo Blok No: 2 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "Zübeyde Hanım Tuzla Anaokulu", "kind": "school", "address": "Aydıntepe Mah. Sevim Sk. Zübeyde Hanım Ilkokulu Blok No: 2 İç Kapı No: 1 Tuzla / İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "İstanbul Medeniyet Üniversitesi (Diş Hekimliği,Turizm Fakültesi)", "kind": "school", "address": "Fatih Mahallesi, Eski Ankara Asfaltı Caddesi. No:28 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
-{"name": "İstanbul Teknik Üniversitesi (Denizcilik Fakültesi)", "kind": "school", "address": "Postane Mah. İTÜ Denizcilik Fakültesi, 34940 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
+{"name": "İstanbul Teknik Üniversitesi (Denizcilik Fakültesi)", "kind": "school", "address": "Postane Mah. İTÜ Denizcilik Fakültesi, 34940 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr", "lat": 40.94272, "lon": 29.37483}
 {"name": "Okan Üniversitesi", "kind": "school", "address": "Tepeören Mah. Ballıca Yolu Cad. İstanbul Okan Üniversitesi Rektörlük Blok No: 11/11 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "Piri Reis Üniversitesi", "kind": "school", "address": "Postane Mah. Eflatun Sk. No:8, 34940 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
 {"name": "Sabancı Üniversitesi", "kind": "school", "address": "Orta Mahalle, Üniversite Cd. No: 27, 34956 Tuzla/İstanbul", "town": "Tuzla/İstanbul", "source": "veri.tuzla.bel.tr"}
