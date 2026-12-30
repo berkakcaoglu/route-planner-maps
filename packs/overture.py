@@ -384,7 +384,7 @@ def places(path, bounds, roads, known, doors, fold, words, types, junk, countrie
         mark = chains and chains.of(name, kind)
         if mark and chains.twin(*mark, la, lo): count.note('listede var', name, address, (la, lo)); continue
         street, number, level = '', '', 0 if sure >= SURE else -1 if sure >= OPEN else CLOSED; near = c is not None and c[1] <= 150
-        if mark and chains.complete(*mark): level = CLOSED
+        if mark and chains.complete(*mark, la, lo): level = CLOSED
         if loose == 'türsüz' and not near: count.note('türü ve yeri belirsiz', name, address, (la, lo)); continue
         if stacked > 1 and not (halls and halls(la, lo)):  # alışveriş merkezindeki dükkânların iğnesi aynı noktada olabilir
             # Kent ortasına toplu atılmış iğneler. Türkiye'de aynı noktada üç ayrı yer varsa onda dokuzu 200 metreden çok yanlış, iki yer varsa ve adres noktayı doğrulamıyorsa yarısı;

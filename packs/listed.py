@@ -7,6 +7,7 @@ OSM çıkarımının yanındaki `<kimlik>.lists/` klasöründe:
     *.jsonl     belediyelerin açık verisinden ya da yerin kendi sitesinden elle derlenmiş yerler:
                 {"name", "kind", "lat", "lon", "street", "number", "address", "town", "brand", "also": [..], "seen": açık kayıtlardaki adı, "source"}; konumu olmayanın adresi haritada aranır,
                 `brand` yazılıysa satır, markanın kendi listesindeki şube sayılır;
+                `hall`: içinde bulunduğu alışveriş merkezi; adresinde sokak yerine o yazar
                 `near`: [enlem, boylam, metre] yazılıysa sokak yalnız orada aranır (sanayi bölgesi listeleri: aynı sokak adı komşu mahallede de var)
 Konumu yazmayan listelerde (BİM, tapu ve vergi daireleri) şube, adresindeki sokağa ve kapı numarasına (bkz. Finder), "Hükümet Konağı" gibi yalnız binası yazanlar o binaya (bkz. Seats) oturtulur; bulunamayan adres tahmin edilmez, atlanır.
 """
@@ -32,7 +33,8 @@ BRANDS = {'BİM': ('BİM', 'bim|bim market|bim birlesik magazalar', True), 'A101
           'Gratis': ('Gratis', 'gratis', True), 'Burger King': ('Burger King', 'burger king', True), 'Popeyes': ('Popeyes', 'popeyes', True), "McDonald's": ("McDonald's", 'mcdonald s|mcdonalds|mc donalds', True), 'Tavuk Dünyası': ('Tavuk Dünyası', 'tavuk dunyasi', True), 'Lukoil': ('Lukoil', 'lukoil', True), 'Petrol Ofisi': ('Petrol Ofisi', 'petrol ofisi|po petrol ofisi', True), 'TP': ('TP', 'tp|tp petrol|turkiye petrolleri', False),
           'Vestel': ('Vestel', 'vestel|vestel magazasi|vestel bayi|vestel yetkili satici', False), 'Vodafone': ('Vodafone', 'vodafone|vodafone shop|vodafone magazasi|vodafone cep merkezi|vodafone bayi', False), 'Aras Kargo': ('Aras Kargo', 'aras kargo|aras cargo', True),
           'Tarım Kredi Kooperatif Market': ('Tarım Kredi Kooperatif Market', 'tarim kredi kooperatif market|tarim kredi kooperatif marketi|tarim kredi market|tarim kredi marketi|tarim kredi koop market|tarim kredi kooperatifleri market', True),
-          'Starbucks': ('Starbucks', 'starbucks|starbucks coffee', True), 'Koton': ('Koton', 'koton', True), 'Penti': ('Penti', 'penti', True), 'Simit Sarayı': ('Simit Sarayı', 'simit sarayi', True), 'Ziraat Katılım': ('Ziraat Katılım', 'ziraat katilim|ziraat katilim bankasi', True),
+          'Starbucks': ('Starbucks', 'starbucks|starbucks coffee', True), 'Koton': ('Koton', 'koton', True), 'Penti': ('Penti', 'penti', True), 'Simit Sarayı': ('Simit Sarayı', 'simit sarayi', True), 'Ziraat Katılım': ('Ziraat Katılım', 'ziraat katilim|ziraat katilim bankasi', True), 'Emlak Katılım': ('Emlak Katılım', 'emlak katilim|turkiye emlak katilim|turkiye emlak katilim bankasi|emlak katilim bankasi', True), 'Dünya Katılım': ('Dünya Katılım', 'dunya katilim|dunya katilim bankasi', True),
+          'WAT Mobilite': ('WAT Mobilite', 'wat mobilite|wat', False), 'En Yakıt': ('En Yakıt', 'en yakit|enyakit', False),
           "Domino's Pizza": ("Domino's Pizza", 'domino s|dominos|domino s pizza|dominos pizza|domino pizza', False), 'Karaca': ('Karaca', 'karaca|karaca home', False), 'Civil': ('Civil', 'civil|civil magazasi', False), 'LastikPark': ('LastikPark', 'lastikpark|lastik park', False),
           'Weltew Home': ('Weltew Home', 'weltew home|weltew|weltew mobilya', False), 'Mado': ('Mado', 'mado|mado cafe', False), 'Aytemiz': ('Aytemiz', 'aytemiz|aytemiz petrol|aytemiz akaryakit', False), 'Alpet': ('Alpet', 'alpet|alpet petrol', False),
           'Oses Çiğ Köfte': ('Oses Çiğ Köfte', 'oses cig kofte|oses cigkofte|oses', False), 'Çiğköftem': ('Çiğköftem', 'cigkoftem|cig koftem', False), 'Hakmar Express': ('Hakmar Express', 'hakmar express|hakmar ekspres|hakmar', False), 'Özsüt': ('Özsüt', 'ozsut', False),
@@ -79,14 +81,14 @@ def read(folder, fold):
         for line in open(path):
             if not line.strip(): continue
             p = json.loads(line); address = p.get('address') or ' '.join(filter(None, (p.get('street'), f"No:{p['number']}" if p.get('number') else '')))
-            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near'), seen=p.get('seen')))
+            out.append(dict(name=p['name'], kind=plug.kind(p['kind'], fold(p['name'])), brand=p.get('brand'), atm=False, la=p.get('lat'), lo=p.get('lon'), address=address, full=f"{address} {p.get('town', '')}", city=p.get('town', ''), also=[clean(a) for a in p.get('also', [])], fame=p.get('fame', 0), near=p.get('near'), hall=p.get('hall'), seen=p.get('seen')))
     return out
 
 
 class Chains:
     """Listesi elimizde olan markaların şubeleri. Öteki kaynaktaki şube 300 metre içindeki listeli şubedir; yanında öyle bir şube yoksa kapanmış ya da yanlış yere atılmıştır."""
     def __init__(self, fold, rows):
-        self.fold, self.at, self.placed, self.lost = fold, defaultdict(list), Counter(), Counter(); self.heads = defaultdict(list)
+        self.fold, self.at, self.placed, self.lost = fold, defaultdict(list), Counter(), Counter(); self.gone, self.blind, self.away, self.where = defaultdict(set), Counter(), Counter(), None; self.heads = defaultdict(list)
         for shown, forms, _ in BRANDS.values():
             for f in forms.split('|'): w = tuple(f.split()); self.heads[w[0]].append((w, shown))
         for v in self.heads.values(): v.sort(key=lambda e: -len(e[0]))
@@ -114,8 +116,13 @@ class Chains:
         near = [(math.hypot(e[0] - la, (e[1] - lo) * k) * 111195 + (n.endswith(' ATM') != atm) * 60, e[2]) for n in (brand, f'{brand} ATM') for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for e in self.at.get((n, i, j), ())]
         best = min(near, default=None); return best if best and best[0] < reach else None
 
-    def complete(self, brand, atm):
-        name = f'{brand} ATM' if atm else brand; return brand in self.whole and self.total[name] >= 100 and self.lost[name] < .03 * self.total[name]
+    def complete(self, brand, atm, la, lo):
+        """Listede olmayan şube kapanmış sayılabilir mi? Listedeki bir şubenin adresi haritada bulunamadıysa bu şube o olabilir: o ilçede hüküm verilmez."""
+        name = f'{brand} ATM' if atm else brand; total, lost = self.total[name], self.lost[name]
+        if brand not in self.whole or total < (25 if 'bank' in self.kinds.get(brand, ()) else 100) or lost > .25 * (total - self.away[name]): return False
+        if lost < .03 * (total - self.away[name]): return True
+        if self.where is None or self.blind[name] > .02 * total: return False
+        area = int(self.where(np.array([la]), np.array([lo]))[0]); return area >= 0 and area not in self.gone[name]
 
 
 # ---------------------------------------------------------------- adresi haritada bulmak
@@ -199,6 +206,10 @@ class Finder:
             w, s, e, n = shape.bounds; near = np.flatnonzero((lo >= w) & (lo <= e) & (la >= s) & (la <= n))
             if len(near): shapely.prepare(shape); out[near[shapely.contains_xy(shape, lo[near], la[near])]] = i
         return out
+
+    def away(self, city):
+        """"İlçe/İl" yazan yerin ili bu haritada yok mu (başka parçada mı)?"""
+        c = re.sub(r'[\W_]', '', self.fold((city or '').split('/')[-1])); return c in PROVINCES and c not in self.provinces
 
     @staticmethod
     def hood(tokens):
@@ -388,7 +399,7 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
         nonlocal finder, seats
         if finder is None:
             doors = [(plain(a), b, la, lo) for a, b, la, lo in houses] + [(c[0], c[2], r[3], r[4]) for r, c in zip(ready, checks) if c and c[2] and c[1] <= 60] + [(c[0], c[2], r['la'], r['lo']) for r, c in zip(inside, ok) if r['la'] is not None and c and c[2] and c[1] <= 60]
-            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2] and r[7] < 3], hoods); seats = Seats(finder, known, ready)
+            finder = Finder(roads, provinces, districts, words, windows, types, fold, doors, [(words(r[2]), r[3], r[4]) for r in ready if r[2] and r[7] < 3], hoods); seats = Seats(finder, known, ready); chains.where = finder.locate
         return finder.find(r['address'], r['city'], r['full'], pins.get(r['name']), r.get('near')) or (None if r['brand'] else seats.find(r['address'], r['city'], r['full']))
     # Konumu olmayan listenin markası öteki kaynaklarda da iğnelenmiştir; adresindeki sokağın üstünde duran iğne onun yeridir.
     bare = {r['name'] for r in rows if r['la'] is None and r['brand']}; pins = defaultdict(list); chains.look = lambda address, city: look(dict(address=address, city=city, full=f'{address} {city}', name=None, brand=True))
@@ -403,10 +414,11 @@ def place(folder, box, roads, provinces, districts, words, windows, types, fold,
         if doubt:
             got = look(r)
             if got: grade, la, lo, street, number = got; count[f'adresinden {grade}'] += 1; level = min(level, 0 if grade in 'APKVI' else -1)
-            elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: chains.lost[name] += 1; count[f'bulunamadı: {finder.why}'] += 1; missed.append((finder.why, name, r['address'], r['city'])); continue
+            elif la is None or stack[r['brand'], round(la, 5), round(lo, 5)] > 2: areas = finder.within(r['city'], finder.words(r['full'] or r['address'])); far = not areas and finder.away(r['city']); chains.gone[name] |= areas; chains.away[name] += far; chains.lost[name] += not far; chains.blind[name] += not areas and not far; count[f'bulunamadı: {finder.why}'] += 1; missed.append((finder.why, name, r['address'], r['city'])); continue
             else: level = min(level, -1); count['iğnesi adresinden uzak'] += 1
             if not (w <= lo <= e and s <= la <= n): continue
         elif c and c[1] <= 150: street, number = c[0], c[2] if c[1] <= 60 else ''
+        if r.get('hall'): street, number = r['hall'], ''
         find = lambda name: known.find(name, kind, la, lo, '' if r['brand'] else r['city'] or '', True, lambda e: e[4] not in used or metres(la, lo, *used[e[4]]) <= 60)
         twin = find(name) or (find(r['seen']) if r.get('seen') else None); ref = twin[4] if twin else None
         # Haritadaki bir yer, listenin iki şubesinin birden karşılığı olamaz.

@@ -401,11 +401,11 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
             kind, me, address, near, la, lo, famous, also = rows[i]; have_names = [n for n in also.split('|') if n]
             for other in names:
                 if other and len(have_names) < 6 and re.sub(r'[^a-z0-9]', '', other) not in {re.sub(r'[^a-z0-9]', '', n) for n in (fold(me), *have_names)}: have_names.append(other)
-            rows[i] = (kind, me, f'{named.called[street_name]}|{number}' if street_name and address == '|' and kind != 'town' else address, near, la, lo, famous, '|'.join(have_names))
+            rows[i] = (kind, me, f'{named.called.get(street_name, street_name)}|{number}' if street_name and address == '|' and kind != 'town' else address, near, la, lo, famous, '|'.join(have_names))
         if lists and os.path.isdir(lists):
             # Zincirlerin ve kurumların kendi listeleri, öteki kaynaklardan önce gelir.
             have.next = len(rows); new, met, chains = listed.place(lists, box, named, regions, districts, spoken, overture.windows, types, fold, overture.Doors(named, spoken, types), houses, *ready, [a[1:4] for a in areas if a[0] < 2], have, say)
-            for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called[street_name]}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(dict.fromkeys([*also, *filter(None, [mall(name) if kind == 'shop' else ''])]))))
+            for kind, name, street_name, number, la, lo, level, locality, also in new: told[len(rows)] = locality; rows.append((kind, name, f'{named.called.get(street_name, street_name)}|{number}' if street_name else '|', hood.find(la, lo), la, lo, level, '|'.join(dict.fromkeys([*also, *filter(None, [mall(name) if kind == 'shop' else ''])]))))
             for ref, name, street_name, number, also in met: also_called(ref, [fold(name).strip(), *also], street_name, number)
         def seek(address, town, la, lo, c):
             """İğnesi kent ortasına atılmış yerin yazılı adresindeki kapı (enlem, boylam, sokak, numara) ya da None: iğnenin 12 km çevresinde o sokağın o numarası tekse orası; Türkiye'de ilçesiyle birlikte adres bulucuya sorulur.
