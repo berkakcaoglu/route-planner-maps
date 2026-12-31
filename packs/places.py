@@ -55,10 +55,19 @@ NAMED = ('amenity', 'shop', 'tourism', 'leisure', 'office', 'craft', 'healthcare
 # Yukarıdakilerden hiçbiri değilse bakılan etiketler. Listedeki değerler adı varsa girer, ötekiler yalnız ansiklopedide kaydı varsa.
 OTHERS = {
     'building': ('sight', {'train_station': 'transit', 'school': 'school', 'university': 'school', 'college': 'school', 'kindergarten': 'school', 'dormitory': 'school', 'hospital': 'health', 'hotel': 'hotel', 'industrial': 'office',
-                           'commercial': 'office', 'office': 'office', 'warehouse': 'office', 'public': 'office', 'government': 'office', **dict.fromkeys(('yes', 'apartments', 'residential', 'house', 'detached', 'mosque', 'retail'), 'place')}),
-    'landuse': ('place', {'residential': 'place', 'cemetery': 'place', 'military': 'place', 'industrial': 'office', 'commercial': 'shop', 'retail': 'shop'}),
-    'man_made': ('sight', {'works': 'office'}), 'natural': ('park', {'beach': 'park'}), 'boundary': (None, {'national_park': 'park', 'protected_area': 'park'}), 'place': ('place', {'square': 'place'}),
+                           'commercial': 'office', 'office': 'office', 'warehouse': 'office', 'public': 'office', 'government': 'office', 'civic': 'office', 'stadium': 'sport', 'sports_hall': 'sport', 'supermarket': 'groceries',
+                           **dict.fromkeys(('church', 'chapel', 'cathedral', 'temple', 'synagogue', 'shrine', 'fire_station'), 'place'), **dict.fromkeys(('yes', 'apartments', 'residential', 'house', 'detached', 'mosque', 'retail'), 'place')}),
+    'landuse': ('place', {'residential': 'place', 'cemetery': 'place', 'military': 'place', 'industrial': 'office', 'commercial': 'shop', 'retail': 'shop', 'recreation_ground': 'park', 'reservoir': 'park', 'forest': 'park', 'education': 'school', 'harbour': 'place', 'port': 'place',
+                          **dict.fromkeys(('quarry', 'landfill', 'farmyard', 'garages', 'depot', 'aquaculture', 'allotments'), 'office')}),
+    'man_made': ('sight', {'works': 'office', 'wastewater_plant': 'office', 'water_works': 'office', 'lighthouse': 'sight', 'observatory': 'sight', 'windmill': 'sight', 'watermill': 'sight', 'pier': 'place', 'bridge': 'place'}),
+    'natural': ('park', dict.fromkeys('beach peak volcano water bay cape cave_entrance hot_spring spring geyser glacier wood arch'.split(), 'park')), 'boundary': (None, {'national_park': 'park', 'protected_area': 'park'}), 'place': ('place', {'square': 'place', 'island': 'park', 'islet': 'park'}),
+    # Yolcunun, sürücünün ve teknik ekibin aradığı, dükkân olmayan yerler.
+    'highway': (None, {'bus_stop': 'transit', 'services': 'place', 'rest_area': 'place', 'raceway': 'sport'}), 'waterway': (None, {'waterfall': 'park', 'dam': 'park', 'dock': 'place', 'boatyard': 'place'}), 'aerialway': (None, {'station': 'transit'}), 'mountain_pass': (None, {'yes': 'park'}),
+    'emergency': (None, {'ambulance_station': 'health', 'assembly_point': 'place'}), 'power': (None, {'plant': 'office', 'substation': 'office'}), 'telecom': (None, {'data_center': 'office'}), 'barrier': (None, {'toll_booth': 'place', 'border_control': 'place'}), 'club': ('place', {}),
 }
+ONCE = {('highway', 'bus_stop'), ('barrier', 'toll_booth'), ('barrier', 'border_control'), ('waterway', 'dam'), ('man_made', 'pier'), ('man_made', 'bridge'), ('natural', 'spring'), ('emergency', 'assembly_point')}  # yolun iki yanındaki durak, yan yana gişeler: adı aynı olan en yakını yeter
+QUIET = {('highway', 'bus_stop'), ('power', 'substation'), ('emergency', 'assembly_point'), ('man_made', 'pier'), ('man_made', 'bridge')} | {('natural', v) for v in ('peak', 'bay', 'cape', 'wood', 'water', 'spring')} | {('place', 'islet')}  # adı yazılınca bulunur; haritada adıyla durmaz, "istasyon" ya da "park" diye arayana önerilmez
+YAYLA = re.compile(r'\b(yayla(si|lari)?|mesire (alani|yeri)|kampi)\b')
 NOT_HOOD = re.compile(r'\b(Historic District|Mobile Home|Trailer Park|Housing|Apartments|Condominiums?|Subdivision|City of|Town of|Census|Industrial Park)\b')  # ABD'de mahalle diye işaretlenmiş, kimsenin mahalle demediği adlar
 BLOCK = re.compile(r'(blok|block|bina|no)?[ .-]*[a-z]?[ .-]*\d{0,4}[ .-]*[a-z]?[ .-]*(blok|block|bina|binasi)?')  # "A Blok", "B-3": tek başına bir yer adı değildir
 # Zincir dükkânların ansiklopedi kaydı şubenin değil markanındır; ünlü sayılmazlar.
@@ -66,7 +75,7 @@ PLAIN = {'groceries', 'coffee', 'food', 'fuel', 'charge', 'pharmacy', 'bank', 'l
 BASE = {'city': 9, 'town': 7, 'suburb': 3, 'quarter': 3, 'village': 1, 'neighbourhood': 1, 'hamlet': 0}
 ALSO = ('alt_name', 'official_name', 'short_name', 'old_name', 'loc_name', 'int_name', 'name:tr', 'name:en', 'iata')
 # Adında yazmasa da böyle aranır: "Ankara Garı", "Efes Antik Kenti". Türkçe ekli yazılır; ekli sözcük eksiz aramada da bulunur.
-CALLED = [('railway', 'station', '{} Garı|{} Tren İstasyonu|{} Train Station'), ('railway', 'tram_stop', '{} Tramvay Durağı|{} Tram Stop'), ('amenity', 'bus_station', '{} Otogarı|{} Bus Station'),
+CALLED = [('railway', 'station', '{} Garı|{} Tren İstasyonu|{} Train Station'), ('railway', 'tram_stop', '{} Tramvay Durağı|{} Tram Stop'), ('amenity', 'bus_station', '{} Otogarı|{} Bus Station'), ('highway', 'bus_stop', '{} Durağı|{} Bus Stop'), ('highway', 'services', '{} Dinlenme Tesisi|{} Rest Area'), ('highway', 'rest_area', '{} Dinlenme Tesisi|{} Rest Area'),
           ('amenity', 'ferry_terminal', '{} Feribot İskelesi|{} Vapur İskelesi|{} Ferry Terminal'), ('aeroway', 'aerodrome', '{} Havalimanı|{} Havaalanı|{} Airport'), ('historic', 'archaeological_site', '{} Antik Kenti|{} Ancient City'), ('shop', 'mall', '{} AVM|{} Mall')]
 BASES, COACH, LOCAL = re.compile(r'\b(us|ussu|uss?un?un?|komutanligi|askeri|air base|air force)\b'), re.compile(r'otogar|terminal|sehirler ?arasi|garaj|coach'), re.compile(r'dolmus|minibus|peron|hareket|aktarma|servis|durag?k?i?\b')
 # Haritaya şaka ya da hakaret diye yazılmış adlar alınmaz.
@@ -123,6 +132,7 @@ def kind_of(tags):
     for key, (other, values) in OTHERS.items():
         value = tags.get(key)
         if key == 'place' and value not in ('square', 'island', 'islet', 'locality'): continue
+        if key == 'club' and value and value != 'no': return 'place'
         if value and (kind := values.get(value) or (other if known else None)): return None if key == 'building' and not known and BLOCK.fullmatch(fold(tags['name'])) else kind
     return None
 
@@ -233,7 +243,7 @@ def ring(area):
 
 
 def read(pbf):
-    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], [], [], {}  # `marks`: Wikidata numarası → (ad, enlem, boylam), yer sayılmadıysa adı None; `named`: yaya sokakları dahil adı olan bütün yollar
+    places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks, twins = [], defaultdict(list), [], [], [], Roads(), Roads(), [], [], [], [], {}, defaultdict(list)  # `marks`: Wikidata numarası → (ad, enlem, boylam), yer sayılmadıysa adı None; `named`: yaya sokakları dahil adı olan bütün yollar
     some = osmium.filter.KeyFilter(*NAMED, 'building', 'natural', 'boundary', 'landuse', 'man_made'); keys = osmium.filter.KeyFilter(*NAMED, *OTHERS, 'highway', 'addr:housenumber')
     for o in osmium.FileProcessor(pbf).with_areas(osmium.filter.KeyFilter('name'), some, osmium.filter.TagFilter(('type', 'multipolygon'), ('boundary', 'national_park'), ('boundary', 'protected_area'))).with_filter(keys):
         # Üniversite, AVM, havalimanı gibi parçalı alanlar ilişki olarak çizilir; düz alanlar zaten yol olarak gelir.
@@ -246,6 +256,7 @@ def read(pbf):
             if way in DRIVE and len(pts) > 1 and not (SHUT & {t.get('access'), t.get('vehicle'), t.get('motor_vehicle')}): roads.add(name, pts)
             if name and way in ROADS and pts: streets[name].append(pts[len(pts) // 2])
             if name and len(pts) > 1: named.add(name, pts)
+            if name and pts and (kind := OTHERS['highway'][1].get(way)): at = tuple(sum(v) / len(pts) for v in zip(*pts)); famous = fame(t, kind); places.append((kind, name, '|', *at, famous, called(t, name, famous), None))
             if not name and way in ('services', 'rest_area') and pts and (blank := nameless.what(t)): blanks.append((blank, *(sum(v) / len(pts) for v in zip(*pts)), '|', 0))
             continue
         shape = ring(o) if o.is_area() else [(n.lat, n.lon) for n in o.nodes if n.location.valid()] if o.is_way() else [(o.lat, o.lon)] if o.location.valid() else []
@@ -263,9 +274,13 @@ def read(pbf):
         if number and street:  # "124,126,128" → üç ayrı kapı
             houses.extend((street, n.strip(), *at) for n in re.split('[,;]', number) if 0 < len(n.strip()) <= 12)
         if not name and (blank := nameless.what(t)) and nameless.wide(blank, shape): blanks.append((blank, *at, f'{street}|{number or ""}' if street else '|', 0))
-        kind = name and plug.kind(kind_of(t), fold(name))
+        kind = name and plug.kind(kind_of(t) or ('park' if t.get('place') == 'locality' and YAYLA.search(fold(name)) else None), fold(name))
         if kind and entry: marks[entry] = name, *at
-        if kind: famous = fame(t, kind); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
+        if kind and any(t.get(k) == v for k, v in ONCE):
+            if not re.search(r'[^\W\d_]{3}', name) or any(math.hypot(p[0] - at[0], (p[1] - at[1]) * math.cos(math.radians(at[0]))) * 111195 < 300 for p in twins[fold(name)]): continue
+            twins[fold(name)].append(at)
+        if kind and not number and t.get('man_made') == 'bridge' and any(abs(p[0] - at[0]) + abs(p[1] - at[1]) < .02 for p in streets.get(name, ())): continue  # köprünün yolu zaten aynı adla sokaklarda
+        if kind: famous = fame(t, kind) or -any(t.get(k) == v for k, v in QUIET); places.append((kind, name, f'{street}|{number or ""}' if street else '|', *at, famous, called(t, name, famous), t.get('aeroway')))
     return places, streets, houses, areas, cities, roads, named, terminals, parks, malls, blanks, marks
 
 
