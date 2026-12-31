@@ -8,3 +8,7 @@
 {"name": "Administratie Huys", "kind": "office", "lat": 52.628826, "lon": 4.747259, "source": "Overture Maps", "address": "Oudegracht 205"}
 {"name": "Lincherie", "kind": "shop", "lat": 52.092327, "lon": 5.117762, "source": "Foursquare OS Places"}
 {"name": "LOUC", "kind": "shop", "lat": 51.49749, "lon": 3.613871, "source": "Overture Maps", "address": "Sint Janstraat 24"}
+{"name": "Tandartspraktijk Zuiderhaven", "kind": "health", "lat": 53.174664, "lon": 5.413189, "source": "Overture Maps", "address": "Zuiderhaven 4"}
+{"name": "Maastricht Destination Management", "kind": "office", "lat": 53.174381, "lon": 5.41649, "source": "Overture Maps", "address": "'T Poortje 5"}
+{"name": "Hotelservice Nederland", "kind": "office", "lat": 53.172943, "lon": 5.412449, "source": "Overture Maps", "address": "Havenweg 29"}
+{"name": "Mini Market Andalucia", "kind": "groceries", "lat": 51.527069, "lon": 5.977325, "source": "Overture Maps", "address": "Julianasingel 7B"}

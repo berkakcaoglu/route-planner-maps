@@ -116,6 +116,12 @@ class Chains:
         near = [(math.hypot(e[0] - la, (e[1] - lo) * k) * 111195 + (n.endswith(' ATM') != atm) * 60, e[2]) for n in (brand, f'{brand} ATM') for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for e in self.at.get((n, i, j), ())]
         best = min(near, default=None); return best if best and best[0] < reach else None
 
+    def only_atm(self, brand, la, lo, reach=300):
+        """Yakında bu markanın yalnız bankamatiği mi listeli? Öyleyse öteki kaynaktaki şube onun kendisi değildir (Sarıoğlan'daki Ziraat şubesi 30 metre ötedeki bankamatiğe karışıyordu)."""
+        k = math.cos(math.radians(la)); a, b = int(la * 200), int(lo * 150)
+        def there(n): return any(math.hypot(e[0] - la, (e[1] - lo) * k) * 111195 < reach for i in (a - 1, a, a + 1) for j in (b - 1, b, b + 1) for e in self.at.get((n, i, j), ()))
+        return there(f'{brand} ATM') and not there(brand)
+
     def complete(self, brand, atm, la, lo):
         """Listede olmayan şube kapanmış sayılabilir mi? Listedeki bir şubenin adresi haritada bulunamadıysa bu şube o olabilir: o ilçede hüküm verilmez."""
         name = f'{brand} ATM' if atm else brand; total, lost = self.total[name], self.lost[name]

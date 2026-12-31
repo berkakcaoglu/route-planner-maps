@@ -7,3 +7,7 @@
 {"name": "3 drehende Säulen", "kind": "place", "lat": 51.833799, "lon": 12.24264, "source": "Foursquare OS Places"}
 {"name": "Wilhelm Müller Denkmal", "kind": "place", "lat": 51.833378, "lon": 12.240938, "source": "Foursquare OS Places"}
 {"name": "Bamberk", "kind": "pharmacy", "lat": 50.645481, "lon": 11.363059, "source": "Overture Maps", "address": "Breitscheidstraße 13"}
+{"name": "Rongen Physiotherapeutisches Institut", "kind": "health", "lat": 51.581089, "lon": 6.251857, "source": "Overture Maps", "address": "Am bhf 55"}
+{"name": "GLS PaketShop", "kind": "post", "lat": 50.789252, "lon": 7.870345, "source": "Foursquare OS Places", "address": "Bahnhofstraße 1"}
+{"name": "Kapadokya Döner", "kind": "food", "lat": 50.789036, "lon": 7.871044, "source": "Overture Maps", "address": "Bahnhofstraße 7"}
+{"name": "W. Schmidt Heizung & Sanitär", "kind": "office", "lat": 50.351467, "lon": 9.525461, "source": "Overture Maps", "address": "Dreibrüderstraße 18"}

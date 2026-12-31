@@ -383,7 +383,8 @@ def places(path, bounds, roads, known, doors, fold, words, types, junk, countrie
         if i in lost: count.note(f'yanlış yerde: {lost[i]}', name, address, (la, lo)); continue
         # Zincirin kendi listesi elimizdeyse şubenin yeri de adresi de oradan gelir; o listede olmayan şube kapanmış ya da yanlış yere atılmıştır.
         mark = chains and chains.of(name, kind)
-        if mark and chains.twin(*mark, la, lo): count.note('listede var', name, address, (la, lo)); continue
+        branch = bool(mark) and not mark[1] and sure >= SURE and kind == 'bank' and re.search(r'\bsube|\bbranch\b', fold(name)) and chains.only_atm(mark[0], la, lo)  # yanında yalnız bankamatiği yazılı şube
+        if mark and not branch and chains.twin(*mark, la, lo): count.note('listede var', name, address, (la, lo)); continue
         street, number, level = '', '', 0 if sure >= SURE else -1 if sure >= OPEN else CLOSED; near = c is not None and c[1] <= 150
         if mark and chains.complete(*mark, la, lo): level = CLOSED
         if loose == 'türsüz' and not near: count.note('türü ve yeri belirsiz', name, address, (la, lo)); continue
@@ -403,11 +404,12 @@ def places(path, bounds, roads, known, doors, fold, words, types, junk, countrie
             if house and metres((la, lo), house) > 60 and sum(metres((la, lo), p) < 45 for p in mates[street, number]) < 2: count.note('kapısına taşındı', name, address, (la, lo), house); la, lo = house
             elif far > 150: street = number = ''; level = min(level, -1)  # aynı adlı sokak başka yerde: haritada bu sokağın adı eksik olabilir, iğne çoğunlukla doğrudur
             elif far > 60: number = ''  # iğne sokağın dibinde değilse numarası da bu nokta sayılmaz
-        twin = known.find(name, kind, la, lo, town, loose)
+        twin = None if branch else known.find(name, kind, la, lo, town, loose)
         if twin:
             count.note('zaten var', name, address, (la, lo))
             if level > CLOSED and metres((la, lo), twin[2:4]) < (250 if loose else 100): merged.append((twin[4], name, street, number))
             continue
+        if branch: count['bankamatiğin yanındaki şube'] += 1
         known.add(name, kind, la, lo, town, -1 - len(out)); out.append((kind, name, street, number, la, lo, level, town)); count.note(f'eklenen {level}', name, address, (la, lo))
     say(dict(count), 'maket', len(models)); return out, merged, models
 

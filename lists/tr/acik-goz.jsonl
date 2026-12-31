@@ -86,3 +86,20 @@
 {"name": "Erlas Oto Petlas Bayisi Fatsa", "kind": "shop", "lat": 41.02865, "lon": 37.483406, "town": "Ayazlı/Ordu", "fame": 0, "source": "Foursquare OS Places", "address": "ayazlı mahallesi kumru korgan yolu caddesi no 31/a", "also": ["Erlas Oto Petlas"]}
 {"name": "Karaağaç Aile Sağlığı Merkezi", "kind": "health", "lat": 41.294948, "lon": 27.946595, "town": "Mimar Sinan/Tekirdağ", "fame": 0, "source": "Foursquare OS Places", "also": ["TC Karaağaç Aile Sağlığı Merkezi"]}
 {"name": "Gelibolu Gelin Davet Evi", "kind": "shop", "lat": 41.000126, "lon": 39.704744, "town": "İnönü/Trabzon", "fame": 0, "source": "Overture Maps", "address": "Tanjant Yolu, Yavuz Selim Blv. Üzeri, No: 349 Kat:1"}
+{"name": "Lycian Photography", "kind": "shop", "lat": 36.198641, "lon": 29.645369, "town": "Kaş/Antalya", "fame": 0, "source": "Overture Maps", "address": "Borucular Sk. No:10"}
+{"name": "Bahar Sitesi", "kind": "place", "lat": 40.22972, "lon": 28.982285, "town": "Esentepe/Bursa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Biga Açık Oto Pazarı", "kind": "shop", "lat": 40.227034, "lon": 27.244879, "town": "Biga/Çanakkale", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Aykanat Eczanesi", "kind": "pharmacy", "lat": 41.334094, "lon": 36.271677, "town": "Atakum/Samsun", "fame": 0, "source": "Foursquare OS Places", "address": "Cumhuriyet Mah. No:24/A"}
+{"name": "Atakum Deluxe Spa Hamam", "kind": "shop", "lat": 41.333688, "lon": 36.272857, "town": "Atakum/Samsun", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Fatma Abla Mantı ve Gözleme Evi", "kind": "food", "lat": 41.333449, "lon": 36.274755, "town": "Atakum/Samsun", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Samsung Bulancak", "kind": "shop", "lat": 40.937183, "lon": 38.231251, "town": "Bulancak/Giresun", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Serdar Oto Servis", "kind": "shop", "lat": 41.018078, "lon": 34.075832, "town": "Tosya/Kastamonu", "fame": 0, "source": "Foursquare OS Places", "address": "Yeni Sanayi Sitesi G Blok"}
+{"name": "Alparslan Oto Yetkili Servis", "kind": "shop", "lat": 41.017856, "lon": 34.07617, "town": "Tosya/Kastamonu", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Turyap Didim Akbük Temsilciliği", "kind": "office", "lat": 37.395113, "lon": 27.433157, "town": "Didim/Aydın", "fame": 0, "source": "Foursquare OS Places", "address": "5500 Cad. No:42/2A"}
+{"name": "Şaban Bakkal", "kind": "groceries", "lat": 40.894418, "lon": 26.908883, "town": "Malkara/Tekirdağ", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Gülveren Şehit Umut Coşkun İlkokulu", "kind": "school", "lat": 39.942163, "lon": 32.896215, "town": "Mamak/Ankara", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Göklü Sofrası", "kind": "food", "lat": 37.33725, "lon": 37.989746, "town": "Halfeti/Şanlıurfa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Önder Kuyumcu", "kind": "shop", "lat": 37.338874, "lon": 37.990037, "town": "Halfeti/Şanlıurfa", "fame": 0, "source": "Foursquare OS Places", "address": "Cumhuriyet Meydanı No:34/B"}
+{"name": "Almet Düğün Salonu", "kind": "place", "lat": 41.132481, "lon": 35.456096, "town": "Vezirköprü/Samsun", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Melike Eczanesi", "kind": "pharmacy", "lat": 40.229217, "lon": 29.124373, "town": "Yıldırım/Bursa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Evsen Market", "kind": "groceries", "lat": 37.339209, "lon": 41.896648, "town": "İdil/Şırnak", "fame": 0, "source": "Foursquare OS Places"}

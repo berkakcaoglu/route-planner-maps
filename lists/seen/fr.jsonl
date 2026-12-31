@@ -16,3 +16,10 @@
 {"name": "Vivarchi", "kind": "office", "lat": 49.175176, "lon": 3.128194, "source": "Foursquare OS Places", "address": "1 rue Pomparde"}
 {"name": "Fox Famil'Ink", "kind": "shop", "lat": 43.830546, "lon": 5.782648, "source": "Foursquare OS Places", "address": "5 rue des Potiers"}
 {"name": "Ets Combe", "kind": "office", "lat": 44.897137, "lon": 5.023658, "source": "Overture Maps", "address": "10 route de Barcelonne"}
+{"name": "Ma Cosy Conciergerie", "kind": "office", "lat": 45.721828, "lon": 3.342984, "source": "Overture Maps", "address": "3 rue des Roses"}
+{"name": "Centre Hospitalier de Billom", "kind": "health", "lat": 45.721006, "lon": 3.342941, "source": "Foursquare OS Places", "address": "3 boulevard Saint-Roch"}
+{"name": "K&N Cakes", "kind": "food", "lat": 48.734165, "lon": 7.052189, "source": "Overture Maps", "address": "12 rue de la Marne"}
+{"name": "SL Multiservices", "kind": "office", "lat": 48.732716, "lon": 7.055238, "source": "Overture Maps", "address": "50 avenue Clemenceau"}
+{"name": "Institut Karine", "kind": "shop", "lat": 46.105742, "lon": -0.748891, "source": "Foursquare OS Places", "address": "8 Bis rue Est"}
+{"name": "Nazar Organisation 39", "kind": "office", "lat": 46.430157, "lon": 5.728925, "source": "Overture Maps", "address": "36 rue du Jura"}
+{"name": "Pôle Emploi Meximieux", "kind": "office", "lat": 45.905103, "lon": 5.195603, "source": "Foursquare OS Places"}
