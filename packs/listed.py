@@ -41,7 +41,11 @@ BRANDS = {'BİM': ('BİM', 'bim|bim market|bim birlesik magazalar', True), 'A101
           'Evidea': ('Evidea', 'evidea', False), 'D&R': ('D&R', 'd r|d ve r', False), 'Happy Center': ('Happy Center', 'happy center|happy center market', False), 'Onur Market': ('Onur Market', 'onur market', False), 'Köfteci Ramiz': ('Köfteci Ramiz', 'kofteci ramiz', False),
           'Pidem': ('Pidem', 'pidem', False), 'Coffy': ('Coffy', 'coffy|coffy cafe', False),
           'Akbank': ('Akbank', 'akbank', True), 'Şekerbank': ('Şekerbank', 'sekerbank|seker bank', True), 'ING': ('ING', 'ing bank|ing', True), 'HSBC': ('HSBC', 'hsbc|hsbc bank', True), 'Fibabanka': ('Fibabanka', 'fibabanka', True), 'Odeabank': ('Odeabank', 'odeabank|odea bank', True),
-          'Anadolubank': ('Anadolubank', 'anadolubank', True), 'Alternatif Bank': ('Alternatif Bank', 'alternatif bank|alternatifbank', True), 'Burgan Bank': ('Burgan Bank', 'burgan bank', True)}
+          'Anadolubank': ('Anadolubank', 'anadolubank', True), 'Alternatif Bank': ('Alternatif Bank', 'alternatif bank|alternatifbank', True), 'Burgan Bank': ('Burgan Bank', 'burgan bank', True),
+          'Komagene': ('Komagene', 'komagene|komagene cig kofte|komagene cigkofte|komagene etsiz cig kofte|komagene etsiz cigkofte', True), "Arby's": ("Arby's", 'arby s|arbys', True), 'Sbarro': ('Sbarro', 'sbarro|sbarro pizza|sbarro pizzeria', True), 'Terra Pizza': ('Terra Pizza', 'terra pizza', True),
+          'Saat&Saat': ('Saat&Saat', 'saat saat|saat ve saat', False), 'Dagi': ('Dagi', 'dagi', False), 'İşbir Yatak': ('İşbir Yatak', 'isbir yatak|isbir', False), 'Nezih': ('Nezih', 'nezih|nezih kitabevi|nezih kitap kirtasiye|nezih kirtasiye', False), 'Gönül Kahvesi': ('Gönül Kahvesi', 'gonul kahvesi', False),
+          'Aker': ('Aker', 'aker|aker esarp', False), 'Showmar': ('Showmar', 'showmar', False), 'Alfemo': ('Alfemo', 'alfemo|alfemo mobilya', False), 'Girne Koleji': ('Girne Koleji', 'girne koleji', False)}
+SOLE = {'Komagene', 'Sbarro', "Arby's", 'Terra Pizza'}  # adı başka işletmede geçmeyen yemek zincirleri: arkasından ne gelirse gelsin ("Komagene Dikkaldırım"), türü kahveci ya da dükkân yazılsa da o markadır
 KINDS = {'supermarket': 'groceries', 'convenience': 'groceries', 'wholesale': 'groceries', 'bank': 'bank', 'atm': 'bank', 'post_office': 'post', 'post_depot': 'post', 'parcel_locker': 'post', 'fast_food': 'food', 'restaurant': 'food', 'cafe': 'coffee', 'fuel': 'fuel', 'charging_station': 'charge',
          'doityourself': 'hardware', 'furniture': 'shop', 'appliance': 'shop', 'mobile_phone': 'shop', 'clothes': 'shop', 'cosmetics': 'shop', 'chemist': 'shop', 'sports': 'shop', 'car_repair': 'shop', 'car': 'shop'}
 DEALER = {'appliance', 'furniture', 'fuel', 'car_repair', 'car'}  # adı şubenin değil bayinin adıdır: "Erdemli Beyaz Eşya"
@@ -103,10 +107,10 @@ class Chains:
         """(marka, ATM mi) ya da None: "Ziraat Bankası Garajlar Şubesi" → Ziraat Bankası."""
         words = tuple(re.findall(r'[^\W_]+', self.fold(name)))
         for form, shown in self.heads.get(words[0], ()) if words else ():
-            if words[:len(form)] == form and kind in self.kinds.get(shown, ()):
+            if words[:len(form)] == form and (kind in self.kinds.get(shown, ()) or shown in SOLE and shown in self.kinds and kind in ('food', 'coffee', 'shop', 'groceries', 'place')):
                 rest = words[len(form):]
                 # Tek sözcüklük kısa adlar başka işletmelerde de geçer ("Şok Döner", "Garanti Emlak"): kalanı şube bilgisi olmalı.
-                if len(form) == 1 and rest and kind != 'bank' and not set(rest) & {'market', 'marketi', 'subesi', 'sube', 'magazasi', 'mah', 'mahallesi', 'cad', 'caddesi', 'sokak', 'avm', 'express', 'indirim', 'birlesik'}: continue
+                if len(form) == 1 and rest and shown not in SOLE and kind != 'bank' and not set(rest) & {'market', 'marketi', 'subesi', 'sube', 'magazasi', 'mah', 'mahallesi', 'cad', 'caddesi', 'sokak', 'avm', 'express', 'indirim', 'birlesik'}: continue
                 return shown, 'atm' in rest or 'bankamatik' in rest
         return None
 

@@ -103,3 +103,15 @@
 {"name": "Almet Düğün Salonu", "kind": "place", "lat": 41.132481, "lon": 35.456096, "town": "Vezirköprü/Samsun", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Melike Eczanesi", "kind": "pharmacy", "lat": 40.229217, "lon": 29.124373, "town": "Yıldırım/Bursa", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Evsen Market", "kind": "groceries", "lat": 37.339209, "lon": 41.896648, "town": "İdil/Şırnak", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Siemens Bayi Milas", "kind": "shop", "lat": 37.309875, "lon": 27.778574, "town": "Milas/Muğla", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Kozan Ticaret", "kind": "hardware", "lat": 36.917336, "lon": 31.102387, "town": "Serik/Antalya", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Tunçlar Kuyumculuk", "kind": "shop", "lat": 36.914404, "lon": 31.10641, "town": "Serik/Antalya", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Aydın Pide", "kind": "food", "lat": 37.956385, "lon": 30.511169, "town": "Gönen/Isparta", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Beyşehir Yat Turu", "kind": "place", "lat": 37.679994, "lon": 31.720738, "town": "Beyşehir/Konya", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Babacan Çiğ Köfte", "kind": "food", "lat": 37.686205, "lon": 31.729191, "town": "Beyşehir/Konya", "fame": 0, "source": "Overture Maps"}
+{"name": "Atlantis Özel Güvenlik Eğitim Kurumu", "kind": "school", "lat": 38.089355, "lon": 27.72947, "town": "Tire/İzmir", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Tostman", "kind": "food", "lat": 38.464333, "lon": 30.272583, "town": "Sandıklı/Afyonkarahisar", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Hatice Turan Anaokulu", "kind": "school", "lat": 38.463842, "lon": 30.275716, "town": "Sandıklı/Afyonkarahisar", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Yalvaç Geleneksel Yemek Evi", "kind": "food", "lat": 38.301514, "lon": 31.171619, "town": "Yalvaç/Isparta", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Şereflikoçhisar Vergi Dairesi", "kind": "office", "lat": 38.93941, "lon": 33.542324, "town": "Şereflikoçhisar/Ankara", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Mutlu Eczanesi", "kind": "pharmacy", "lat": 40.836604, "lon": 35.644529, "town": "Suluova/Amasya", "fame": 0, "source": "Foursquare OS Places"}

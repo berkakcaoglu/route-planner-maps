@@ -9,3 +9,8 @@
 {"name": "SSM Health Cancer Care", "kind": "health", "lat": 35.529235, "lon": -97.580176, "source": "Foursquare OS Places", "address": "3525 NW 56th St Ste 100B"}
 {"name": "Meals On Wheels", "kind": "place", "lat": 30.669796, "lon": -96.375031, "source": "Overture Maps", "address": "203 W 30th St"}
 {"name": "VCU Randolph Minor Hall", "kind": "office", "lat": 37.538401, "lon": -77.429344, "source": "Foursquare OS Places", "address": "301 College St"}
+{"name": "Transcard", "kind": "office", "lat": 35.044548, "lon": -85.309113, "source": "Overture Maps", "address": "1010 Market St"}
+{"name": "VA Regional Office", "kind": "office", "lat": 35.083451, "lon": -106.653646, "source": "Foursquare OS Places", "address": "500 Gold Ave SW"}
+{"name": "Polk County Attorney Offices", "kind": "office", "lat": 41.585664, "lon": -93.623682, "source": "Foursquare OS Places", "address": "202 6th Ave"}
+{"name": "Psychology Board Of Examiners", "kind": "office", "lat": 32.375191, "lon": -86.299923, "source": "Foursquare OS Places", "address": "660 Adams Ave Ste 360"}
+{"name": "Summit County Crt-Common Pleas", "kind": "office", "lat": 41.079757, "lon": -81.517167, "source": "Foursquare OS Places", "address": "209 S High St"}
