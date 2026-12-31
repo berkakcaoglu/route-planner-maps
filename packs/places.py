@@ -407,7 +407,7 @@ def write_places(pbf, out, country, extra=None, more=None, only=None, lists=None
         some = [(r[4], r[5]) for r in rows]; b = osmium.io.Reader(pbf).header().box()  # kesilmiş haritanın kenarından taşan yolların ucunda yol ağı yoktur
         box = own_area.shape.bounds if own_area else (b.bottom_left.lon, b.bottom_left.lat, b.top_right.lon, b.top_right.lat) if b.valid() else (min(p[1] for p in some), min(p[0] for p in some), max(p[1] for p in some), max(p[0] for p in some))
         types = set(SHORT.values()) | set(SHORT) | {'sokak', 'yolu', 'mevkii', 'merkez', 'turkiye'} | {plain(a[1]) for a in areas}
-        spots = defaultdict(list); own = [i for i, r in enumerate(rows) if r[0] != 'street']; count = overture.Count(); chains = None
+        spots = defaultdict(list); own = [i for i, r in enumerate(rows) if r[0] != 'street' and r[6] != -1]; count = overture.Count(); chains = None
         ready = overture.gather(extra, box, named, fold, spoken, types, JUNK, count, overture.near_countries(country), say, more if more and os.path.exists(more) else None, own_area, {'turkiye', 'turkey', *map(fold, regions.names)} if turkish else ()); say('kaynaklar', dict(count)); wanted = {(c[0], c[2]) for c in ready[1] if c and c[2]}; street_of = lru_cache(1 << 18)(lambda s: plain(rows[s][1]))
         for (s, number), spot in doors.items():
             if (key := (street_of(s), number.upper())) in wanted: town_doors[key].append(spot)

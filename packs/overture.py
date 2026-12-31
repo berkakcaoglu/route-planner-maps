@@ -167,7 +167,7 @@ SETTLED = set('mahallesi mahalle mah mh koyu koy merkez merkezi kasabasi beldesi
 
 class Known:
     """Haritada zaten olan yerler. Aynı ad, bir iki sözcük fark etse de yakındaysa aynı yerdir. `ref`: yerin satırı; aynı yer yeniden gelirse öteki adı ve adresi ona eklenir."""
-    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous, self.holy, self.cities = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), set()
+    def __init__(self, fold): self.fold, self.same, self.word, self.first, self.famous, self.holy, self.cities = fold, defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list), set(); self.hush = defaultdict(list)
 
     def shape(self, name, town=''):
         """(bitişik yazılışı, ayırt edici sözcükler): "Hidden Back Coffee Yalova" → {hidden, back}."""
@@ -180,6 +180,8 @@ class Known:
 
     def add(self, name, kind, la, lo, town='', ref=None, fame=0):
         tight, core = self.shape(name, town); at, me = (int(la * 400) + self.away(kind), int(lo * 300)), (core, kind, la, lo, ref, self.trade(name, kind), tight, self.said(name, kind))
+        # Durak, tepe, göl, trafo: adını çoğu zaman yanındaki yerden alır ("Devlet Hastanesi" durağı). O yerin kendisi sayılmaz; yalnız türdeşi ve tam adı tutan kayıt odur.
+        if ref is not None and ref >= 0 and fame == -1: self.hush[tight].append(me); return
         if kind == 'town' and fame > 5: self.cities.add(tight)
         for key in {tight, ''.join(sorted(core))}: self.same[at, key].append(me)
         for w in core: self.word[at, w].append(me)
@@ -228,6 +230,8 @@ class Known:
         if loose and MOSQUE & set(re.findall(r'[^\W_]+', self.fold(name))):
             around_me = [(math.hypot(e[2] - la, (e[3] - lo) * k) * 111195, n, e) for n, at in enumerate(around) for e in self.holy.get(at, ())]
             if around_me and min(around_me, key=lambda x: x[:2])[0] < 60: return min(around_me, key=lambda x: x[:2])[2]
+        for e in self.hush.get(tight, ()):
+            if (e[1] == kind or kind in ('place', 'sight', 'park') and e[1] == 'park') and near(e, 150 if kind == 'transit' else 3000 if e[1] == 'park' else 250): return e
         # Aynı adlı uzak iğnesi başka bir yer değildir: 20 km ötedeki "Galata Kulesi", kentin öbür ucundaki "Sinop Devlet Hastanesi".
         for e, reach in self.famous.get(tight, ()) if kind != 'charge' else ():
             if near(e, reach) and (e[1] == kind or kind in ('place', 'sight', 'transit', 'park', 'office') or len(tight) > 11): return e
