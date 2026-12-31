@@ -115,3 +115,10 @@
 {"name": "Yalvaç Geleneksel Yemek Evi", "kind": "food", "lat": 38.301514, "lon": 31.171619, "town": "Yalvaç/Isparta", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Şereflikoçhisar Vergi Dairesi", "kind": "office", "lat": 38.93941, "lon": 33.542324, "town": "Şereflikoçhisar/Ankara", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Mutlu Eczanesi", "kind": "pharmacy", "lat": 40.836604, "lon": 35.644529, "town": "Suluova/Amasya", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Yalçın Eczanesi", "kind": "pharmacy", "lat": 40.665632, "lon": 29.31531, "town": "Çiftlikköy/Yalova", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Karadeniz Eczanesi", "kind": "pharmacy", "lat": 40.666164, "lon": 29.315213, "town": "Çiftlikköy/Yalova", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Altıntaş Gevrek Fırını", "kind": "food", "lat": 37.919059, "lon": 28.327003, "town": "Nazilli/Aydın", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Otowatt", "kind": "charge", "lat": 36.624441, "lon": 29.117029, "town": "Fethiye/Muğla", "fame": 0, "source": "Overture Maps"}
+{"name": "Güneş Kuyumculuk", "kind": "shop", "lat": 41.126684, "lon": 37.285572, "town": "Ünye/Ordu", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Ünye Belediyesi Sosyal Tesisleri", "kind": "food", "lat": 41.127897, "lon": 37.289793, "town": "Ünye/Ordu", "fame": 0, "source": "Overture Maps"}
+{"name": "Özgür AVM", "kind": "shop", "lat": 41.565377, "lon": 35.897119, "town": "Bafra/Samsun", "fame": 0, "source": "Foursquare OS Places"}
