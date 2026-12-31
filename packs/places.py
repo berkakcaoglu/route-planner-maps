@@ -79,7 +79,8 @@ CALLED = [('railway', 'station', '{} Garı|{} Tren İstasyonu|{} Train Station')
           ('amenity', 'ferry_terminal', '{} Feribot İskelesi|{} Vapur İskelesi|{} Ferry Terminal'), ('aeroway', 'aerodrome', '{} Havalimanı|{} Havaalanı|{} Airport'), ('historic', 'archaeological_site', '{} Antik Kenti|{} Ancient City'), ('shop', 'mall', '{} AVM|{} Mall')]
 BASES, COACH, LOCAL = re.compile(r'\b(us|ussu|uss?un?un?|komutanligi|askeri|air base|air force)\b'), re.compile(r'otogar|terminal|sehirler ?arasi|garaj|coach'), re.compile(r'dolmus|minibus|peron|hareket|aktarma|servis|durag?k?i?\b')
 # Haritaya şaka ya da hakaret diye yazılmış adlar alınmaz.
-JUNK = re.compile(r'(asd|qwe)+\w{0,3}|deneme|xxx+|.*(isletmelere hayir|gotunde).*')
+# Sığınma evinin ve devlet korumasındaki çocukların kaldığı yerin adresi gizlidir; açık listelere düşmüşse de haritaya konmaz.
+JUNK = re.compile(r"(asd|qwe)+\w{0,3}|deneme|xxx+|.*(isletmelere hayir|gotunde|yetistirme yurdu|cocuk evleri|sevgi evleri|cocuk esirgeme|siginma ?evi|kadin konuk ?evi|frauenhaus|wom[ae]n.?s? shelter|battered wom[ae]n|domestic violence|violence conjugale|violencia de genero|centro antiviolenza).*")
 # Tabelasında yalnız markası yazan yerler: şarj istasyonu, benzinlik, bankamatik. Haritada adları boş, markaları doludur.
 SIGN = {('amenity', v) for v in 'fuel charging_station bank atm post_office car_rental pharmacy fast_food cafe restaurant parcel_locker cinema'.split()} | {('shop', v) for v in 'supermarket convenience bakery car car_repair chemist clothes electronics mobile_phone hardware doityourself furniture beauty department_store variety_store'.split()}
 def signed(tags):
