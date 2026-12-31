@@ -19,6 +19,10 @@ nl-charge    Hollanda: herkese açık şarj noktaları (NDW, CC0)
 ocm-charge   kendi kütüğü olmayan ülkeler: şarj istasyonları (Open Charge Map, CC BY 4.0; aktardığı devlet ve işletmeci listeleriyle)
 us-plant     ABD: sanayi tesisleri (EPA Toxics Release Inventory), yakıt ve tren–tır aktarma terminalleri, tır parkları, feribot iskeleleri (BTS NTAD); kamu malı
 ca-plant     Kanada: sanayi tesisleri (Environment and Climate Change Canada, NPRI; Open Government Licence – Canada)
+us-school    ABD: devlet okulları, özel okullar, kolej ve üniversiteler (NCES EDGE, kamu malı)
+us-library   ABD: halk kütüphaneleri ve şubeleri (IMLS Public Libraries Survey, kamu malı)
+fr-public    Fransa: eczane, hastane, laboratuvar, sağlık merkezi, huzurevi (FINESS) ve okullar (Annuaire de l'éducation); Licence Ouverte 2.0
+ca-public    Kanada: okullar, hastane ve klinikler, kütüphane ve müzeler (Statistics Canada ODEF, ODHF, ODCAF; Open Government Licence – Canada)
 atp          bütün ülkeler: altı bin zincirin kendi sitelerindeki şube listeleri (AllThePlaces, CC0); her ülke için bir dosya
 """
 import csv, difflib, gzip, io, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
@@ -655,7 +659,99 @@ def ca_plant(folder):
     write(folder, 'ca-plant', rows)
 
 
-SOURCES = {'us-plant': us_plant, 'ca-plant': ca_plant, 'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'ocm-charge': ocm_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
+def SCHOOLS(name):
+    """Okul kütüğünün kısaltmaları tabeladaki gibi açılır: "Seguin El" → "Seguin Elementary"."""
+    for a, b in ((r'\bEl(em)?( Sch)?$', 'Elementary School'), (r'\bEl(em)?(?= Sch)', 'Elementary'), (r'\bJ\.? ?H\.?( ?S\.?)?$', 'Junior High School'), (r'\bJr\.? (High|H)\b', 'Junior High'), (r'\bSr\.? (High|H)\b', 'Senior High'), (r'\bH\.? ?S\.?$', 'High School'), (r'\bM\.? ?S\.?$', 'Middle School'), (r'\bInt$', 'Intermediate School'),
+                 (r'\bMid(?= Sch|$)', 'Middle'), (r'\bSch$', 'School'), (r'\bCtr\b', 'Center'), (r'\bAcad$', 'Academy'), (r'^ST\.?(?= )', 'St'), (r'\bPri$', 'Primary School')): name = re.sub(a, b, name, flags=re.I)
+    return re.sub(r'\b(School) School\b', r'\1', name)
+
+
+def us_school(folder):
+    rows, seen = [], set(); base = 'https://nces.ed.gov/opengis/rest/services/'
+    for layer in ('K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425', 'K12_School_Locations/EDGE_GEOCODE_PRIVATESCH_2324', 'Postsecondary_School_Locations/EDGE_GEOCODE_POSTSECONDARYSCH_2526'):
+        url = f'{base}{layer}/MapServer/0/query?where=1%3D1&f=json&'; total = json.loads(get(url + 'returnCountOnly=true'))['count']
+        page = lambda at: json.loads(get(f'{url}outFields=NAME,STREET,CITY,LAT,LON&returnGeometry=false&orderByFields=OBJECTID&resultRecordCount=2000&resultOffset={at}'))['features']
+        with ThreadPoolExecutor(4) as pool: found = [f['attributes'] for part in pool.map(page, range(0, total, 2000)) for f in part]
+        assert len(found) > .98 * total, (layer, len(found), total)
+        for r in found:
+            raw = r['NAME'] or ''
+            # Uzaktan eğitimin, evde okulun ve tutukevindeki sınıfın gidilecek yeri yoktur.
+            if re.search(r'(?i)virtual|online|cyber|e-?learning|distance|home ?(school|bound|based)|juvenile|detention|correction|\bjail\b|prison|shelter|homeless', raw) or not (at := spot(r['LAT'], r['LON'])): continue
+            name = title(re.sub(r'\s+', ' ', re.sub(r'\s*\((?:the)\)$', '', raw)).strip()); name = SCHOOLS(name); name = re.sub(r"\b(Ps|Ms|Is|Jhs|Hs|Es|Pk|Isd|Usd|Ymca|Stem|Steam|Kipp|Ucla|Ii|Iii|Iv)\b(?!')", lambda m: m[0].upper(), re.sub(r"'S\b", "'s", name))
+            if len(name) > 3 and (key := (fold(name), round(at[0], 3), round(at[1], 3))) not in seen: seen.add(key); rows.append(dict(name=name, kind='school', lat=at[0], lon=at[1], address=title(r['STREET'] or ''), town=title(r['CITY'] or '')))
+    write(folder, 'us-school', rows)
+
+
+def us_library(folder):
+    import zipfile; page = get('https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls').decode('utf8', 'replace')
+    link = max(re.findall(r'/sites/default/files/20\d\d-\d\d/pls_fy(20\d\d)_csv\.zip', page)); url = re.search(rf'/sites/default/files/20\d\d-\d\d/pls_fy{link}_csv\.zip', page)[0]; rows = []
+    with zipfile.ZipFile(io.BytesIO(get('https://www.imls.gov' + url))) as z:
+        name = next(i for i in z.namelist() if 'outlet' in i.lower() and i.lower().endswith('.csv')); table = list(csv.DictReader(io.StringIO(z.read(name).decode('cp1252'))))
+    for r in table:
+        # BS gezici kütüphanedir, BM yalnız postayla kitap yollar.
+        if r['C_OUT_TY'] not in ('CE', 'BR') or not (at := spot(r['LATITUDE'], r['LONGITUD'])) or float(r['GEOSCORE'] or 0) < 85: continue
+        name = title(re.sub(r'\s+', ' ', r['LIBNAME']).strip()); name = name if re.search(r'(?i)librar|biblio|archiv|athen|reading|learning', name) else re.sub(r'(?i)\s*\bbranch$', '', name) + ' Library'
+        rows.append(dict(name=re.sub(r"'S\b", "'s", name), kind='library', lat=at[0], lon=at[1], address=title(r['ADDRESS'] if re.search(r'\d', r['ADDRESS']) else ''), town=title(r['CITY'])))
+    write(folder, 'us-library', rows)
+
+
+def lambert93(x, y):
+    e, n, c, xs, ys, l0 = .0818191910428158, .725607765053267, 11754255.426096, 700000, 12655612.049876, math.radians(3); r = math.hypot(x - xs, y - ys); g = math.atan((x - xs) / (ys - y)); lat = -math.log(r / c) / n; p = 2 * math.atan(math.exp(lat)) - math.pi / 2
+    for _ in range(8): p = 2 * math.atan(((1 + e * math.sin(p)) / (1 - e * math.sin(p))) ** (e / 2) * math.exp(lat)) - math.pi / 2
+    return math.degrees(p), math.degrees(l0 + g / n)
+
+
+def fr_public(folder):
+    rows, seen, at = [], set(), {}; ways = {'R': 'Rue', 'AV': 'Avenue', 'BD': 'Boulevard', 'PL': 'Place', 'CHE': 'Chemin', 'RTE': 'Route', 'IMP': 'Impasse', 'ALL': 'Allée', 'QUAI': 'Quai', 'QU': 'Quai', 'SQ': 'Square', 'CRS': 'Cours', 'PASS': 'Passage', 'FG': 'Faubourg', 'ESP': 'Esplanade', 'GR': 'Grande Rue', 'VOIE': 'Voie', 'LOT': 'Lotissement', 'LD': 'Lieu-dit', 'RPT': 'Rond-point', 'ZA': 'ZA', 'ZAC': 'ZAC', 'ZI': 'ZI'}
+    def add(kind, name, where, address, town, doubt=False):
+        if where and len(name) > 3 and (key := (fold(name), round(where[0], 3), round(where[1], 3))) not in seen: seen.add(key); rows.append(dict(name=name, kind=kind, lat=where[0], lon=where[1], address=address, town=town, doubt=doubt))
+    meta = json.loads(get('https://www.data.gouv.fr/api/1/datasets/finess-extraction-du-fichier-des-etablissements/')); url = next(r['latest'] for r in meta['resources'] if r['format'] == 'csv' and 'géolocalis' in r['title']); lines = [l.split(';') for l in get(url).decode('utf8', 'replace').splitlines()]
+    for l in lines:
+        if l[0] == 'geolocalisation' and '2154' in l[4] and l[2] and l[3]: at[l[1]] = spot(*lambert93(float(l[2]), float(l[3])))
+    # Yalnız herkesin kapısından girdiği yerler: çocuk koruma, sığınma, engelli yurdu ve bağımlılık birimlerinin yeri gösterilmez.
+    kinds = dict.fromkeys('620'.split(), 'pharmacy') | dict.fromkeys('101 106 355 292 161 109 362 365 122 128 129 131 141 146 126 124 603 611 132 616 617 156 223 500 202'.split(), 'health')
+    for l in lines:
+        if l[0] != 'structureet' or not (kind := kinds.get(l[18])): continue
+        name = title(re.sub(r'(?i)^(s\.?e\.?l\.?(a\.?r\.?l|a\.?s)\.?u?|s\.?a\.?r\.?l|e\.?u\.?r\.?l|s\.?n\.?c|s\.?a\.?s\.?u?)\.?\s+', '', re.sub(r'\s+', ' ', l[4] or l[3]).strip())); name = re.sub(r"(?<![\w])([DL])'(?=\w)", lambda m: m[1].lower() + "'" if m.start() else m[0], re.sub(r'\b(Chu|Chr|Ehpad|Cmp|Msp|Pmi|Ghu|Ssr|Lbm)\b', lambda m: m[0].upper(), name))
+        if kind == 'pharmacy' and 'pharm' not in fold(name): name = 'Pharmacie ' + name
+        way = ways.get(l[8], title(l[8])); street = title(l[9]); street = re.sub(r"(?i)^(de la|des|du|de|la|le|les|d'|l')(?=\W|(?<=')\w)", lambda m: m[0].lower(), street)
+        name = re.sub(r'\bST(E?)\b\.?', lambda m: 'St' + m[1].lower(), name)
+        if not re.search(r'(?i)^hj\b|h[oô]p(ital)? de jour|\bhdj\b|cattp|psychiatrie.*(enfan|ado)', name): add(kind, name, at.get(l[1]), ' '.join(filter(None, (l[7], way, street))) if street else '', title(re.sub(r'^\d{5} | CEDEX.*$', '', l[15])))
+    base = 'https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-annuaire-education/exports/csv?select=nom_etablissement,type_etablissement,adresse_1,nom_commune,latitude,longitude,etat,precision_localisation&delimiter=%3B'
+    for r in csv.DictReader(io.StringIO(get(base).decode('utf-8-sig')), delimiter=';'):
+        if r['type_etablissement'] not in ('Ecole', 'Collège', 'Lycée', 'EREA') or r['etat'] != 'OUVERT' or (r['nom_etablissement'] or '').startswith("Section d'enseignement") or r['precision_localisation'] not in ('Numéro de rue', 'PLAQUE_ADRESSE', 'BATIMENT', 'Parfaite', 'Correcte'): continue
+        add('school', re.sub(r'(?i)^ecole\b', 'École', re.sub(r'\s+', ' ', r['nom_etablissement'] or '').strip()), spot(r['latitude'], r['longitude']), r['adresse_1'] or '', r['nom_commune'] or '')
+    write(folder, 'fr-public', rows)
+
+
+def ca_public(folder):
+    import zipfile; rows, seen = [], set(); base = 'https://www150.statcan.gc.ca/n1/en/pub/'
+    def table(path, code):
+        with zipfile.ZipFile(io.BytesIO(get(base + path))) as z:
+            name = max((i for i in z.infolist() if i.filename.lower().endswith('.csv')), key=lambda i: i.file_size); return [{k.lower(): '' if (v or '').strip() == '..' else (v or '').strip() for k, v in r.items() if k} for r in csv.DictReader(io.StringIO(z.read(name).decode(code)))]
+    def add(kind, name, la, lo, address, town):
+        name = re.sub(r'^(.*), (the)$', r'The \1', name, flags=re.I); name = re.sub(r"(?<=.\s)(De|Des|Du|La|Le|Les|Et|Of|And|The|À|Au|Aux)(?=\s)", lambda m: m[0].lower(), sign(name)); at = spot(la, lo)
+        name = re.sub(r"\b(Clsc|Csss|Chsld|Chsgs|Ciusss|Cisss)\b", lambda m: m[0].upper(), re.sub(r"(?<=[\s-])([DL])'(?=\w)", lambda m: m[1].lower() + "'", name))
+        if kind == 'library' and not re.search(r'(?i)librar|biblio|archiv|reading|learning', name): name = re.sub(r'(?i)\s*\bbranch$', '', name) + ' Library'
+        if at and len(name) > 3 and not name[0] == '#' and (key := (fold(name), round(at[0], 3), round(at[1], 3))) not in seen: seen.add(key); rows.append(dict(name=name, kind=kind, lat=at[0], lon=at[1], address=title(address), town=title(town)))
+    for r in table('37-26-0001/2022001/ODEF_v3.0.zip', 'utf-8-sig'):
+        # Uzaktan ve evde eğitimin gidilecek yeri yoktur.
+        if (p := re.match(r'POINT \((\S+) (\S+)\)', r['geometry'])) and not re.search(r'(?i)virtual|online|e-?learning|distance|home ?(school|learn|based|ed)|à distance|en ligne', r['facility_name']): add('school', r['facility_name'], p[2], p[1], r['streetaddress'], r['addresslocality'] or r['csdname'])
+    street = lambda r: ' '.join(filter(None, (r['street_no'], r['street_name'])))
+    # Çocuk, engelli ve sığınma evlerinin yeri herkese gösterilmez.
+    hidden = re.compile(r"(?i)crjda|cpej|crdi|crdp|community support|group home|shelter|transition|refuge|foyer|youth|jeune|enfan|child|women|femme|safe ho|maternit|\bRTF\b")
+    for r in table('13-26-0001/2020001/ODHF_v1.1.zip', 'cp1252'):
+        kind, home, name = r['source_facility_type'], 'residential' in r['odhf_facility_type'].lower(), r['facility_name']
+        # Adı yalnız adresi olan yer birilerinin evidir; türü yazmayan bakım evi de öyle sayılır.
+        if re.match(r'\d+[\s,-]+\D', name) or home and not re.search(r'(?i)retire|long.?term|nursing|chsld|special care', kind): continue
+        if not hidden.search(kind + ' ' + name) or r['odhf_facility_type'] == 'Hospitals': add('health', r['facility_name'], r['latitude'], r['longitude'], street(r), r['city'] or r['csdname'])
+    kinds = {'library or archives': 'library', 'museum': 'sight', 'gallery': 'sight', 'heritage or historic site': 'sight', 'theatre/performance and concert hall': 'place', 'art or cultural centre': 'place'}
+    for r in table('21-26-0001/2020001/ODCAF_V1.0.zip', 'cp1252'):
+        if kind := kinds.get(r['odcaf_facility_type']): add(kind, r['facility_name'], r['latitude'], r['longitude'], street(r), r['city'] or r['csd_name'])
+    write(folder, 'ca-public', rows)
+
+
+SOURCES = {'fr-public': fr_public, 'us-library': us_library, 'us-school': us_school, 'ca-public': ca_public, 'us-plant': us_plant, 'ca-plant': ca_plant, 'es-madrid': es_madrid, 'us-chicago': us_chicago, 'atp': atp, 'fr-sirene': fr_sirene, 'no-register': no_register, 'gb-care': gb_care, 'us-food': us_food, 'nl-charge': nl_charge, 'ocm-charge': ocm_charge, 'gb-food': gb_food, 'us-bank': us_bank, 'us-store': us_store, 'us-charge': us_charge, 'de-charge': de_charge, 'fr-charge': fr_charge}
 if __name__ == '__main__':
     if sys.argv[1] == 'list': print(json.dumps(list(SOURCES)))
     else: SOURCES[sys.argv[1]](sys.argv[2])
