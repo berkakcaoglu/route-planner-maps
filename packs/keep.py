@@ -5,7 +5,7 @@
 Bir parçayı yeniden yaptırmak için `parts-<gün>` sürümünden dizin dosyasını silmek yeter: w8n38.json ya da p-turkey.json. Kesitler için `cut-<gün>` sürümünden cut-turkey.json; yollar bütün
 kesitler tamamlanınca kurulmaya başlar.
 """
-import json, re, subprocess, sys, tempfile, time
+import calendar, json, os, re, subprocess, sys, tempfile, time
 
 LIMIT = '3.5e8'  # roads.yml'deki ile aynı: bloklar aynı bölünsün
 TRIES = 80  # bir adım bu kadar kez açıldıysa sorun kendiliğinden geçmeyecek demektir (sayı bütün turların toplamıdır)
@@ -50,6 +50,15 @@ def raw(day):
     return True
 
 
+def wait(day):
+    """GitHub'ın zamanlayıcısı günde ancak birkaç kez çalışıyor: ham dosyalar çıkana kadar burada beklenir, süre dolarsa yerine yenisi açılır. Üç günde çıkmayan dosya beklenmez."""
+    if not os.environ.get('GITHUB_ACTIONS'): return
+    for _ in range(20):
+        time.sleep(900)
+        if raw(day): return main(day)
+    if time.time() < calendar.timegm(time.strptime(day, '%y%m%d')) + 4 * 86400: gh('workflow', 'run', 'keep.yml')
+
+
 def main(day):
     parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]
     runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt,updatedAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
@@ -76,7 +85,7 @@ def main(day):
         gh('workflow', 'run', file, *(x for k, v in {'day': day, 'only': ' '.join(lacking), **inputs}.items() for x in ('-f', f'{k}={v}'))); print(f'  {file} yeniden açıldı')
 
     cuts = assets(f'cut-{day}'); uncut = [i for i in regions if f'cut-{i}.json' not in cuts]; left += len(uncut); print(f'kesit {len(regions) - len(uncut)}/{len(regions)}, eksik {" ".join(uncut)}')
-    if len(uncut) == len(regions) and not raw(day): return
+    if len(uncut) == len(regions) and not raw(day): return wait(day)
     if uncut:
         again = idle('1', uncut, f'cut-{day}', 'cut-')
         if again: start('cut.yml', '1', again)
