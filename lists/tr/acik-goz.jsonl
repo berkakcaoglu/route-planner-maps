@@ -122,3 +122,8 @@
 {"name": "Güneş Kuyumculuk", "kind": "shop", "lat": 41.126684, "lon": 37.285572, "town": "Ünye/Ordu", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Ünye Belediyesi Sosyal Tesisleri", "kind": "food", "lat": 41.127897, "lon": 37.289793, "town": "Ünye/Ordu", "fame": 0, "source": "Overture Maps"}
 {"name": "Özgür AVM", "kind": "shop", "lat": 41.565377, "lon": 35.897119, "town": "Bafra/Samsun", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Digital YMS Kalibrasyon", "kind": "office", "lat": 40.802555, "lon": 29.432756, "town": "Gebze/Kocaeli", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Örmeci Eczanesi", "kind": "pharmacy", "lat": 38.920578, "lon": 27.837728, "town": "Akhisar/Manisa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Başak Fırını", "kind": "food", "lat": 37.748972, "lon": 39.318738, "town": "Siverek/Şanlıurfa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Ayaz İletişim", "kind": "shop", "lat": 37.19243, "lon": 40.584239, "town": "Kızıltepe/Mardin", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Kıbrıs Meydanı", "kind": "place", "lat": 38.19818, "lon": 37.190228, "town": "Elbistan/Kahramanmaraş", "fame": 0, "source": "Foursquare OS Places"}
