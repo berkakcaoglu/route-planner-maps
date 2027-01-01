@@ -693,10 +693,10 @@
 {"name": "Sancaklılar Kültür Derneği", "kind": "place", "address": "Merkez Mah.Namık Kemal Cad .No: 89", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
 {"name": "Tüm Balkanlar Kültür Derneği", "kind": "place", "address": "Merkez Mah.Namık Kemal Cad .No: 83", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
 {"name": "Üsküp Brezalılar Derneği", "kind": "place", "address": "Karadolap Mah.Çiğdem Sok No: 4 7 A", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
-{"name": "Akpınar Mahallesi Gönüllü İtfaiye İstasyonu", "kind": "transit", "lat": 41.278218, "lon": 28.809942, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
-{"name": "Alibeyköy İtfaiye İstasyonu", "kind": "transit", "lat": 41.079838, "lon": 28.937221, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
-{"name": "Eyüpsultan İtfaiye İstasyonu", "kind": "transit", "lat": 41.048107, "lon": 28.919328, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
-{"name": "Kemerburgaz İtfaiye İstasyonu", "kind": "transit", "lat": 41.15717, "lon": 28.911202, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
+{"name": "Akpınar Mahallesi Gönüllü İtfaiye İstasyonu", "kind": "place", "lat": 41.278218, "lon": 28.809942, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
+{"name": "Alibeyköy İtfaiye İstasyonu", "kind": "place", "lat": 41.079838, "lon": 28.937221, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
+{"name": "Eyüpsultan İtfaiye İstasyonu", "kind": "place", "lat": 41.048107, "lon": 28.919328, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
+{"name": "Kemerburgaz İtfaiye İstasyonu", "kind": "place", "lat": 41.15717, "lon": 28.911202, "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
 {"name": "Rami (Sosyete) Pazarı", "kind": "place", "address": "Topçular Mah. Rami Kışla Cad. Eyüpsultan, İstanbul", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
 {"name": "Yeşilpınar Pazarı", "kind": "place", "address": "Yeşilpınar Mah. Karadeniz Sk.", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}
 {"name": "Kemerburgaz Pazarı", "kind": "place", "address": "Mimar Sinan Mah. Fatih Cad.", "town": "Eyüpsultan/İstanbul", "source": "acikveri.eyupsultan.bel.tr"}

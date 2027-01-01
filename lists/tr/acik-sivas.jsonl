@@ -1,0 +1,706 @@
+{"name": "İhramcızade İsmail Hakkı Toprak Huzurevi", "kind": "health", "lat": 39.76224, "lon": 37.01288, "address": "Mevlana Mah. 16-13 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi", "kind": "health", "lat": 39.716117, "lon": 36.966449, "address": "Karşıyaka Mah. Esenyurt No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Kültür Merkezi", "kind": "place", "lat": 39.704361, "lon": 37.027853, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:71", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Atatürk Kültür Merkezi", "kind": "place", "lat": 39.743822, "lon": 37.011239, "address": "Halil Rıfatpaşa Mah. Mumbaba No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi İhramcızade Kültür Merkezi", "kind": "place", "lat": 39.748471, "lon": 37.019685, "address": "Paşabey Mah. Kerim Çavuş No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Engelliler Kültür Merkezi", "kind": "place", "lat": 39.762098, "lon": 37.011982, "address": "Mevlana Mah. Salih Aşık No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi 4 Eylül Kültür Merkezi", "kind": "place", "lat": 39.7094, "lon": 37.017371, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:41/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muhsin Yazıcıoğlu Kültür Merkezi", "kind": "place", "lat": 39.741836, "lon": 37.011824, "address": "Kadı Burhanettin Mah. Turgut Özal No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Özgecan Hanımlar Kültür Merkezi", "kind": "place", "lat": 39.753298, "lon": 37.02271, "address": "Bahtiyarbostan Mah. Çarşıbaşı No:26", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ahmet Turan Gazi Kültür Merkezi", "kind": "place", "lat": 39.779751, "lon": 37.066742, "address": "Ahmet Turangazi Mah. 74-54.Sokak No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Fidan Yazıcıoğlu Kültür Merkezi", "kind": "place", "lat": 39.745273, "lon": 37.009464, "address": "Halil Rıfatpaşa Mah. Şehit Hakan Şahbaz No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Yenişehir Hanımlar Kültür Merkezi", "kind": "place", "lat": 39.737867, "lon": 37.019621, "address": "Yenişehir Mah. 52-2.Sokak No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Fatih Kültür Merkezi", "kind": "place", "lat": 39.761461, "lon": 36.99205, "address": "Fatih Mah. Akşemsettin No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hamidiye Millet Bahçesi", "kind": "park", "lat": 39.722021, "lon": 36.928614, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "27 Haziran Öğretmenler Millet Bahçesi", "kind": "park", "lat": 39.752998, "lon": 37.011639, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Millet Bahçesi", "kind": "park", "lat": 39.740817, "lon": 37.00264, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sanayi Mektebi Müzesi", "kind": "sight", "lat": 39.75644, "lon": 37.011775, "address": "Mevlana Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Arkeoloji Müzesi", "kind": "sight", "lat": 39.755374, "lon": 37.011274, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İnönü Müzesi", "kind": "sight", "lat": 39.75519, "lon": 37.021675, "address": "Bahtiyarbostan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Savaş Atları Müzesi", "kind": "sight", "lat": 39.722021, "lon": 36.928614, "address": "Danişmentgazi Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Şehir Müzesi", "kind": "sight", "lat": 39.751151, "lon": 37.015017, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TÜRASAŞ Müzesi", "kind": "sight", "lat": 39.740102, "lon": 37.010953, "address": "Kadı Burhanettin Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aşık Veysel Müzesi", "kind": "sight", "lat": 39.753031, "lon": 37.011316, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Kongre Müzesi", "kind": "sight", "lat": 39.74955, "lon": 37.013918, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Terziler Çarşısı Kapalı Otopark", "kind": "parking", "lat": 39.74901, "lon": 37.019915, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivasspor Otoparkı", "kind": "parking", "lat": 39.749602, "lon": 37.015777, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mevlana Otoparkı", "kind": "parking", "lat": 39.752737, "lon": 37.015933, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kız Anadolu İmam Hatip Lisesi Otoparkı", "kind": "parking", "lat": 39.752168, "lon": 37.018708, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tecer İş Merkezi Kapalı Otopark", "kind": "parking", "lat": 39.748429, "lon": 37.020326, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mavi Çarşı Kapalı Otopark", "kind": "parking", "lat": 39.751073, "lon": 37.018599, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "27 Haziran Öğretmenler Millet Bahçesi Otoparkı", "kind": "parking", "lat": 39.754384, "lon": 37.012213, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Kapalı Otopark", "kind": "parking", "lat": 39.751519, "lon": 37.016107, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Namoğlu Otopark", "kind": "parking", "lat": 39.751433, "lon": 37.016778, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Recep Ayan Heyecan Merkezi", "kind": "sport", "lat": 39.743019, "lon": 36.99295, "address": "Dörteylül Mah. Recep Ayan No:27", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Kampüs Heyecan Merkezi", "kind": "sport", "lat": 39.711844, "lon": 37.034853, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleskesi No:49/11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Vefa Heyecan Merkezi", "kind": "sport", "lat": 39.77712, "lon": 37.059067, "address": "Ahmet Turangazi Mah. Seheryeli No:30A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Selimiye Heyecan Merkezi", "kind": "sport", "lat": 39.754239, "lon": 37.000775, "address": "Yenidoğan Mah. Fahreddin Paşa No:29", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zeynep Eczanesi", "kind": "pharmacy", "lat": 39.747349, "lon": 37.01341, "address": "Cami-i Kebir Mah. Hoca Ahmet Yesevi No:9A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çarşı Eczanesi", "kind": "pharmacy", "lat": 39.750839, "lon": 37.01964, "address": "Çarşıbaşı Mah. Nalbantlarbaşı No:11B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bengisu Eczanesi", "kind": "pharmacy", "lat": 39.751963, "lon": 37.020378, "address": "Çarşıbaşı Mah. Çarşıbaşı No:7B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ebru Eczanesi", "kind": "pharmacy", "lat": 39.746536, "lon": 37.008697, "address": "Ece Mah. Halil Rıfat Paşa No:22A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeni Emek Eczanesi", "kind": "pharmacy", "lat": 39.735485, "lon": 36.983783, "address": "Emek Mah. Buhara No:30A-30B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kılıçkaya Eczanesi", "kind": "pharmacy", "lat": 39.752393, "lon": 37.036553, "address": "Mehmet Akif Ersoy Mah. Muhammed İkbal No:4B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sezgi Eczanesi", "kind": "pharmacy", "lat": 39.74667, "lon": 37.017256, "address": "Cami-i Kebir Mah. Uzunyol No:2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Arıkan Eczanesi", "kind": "pharmacy", "lat": 39.759136, "lon": 37.051484, "address": "Şeyhşamil Mah. Melek Reşithanım No:21G", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esra Eczanesi", "kind": "pharmacy", "lat": 39.75163, "lon": 37.017793, "address": "Sularbaşı Mah. Hikmet Işık No:10F", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yıldız Eczanesi", "kind": "pharmacy", "lat": 39.74458, "lon": 36.993422, "address": "İstiklal Mah. 4 Eylül No:44C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Tarık", "kind": "pharmacy", "lat": 39.759674, "lon": 37.05735, "address": "Şeyh Şamil Mah. Hamza Yerlikaya No:66B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sevgi Eczanesi", "kind": "pharmacy", "lat": 39.744428, "lon": 36.994125, "address": "Dörteylül Mah. 55-16 No:49C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kent Eczanesi", "kind": "pharmacy", "lat": 39.745571, "lon": 37.011631, "address": "Örtülüpınar Mah. Sigorta No:3A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ertuğrul Eczanesi", "kind": "pharmacy", "lat": 39.740499, "lon": 37.023111, "address": "Kızılırmak Mah. Kemaleddin İbni Hümam No:18A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Meran Eczanesi", "kind": "pharmacy", "lat": 39.729426, "lon": 36.975853, "address": "Mimar Sinan Mah. 67-2 No:3A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özden Eczanesi", "kind": "pharmacy", "lat": 39.749952, "lon": 37.017428, "address": "Eskikale Mah. 13-1 No:3B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fırat Eczanesi", "kind": "pharmacy", "lat": 39.747547, "lon": 37.023726, "address": "Demircilerardı Mah. Atatürk No:71A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aybüke Eczanesi", "kind": "pharmacy", "lat": 39.742143, "lon": 37.012386, "address": "Kaleardı Mah. Mum Baba No:13B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Meran", "kind": "pharmacy", "lat": 39.729411, "lon": 36.975812, "address": "Mimar Sinan Mah. 67-2 No:3B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Taşhan Eczanesi", "kind": "pharmacy", "lat": 39.749856, "lon": 37.018841, "address": "Eskikale Mah. Atatürk No:26/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ceylan Eczanesi", "kind": "pharmacy", "lat": 39.75912, "lon": 37.051287, "address": "Şeyhşamil Mah. Melek Reşithanım No:21E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Derman Eczanesi", "kind": "pharmacy", "lat": 39.744645, "lon": 36.993488, "address": "İstiklal Mah. 4 Eylül No:44B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Üniversite Eczanesi", "kind": "pharmacy", "lat": 39.716691, "lon": 37.042466, "address": "Eğriköprü Mah. İsmet Yılmaz No:1E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Güneş Eczanesi", "kind": "pharmacy", "lat": 39.751827, "lon": 37.014308, "address": "Mevlana Mah. Rahmi Günay No:2A-2B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yıldırım Eczanesi", "kind": "pharmacy", "lat": 39.732656, "lon": 36.971634, "address": "Diriliş Mah. Derya No:16A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karslıoğlu Eczanesi", "kind": "pharmacy", "lat": 39.752424, "lon": 37.036862, "address": "Huzur Mah. Muhammed İkbal No:21D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Duman Eczanesi", "kind": "pharmacy", "lat": 39.741778, "lon": 37.029336, "address": "Mehmet Akif Ersoy Mah. Şehit Fethi Akyüz No:3E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Taner Eczanesi", "kind": "pharmacy", "lat": 39.752534, "lon": 37.036741, "address": "Huzur Mah. Muhammed İkbal No:21A-21B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Deva Eczanesi", "kind": "pharmacy", "lat": 39.749435, "lon": 37.019676, "address": "Paşabey Mah. Atatürk No:28E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Akın Eczanesi", "kind": "pharmacy", "lat": 39.751613, "lon": 37.024224, "address": "Küçükminare Mah. Cahit Zarifoğlu No:23A-23B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "4 Eylül Eczanesi", "kind": "pharmacy", "lat": 39.74471, "lon": 36.993859, "address": "Dörteylül Mah. 4 Eylül No:45B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İçten Eczanesi", "kind": "pharmacy", "lat": 39.745946, "lon": 37.036142, "address": "Mehmet Akif Ersoy Mah. Halfelik No:89A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yenişehir Eczanesi", "kind": "pharmacy", "lat": 39.739807, "lon": 37.020833, "address": "Kızılırmak Mah. Kemaleddin İbni Hümam No:32D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğa Eczanesi", "kind": "pharmacy", "lat": 39.739785, "lon": 37.020727, "address": "Kızılırmak Mah. Kemaleddin İbni Hümam No:32F", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zeren Eczanesi", "kind": "pharmacy", "lat": 39.753107, "lon": 37.003072, "address": "Yenidoğan Mah. Yenidoğan No:12A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Başak Eczanesi", "kind": "pharmacy", "lat": 39.751435, "lon": 37.024487, "address": "Ferhatbostan Mah. Cahit Zarifoğlu No:14A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zehra Eczanesi", "kind": "pharmacy", "lat": 39.753432, "lon": 37.003113, "address": "Yenidoğan Mah. Yavuz Sultan Selim No:3B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Marmara Eczanesi", "kind": "pharmacy", "lat": 39.760104, "lon": 37.022977, "address": "Alibaba Mah. Ruhsati Baba No:38A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Eczanesi", "kind": "pharmacy", "lat": 39.750177, "lon": 37.021992, "address": "Küçükminare Mah. Sait Paşa No:3A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Aker", "kind": "pharmacy", "lat": 39.745702, "lon": 37.011411, "address": "Örtülüpınar Mah. İnönü No:35E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çetinkaya Eczanesi", "kind": "pharmacy", "lat": 39.759748, "lon": 37.056928, "address": "Şeyhşamil Mah. Hamza Yerlikaya No:73A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Lokman Eczanesi", "kind": "pharmacy", "lat": 39.749635, "lon": 37.016777, "address": "Eskikale Mah. Bankalar No:8C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gül Eczanesi", "kind": "pharmacy", "lat": 39.752129, "lon": 37.015797, "address": "Sularbaşı Mah. 11-3 No:5D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yörükoğlu Eczanesi", "kind": "pharmacy", "lat": 39.753357, "lon": 37.018312, "address": "Sularbaşı Mah. Kepenek No:17A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eren Eczanesi", "kind": "pharmacy", "lat": 39.749146, "lon": 37.018208, "address": "Eskikale Mah. 13-4 No:5A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ünal Eczanesi", "kind": "pharmacy", "lat": 39.759949, "lon": 37.011266, "address": "Mevlana Mah. Yahya Yerlikaya No:37B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Akasya Eczanesi", "kind": "pharmacy", "lat": 39.732657, "lon": 37.038657, "address": "Kardeşler Mah. Zehravi No:8B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ceyhun Eczanesi", "kind": "pharmacy", "lat": 39.742333, "lon": 37.038167, "address": "Yeşilyurt Mah. Şifa No:5C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İlker Eczanesi", "kind": "pharmacy", "lat": 39.74234, "lon": 37.038074, "address": "Yeşilyurt Mah. Şifa No:5A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gültepe Eczanesi", "kind": "pharmacy", "lat": 39.731435, "lon": 37.000512, "address": "Gültepe Mah. Kayra No:5D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gülersin Eczanesi", "kind": "pharmacy", "lat": 39.74233, "lon": 37.039238, "address": "Yeşilyurt Mah. Şifa No:11A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mavi Eczanesi", "kind": "pharmacy", "lat": 39.745011, "lon": 37.005684, "address": "Ece Mah. Halil Rıfat Paşa No:50F", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selma Eczanesi", "kind": "pharmacy", "lat": 39.742338, "lon": 37.039286, "address": "Yeşilyurt Mah. Şifa No:11B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kepenek Eczanesi", "kind": "pharmacy", "lat": 39.75344, "lon": 37.018403, "address": "Sularbaşı Mah. Kepenek No:19B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çiğdem Eczanesi", "kind": "pharmacy", "lat": 39.754274, "lon": 36.993133, "address": "Yunusemre Mah. 59-11 No:18", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esentepe Eczanesi", "kind": "pharmacy", "lat": 39.755145, "lon": 36.993241, "address": "Yunusemre Mah. Şehit Ebubekir Ekinci No:20A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ekici Eczanesi", "kind": "pharmacy", "lat": 39.74241, "lon": 37.037121, "address": "Yeşilyurt Mah. Şifa No:1A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sağlık Eczanesi", "kind": "pharmacy", "lat": 39.738212, "lon": 37.037175, "address": "Kardeşler Mah. Sıhhiye No:18A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğanay Eczanesi", "kind": "pharmacy", "lat": 39.761463, "lon": 37.025084, "address": "Alibaba Mah. Mehmet Akif Ersoy No:51B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aksu Eczanesi", "kind": "pharmacy", "lat": 39.739924, "lon": 37.021395, "address": "Kızılırmak Mah. Kemaleddin İbni Hümam No:28G", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Nasuhoğlu Eczanesi", "kind": "pharmacy", "lat": 39.714349, "lon": 37.040965, "address": "Yenişehir Mah. Üstad No:2/2C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eken Eczanesi", "kind": "pharmacy", "lat": 39.738564, "lon": 37.03686, "address": "Kardeşler Mah. Erva No:8M", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İstanbul Eczanesi", "kind": "pharmacy", "lat": 39.761769, "lon": 37.014181, "address": "Mevlana Mah. 16-15 No:7B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ihlamur Eczanesi", "kind": "pharmacy", "lat": 39.738453, "lon": 37.036817, "address": "Kardeşler Mah. Sıhhiye No:15L", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Lalezar Eczanesi", "kind": "pharmacy", "lat": 39.738685, "lon": 37.036761, "address": "Kardeşler Mah. Erva No:8I", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Ferhat", "kind": "pharmacy", "lat": 39.761893, "lon": 37.014155, "address": "Mevlana Mah. 16-15 No:7D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özışık Eczanesi", "kind": "pharmacy", "lat": 39.760829, "lon": 36.987544, "address": "Fatih Mah. Ulubatlı No:13A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ergün Eczanesi", "kind": "pharmacy", "lat": 39.738463, "lon": 37.036864, "address": "Kardeşler Mah. Sıhhiye No:15M", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Furkan Eczanesi", "kind": "pharmacy", "lat": 39.738607, "lon": 37.036844, "address": "Kardeşler Mah. Erva No:8L", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Akyol Eczanesi", "kind": "pharmacy", "lat": 39.761694, "lon": 37.014201, "address": "Mevlana Mah. 16-15 No:7A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Işın Eczanesi", "kind": "pharmacy", "lat": 39.724421, "lon": 37.051168, "address": "Eğriköprü Mah. Yüksel Yancı No:14E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyza Eczanesi", "kind": "pharmacy", "lat": 39.742448, "lon": 37.039841, "address": "Yeşilyurt Mah. 50-3 No:2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hakan Eczanesi", "kind": "pharmacy", "lat": 39.742437, "lon": 37.039923, "address": "Yeşilyurt Mah. Şifa No:13B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kübra Eczanesi", "kind": "pharmacy", "lat": 39.742429, "lon": 37.039876, "address": "Yeşilyurt Mah. Şifa No:13A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Güldeş Eczanesi", "kind": "pharmacy", "lat": 39.742443, "lon": 37.039967, "address": "Yeşilyurt Mah. Şifa No:13C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Anıl Eczanesi", "kind": "pharmacy", "lat": 39.726323, "lon": 37.05076, "address": "Eğriköprü Mah. 75-17 No:8A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Örnekol Eczanesi", "kind": "pharmacy", "lat": 39.753076, "lon": 37.010764, "address": "Mehmetpaşa Mah. Hastane No:27A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aykut Eczanesi", "kind": "pharmacy", "lat": 39.751486, "lon": 37.023932, "address": "Küçükminare Mah. Dikilitaş No:31A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karaca Eczanesi", "kind": "pharmacy", "lat": 39.747129, "lon": 37.012948, "address": "Örtülüpınar Mah. Hoca Ahmet Yesevi No:6A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ada Eczanesi", "kind": "pharmacy", "lat": 39.745593, "lon": 37.011555, "address": "Örtülüpınar Mah. Sigorta No:1A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özkaynak Eczanesi", "kind": "pharmacy", "lat": 39.745292, "lon": 37.01065, "address": "Örtülüpınar Mah. İnönü No:38C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şenyurt Eczanesi", "kind": "pharmacy", "lat": 39.75162, "lon": 37.016464, "address": "Sularbaşı Mah. Hikmet Işık No:4B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Demet Eczanesi", "kind": "pharmacy", "lat": 39.746271, "lon": 37.024519, "address": "Pulur Mah. Atatürk No:68D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vitamin Eczanesi", "kind": "pharmacy", "lat": 39.742891, "lon": 37.042488, "address": "Yeşilyurt Mah. Şifa No:31H-31I", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vefa Eczanesi", "kind": "pharmacy", "lat": 39.742366, "lon": 37.039471, "address": "Yeşilyurt Mah. Şifa No:11G", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vatan Eczanesi", "kind": "pharmacy", "lat": 39.742344, "lon": 37.039326, "address": "Yeşilyurt Mah. Şifa No:11C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğruyol Eczanesi", "kind": "pharmacy", "lat": 39.742361, "lon": 37.039438, "address": "Yeşilyurt Mah. Şifa No:11F", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ersin Eczanesi", "kind": "pharmacy", "lat": 39.742377, "lon": 37.039541, "address": "Yeşilyurt Mah. Şifa No:11I", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Subaşı Eczanesi", "kind": "pharmacy", "lat": 39.742356, "lon": 37.039405, "address": "Yeşilyurt Mah. Şifa No:11E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Timurboğa Eczanesi", "kind": "pharmacy", "lat": 39.742372, "lon": 37.039505, "address": "Yeşilyurt Mah. Şifa No:11H", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gülaçtı Eczane", "kind": "pharmacy", "lat": 39.74229, "lon": 37.038812, "address": "Yeşilyurt Mah. Şifa No:7A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ahmet Turan Gazi Eczanesi", "kind": "pharmacy", "lat": 39.777337, "lon": 37.067671, "address": "Ahmet Turangazi Mah. Hüdayi No:4A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mevlana Eczanesi", "kind": "pharmacy", "lat": 39.76007, "lon": 37.012518, "address": "Mevlana Mah. Mevlana No:59A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuğut Eczanesi", "kind": "pharmacy", "lat": 39.749923, "lon": 37.017231, "address": "Eskikale Mah. 13-1 No:4A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kağan Eczanesi", "kind": "pharmacy", "lat": 39.733542, "lon": 36.970765, "address": "Diriliş Mah. Atakent No:30C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Rumeysa Eczanesi", "kind": "pharmacy", "lat": 39.748719, "lon": 37.021672, "address": "Demircilerardı Mah. Atatürk No:45/9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Meydan Eczanesi", "kind": "pharmacy", "lat": 39.748858, "lon": 37.021345, "address": "Demircilerardı Mah. Atatürk No:45/3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çolakoğlu Eczanesi", "kind": "pharmacy", "lat": 39.751077, "lon": 37.019669, "address": "Çarşıbaşı Mah. Nalbantlarbaşı No:13B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Uğur Eczanesi", "kind": "pharmacy", "lat": 39.748191, "lon": 37.022121, "address": "Paşabey Mah. Atatürk No:44B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Elif Eczanesi", "kind": "pharmacy", "lat": 39.74417, "lon": 37.010628, "address": "Halil Rıfatpaşa Mah. Mum Baba No:4C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Eczanesi", "kind": "pharmacy", "lat": 39.754116, "lon": 37.005601, "address": "Yenidoğan Mah. Yenidoğan No:2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fatih Eczanesi", "kind": "pharmacy", "lat": 39.744233, "lon": 37.010477, "address": "Halil Rıfatpaşa Mah. Mum Baba No:2C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bağdat Eczanesi", "kind": "pharmacy", "lat": 39.734807, "lon": 37.034735, "address": "Kardeşler Mah. Bağdat No:22A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyda Eczanesi", "kind": "pharmacy", "lat": 39.736201, "lon": 37.033128, "address": "Kardeşler Mah. 51-6 No:2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Gökçe", "kind": "pharmacy", "lat": 39.741989, "lon": 37.027829, "address": "Kızılırmak Mah. 30-17 No:4C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Can Eczanesi", "kind": "pharmacy", "lat": 39.752311, "lon": 37.037983, "address": "Huzur Mah. 48-10 No:18A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hilal Eczanesi", "kind": "pharmacy", "lat": 39.770611, "lon": 37.031195, "address": "Alibaba Mah. 42-55 No:8C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tolga Eczanesi", "kind": "pharmacy", "lat": 39.77067, "lon": 37.031227, "address": "Alibaba Mah. 42-55 No:8D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alperen Eczanesi", "kind": "pharmacy", "lat": 39.741513, "lon": 37.027132, "address": "Kızılırmak Mah. 30-15 No:8A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yenişehir Eczanesi", "kind": "pharmacy", "lat": 39.739799, "lon": 37.020795, "address": "Kızılırmak Mah. Kemaleddin İbni Hümam No:32E", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Baygüneş Eczanesi", "kind": "pharmacy", "lat": 39.704915, "lon": 36.960075, "address": "Karşıyaka Mah. Celal Kayacan No:102A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yunus Emre Eczanesi", "kind": "pharmacy", "lat": 39.744978, "lon": 37.00555, "address": "Ece Mah. Halil Rıfat Paşa No:52A-52B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bahar Eczanesi", "kind": "pharmacy", "lat": 39.744851, "lon": 37.00527, "address": "Ece Mah. Halil Rıfat Paşa No:56A-56B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuğba Eczanesi", "kind": "pharmacy", "lat": 39.744203, "lon": 37.010556, "address": "Halil Rıfatpaşa Mah. Mum Baba No:4B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Koçak Eczanesi", "kind": "pharmacy", "lat": 39.746606, "lon": 37.011524, "address": "Örtülüpınar Mah. Şehit Mustafa Erdem No:4A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sema Eczanesi", "kind": "pharmacy", "lat": 39.750833, "lon": 37.012064, "address": "Mehmetpaşa Mah. Saraybosna No:8A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğu Eczanesi", "kind": "pharmacy", "lat": 39.742206, "lon": 37.028271, "address": "Kızılırmak Mah. Şehit Fethi Akyüz No:6D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ömür Eczanesi", "kind": "pharmacy", "lat": 39.749263, "lon": 37.01995, "address": "Paşabey Mah. Atatürk No:28N", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuğra Eczanesi", "kind": "pharmacy", "lat": 39.737583, "lon": 37.035725, "address": "Kardeşler Mah. Birlik No:10B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sevinç Eczanesi", "kind": "pharmacy", "lat": 39.751765, "lon": 37.002691, "address": "Yeni Mah. Hayri Sığırcı No:71B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şahin Eczanesi", "kind": "pharmacy", "lat": 39.74915, "lon": 37.019016, "address": "Eskikale Mah. Mahkeme Çarşısı No:14C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Duygu Eczanesi", "kind": "pharmacy", "lat": 39.731841, "lon": 36.972731, "address": "Diriliş Mah. Derya No:8A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Tülay", "kind": "pharmacy", "lat": 39.761103, "lon": 37.025499, "address": "Alibaba Mah. Mehmet Akif Ersoy No:54A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bulvar Eczanesi", "kind": "pharmacy", "lat": 39.750536, "lon": 37.015982, "address": "Sularbaşı Mah. Atatürk No:3/2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Arslan Eczanesi", "kind": "pharmacy", "lat": 39.730578, "lon": 36.975515, "address": "Mimar Sinan Mah. Mimar Sinan No:11A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çağan Eczanesi", "kind": "pharmacy", "lat": 39.745054, "lon": 37.010462, "address": "Örtülüpınar Mah. İnönü No:42A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydın Eczanesi", "kind": "pharmacy", "lat": 39.752628, "lon": 37.024182, "address": "Yiğitler Mah. Kazancılar No:2A-2B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Buket Eczanesi", "kind": "pharmacy", "lat": 39.744647, "lon": 37.024443, "address": "Pulur Mah. Ahi Emir No:19O", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kurugöl Eczanesi", "kind": "pharmacy", "lat": 39.735379, "lon": 36.983467, "address": "Emek Mah. Buhara No:34B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dörtyol Eczanesi", "kind": "pharmacy", "lat": 39.740653, "lon": 36.981687, "address": "Emek Mah. Plevne No:37B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Süha Eczanesi", "kind": "pharmacy", "lat": 39.740611, "lon": 36.981829, "address": "Emek Mah. Plevne No:37A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kaya Eczanesi", "kind": "pharmacy", "lat": 39.735577, "lon": 37.03471, "address": "Kardeşler Mah. Bağdat No:21B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sıhhat Eczanesi", "kind": "pharmacy", "lat": 39.745634, "lon": 37.036916, "address": "Mehmet Akif Ersoy Mah. 49-26 No:1A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karadayı Eczanesi", "kind": "pharmacy", "lat": 39.753399, "lon": 37.013203, "address": "Mevlana Mah. Rahmi Günay No:18A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selçuk Eczanesi", "kind": "pharmacy", "lat": 39.744679, "lon": 37.010151, "address": "Halil Rıfatpaşa Mah. İnönü No:46B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Murat", "kind": "pharmacy", "lat": 39.760746, "lon": 37.013988, "address": "Mevlana Mah. Hikmet Boran No:9B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Papatya Eczanesi", "kind": "pharmacy", "lat": 39.735423, "lon": 36.983635, "address": "Emek Mah. Buhara No:32A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gümüş Eczanesi", "kind": "pharmacy", "lat": 39.735449, "lon": 36.984021, "address": "Emek Mah. Buhara No:28A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Nur Eczanesi", "kind": "pharmacy", "lat": 39.735431, "lon": 36.983972, "address": "Emek Mah. Buhara No:28B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ceren Eczanesi", "kind": "pharmacy", "lat": 39.749666, "lon": 37.0173, "address": "Eskikale Mah. 13-2 No:6A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gökhan Eczanesi", "kind": "pharmacy", "lat": 39.734807, "lon": 36.983313, "address": "Selçuklu Mah. Buhara No:53A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İrfan Eczanesi", "kind": "pharmacy", "lat": 39.74232, "lon": 37.039057, "address": "Yeşilyurt Mah. Şifa No:9D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eczane Dolunay", "kind": "pharmacy", "lat": 39.753562, "lon": 36.999823, "address": "Yeni Mah. Hayri Sığırcı No:115B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Işık Eczanesi", "kind": "pharmacy", "lat": 39.732772, "lon": 36.971435, "address": "Diriliş Mah. Derya No:18B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Serdar Eczanesi", "kind": "pharmacy", "lat": 39.75308, "lon": 37.003473, "address": "Aydoğan Mah. Aydoğan No:51A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beste Eczanesi", "kind": "pharmacy", "lat": 39.752076, "lon": 37.012251, "address": "Mehmetpaşa Mah. Hersek No:17B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hikmet Eczane", "kind": "pharmacy", "lat": 39.754335, "lon": 37.012597, "address": "Mevlana Mah. Rahmi Günay No:28B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Anadolu Eczanesi", "kind": "pharmacy", "lat": 39.744572, "lon": 37.010069, "address": "Halil Rıfatpaşa Mah. İnönü No:48A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İstasyon Eczanesi", "kind": "pharmacy", "lat": 39.74415, "lon": 37.01067, "address": "Halil Rıfatpaşa Mah. Mum Baba No:4D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Altınay Eczanesi", "kind": "pharmacy", "lat": 39.746405, "lon": 37.014786, "address": "Cami-i Kebir Mah. Osman Paşa No:41B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şifa Eczanesi", "kind": "pharmacy", "lat": 39.759229, "lon": 36.986721, "address": "Fatih Mah. Ulubatlı No:7A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eğriköprü Eczanesi", "kind": "pharmacy", "lat": 39.731396, "lon": 37.037608, "address": "Kardeşler Mah. Bağdat No:43A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Devlet Hastanesi", "kind": "health", "lat": 39.744624, "lon": 37.011559, "address": "Örtülüpınar Mah. İnönü No:41", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeni Numune Hastanesi", "kind": "health", "lat": 39.741182, "lon": 37.040127, "address": "Yeşilyurt Mah. Şifa No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Hastanesi", "kind": "health", "lat": 39.71004, "lon": 37.029762, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:43", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Medicana Hastanesi", "kind": "health", "lat": 39.741796, "lon": 37.028618, "address": "Kızılırmak Mah. Şehit Fethi Akyüz No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Ağız ve Diş Sağlığı Hastanesi", "kind": "health", "lat": 39.735481, "lon": 37.032393, "address": "Kardeşler Mah. 51-6 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Köşk Otel", "kind": "hotel", "lat": 39.750331, "lon": 37.017523, "address": "Sularbaşı Mah. Atatürk No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Eretna Otel", "kind": "hotel", "lat": 39.748262, "lon": 37.021974, "address": "Paşabey Mah. Atatürk No:42", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ertör Suit", "kind": "hotel", "lat": 39.75775, "lon": 37.013649, "address": "Çayyurt Mah. 17-7 No:15", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Buruciye Otel", "kind": "hotel", "lat": 39.748519, "lon": 37.016725, "address": "Eskikale Mah. Hoca İmam No:18-20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyaz İnci Otel", "kind": "hotel", "lat": 39.748258, "lon": 37.016797, "address": "Eskikale Mah. 13-8 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Azze Palace", "kind": "hotel", "lat": 39.746273, "lon": 37.019922, "address": "Pulur Mah. Arapşeyh No:18", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Otel Nevv", "kind": "hotel", "lat": 39.745997, "lon": 37.02484, "address": "Pulur Mah. Atatürk No:72", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Konak Otel", "kind": "hotel", "lat": 39.749055, "lon": 37.021035, "address": "Demircilerardı Mah. Muammer Bey No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özkaya Butik Otel", "kind": "hotel", "lat": 39.743492, "lon": 37.024077, "address": "Pulur Mah. 29-15 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sıla Pansiyon", "kind": "hotel", "lat": 39.74954, "lon": 37.016957, "address": "Eskikale Mah. 13-3 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyaz İnci Otel", "kind": "hotel", "lat": 39.748168, "lon": 37.016792, "address": "Eskikale Mah. 13-9 No:6A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Leon Otel", "kind": "hotel", "lat": 39.742617, "lon": 37.026625, "address": "Kızılırmak Mah. 30-16 No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Büyük Otel", "kind": "hotel", "lat": 39.746156, "lon": 37.011318, "address": "Örtülüpınar Mah. İnönü No:30", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Keykavus Otel", "kind": "hotel", "lat": 39.737578, "lon": 37.033325, "address": "Kardeşler Mah. 51-35 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ramada Otel", "kind": "hotel", "lat": 39.750636, "lon": 37.048769, "address": "Yeşilyurt Mah. Sultanşehir No:86/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Grand Paşabey Otel", "kind": "hotel", "lat": 39.742042, "lon": 37.02766, "address": "Kızılırmak Mah. 30-14 No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fatih Otel", "kind": "hotel", "lat": 39.747428, "lon": 37.022787, "address": "Pulur Mah. Arapşeyh No:32", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çakır Otel", "kind": "hotel", "lat": 39.747312, "lon": 37.022543, "address": "Pulur Mah. Arapşeyh No:30", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Meka Otel", "kind": "hotel", "lat": 39.729597, "lon": 37.006408, "address": "Gültepe Mah. Sultanşehir No:15A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mihmandar Uygulama Oteli", "kind": "hotel", "lat": 39.698998, "lon": 37.009233, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:101/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mola Motel", "kind": "hotel", "lat": 39.670668, "lon": 37.007075, "address": "Esenyurt Mah. Kayseri No:42/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sultan Otel", "kind": "hotel", "lat": 39.751242, "lon": 37.017478, "address": "Sularbaşı Mah. Belediye No:18", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyaz İnci Otel", "kind": "hotel", "lat": 39.74812, "lon": 37.016666, "address": "Eskikale Mah. 13-9 No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Altay Otel", "kind": "hotel", "lat": 39.747279, "lon": 37.022472, "address": "Pulur Mah. Arapşeyh No:28", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Revag Otel", "kind": "hotel", "lat": 39.746935, "lon": 37.023779, "address": "Pulur Mah. Atatürk No:62", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özkaya Otel", "kind": "hotel", "lat": 39.743611, "lon": 37.023436, "address": "Pulur Mah. 29-9 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sultanşehir Uygulama Oteli", "kind": "hotel", "lat": 39.733639, "lon": 36.991146, "address": "Kümbet Mah. Muhsin Yazıcıoğlu No:35/4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ak Otel", "kind": "hotel", "lat": 39.749805, "lon": 37.020807, "address": "Demircilerardı Mah. Şemsi Sivasi No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "The Green Park", "kind": "hotel", "lat": 39.735734, "lon": 36.996396, "address": "Kadı Burhanettin Mah. Toptancılar No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "My Home", "kind": "hotel", "lat": 39.747494, "lon": 37.009018, "address": "Ece Mah. 38-1 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Behrampaşa Hanı", "kind": "hotel", "lat": 39.747132, "lon": 37.021493, "address": "Paşabey Mah. Arapşeyh No:29", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yamaç Evler", "kind": "hotel", "lat": 39.795001, "lon": 36.997084, "address": "Akdeğirmen Mah. Çağlayan Yolu No:2/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Malia Otel", "kind": "hotel", "lat": 39.737235, "lon": 37.0331, "address": "Kardeşler Mah. Bağdat No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "4 Eylül Oteli", "kind": "hotel", "lat": 39.750194, "lon": 37.01817, "address": "Çarşıbaşı Mah. Atatürk No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kangal Ağası Konağı", "kind": "sight", "lat": 39.751226, "lon": 37.01989, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Terzioğlu Konağı", "kind": "sight", "lat": 39.746522, "lon": 37.016455, "address": "Gökmedrese Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yuvacı Konağı", "kind": "sight", "lat": 39.756087, "lon": 37.020138, "address": "Akdeğirmen Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Akaylar Konağı", "kind": "sight", "lat": 39.743811, "lon": 37.017523, "address": "Gökmedrese Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Susamışlar Konağı", "kind": "sight", "lat": 39.757734, "lon": 37.024581, "address": "İnönü Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muammer Bey Konağı", "kind": "sight", "lat": 39.753139, "lon": 37.01649, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kolağası Konağı", "kind": "sight", "lat": 39.748045, "lon": 37.016759, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdi Ağa Konağı", "kind": "sight", "lat": 39.743456, "lon": 37.01215, "address": "Kaleardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Söylemezler Konağı", "kind": "sight", "lat": 39.754526, "lon": 37.021706, "address": "Bahtiyarbostan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeşil Konak", "kind": "sight", "lat": 39.754719, "lon": 37.021798, "address": "Bahtiyarbostan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Osman Ağa Konağı", "kind": "sight", "lat": 39.743608, "lon": 37.012597, "address": "Kaleardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Asya Veteriner Kliniği", "kind": "health", "lat": 39.746817, "lon": 37.022452, "address": "Pulur Mah. Ahi Emir No:3C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğa Veteriner Kliniği", "kind": "health", "lat": 39.745542, "lon": 37.022857, "address": "Pulur Mah. Öğretmenler No:22A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Okyanus Veteriner", "kind": "health", "lat": 39.750306, "lon": 37.021696, "address": "Küçükminare Mah. Hikmet Işık No:51D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Anatolia Veteriner", "kind": "health", "lat": 39.749199, "lon": 37.022342, "address": "Demircilerardı Mah. Buğday Pazarı No:21", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Nova Veteriner Kliniği", "kind": "health", "lat": 39.7424, "lon": 37.037269, "address": "Yeşilyurt Mah. Şifa No:1D", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yaşam Veteriner", "kind": "health", "lat": 39.745953, "lon": 37.023187, "address": "Pulur Mah. Ahi Emir No:11C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sıla Veteriner Kliniği", "kind": "health", "lat": 39.749782, "lon": 37.02072, "address": "Demircilerardı Mah. Şemsi Sivasi No:4A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dulkadiroğlu Veteriner Kliniği", "kind": "health", "lat": 39.748301, "lon": 37.024007, "address": "Demircilerardı Mah. Kayırcık No:13A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yolcu Veteriner Kliniği", "kind": "health", "lat": 39.75107, "lon": 37.020707, "address": "Küçükminare Mah. Hikmet Işık No:39B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Baytars Pet House", "kind": "health", "lat": 39.750197, "lon": 37.011088, "address": "Mehmetpaşa Mah. 14-4 No:2A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Doğruyol Veteriner Kliniği", "kind": "health", "lat": 39.74783, "lon": 37.023691, "address": "Demircilerardı Mah. Kayırcık No:2C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Bölge Veteriner Kliniği", "kind": "health", "lat": 39.745064, "lon": 37.024042, "address": "Pulur Mah. Ahi Emir No:19C", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Bölge Veteriner Kliniği", "kind": "health", "lat": 39.745089, "lon": 37.024028, "address": "Pulur Mah. Ahi Emir No:19B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mcy Veteriner", "kind": "health", "lat": 39.70772, "lon": 37.041441, "address": "Yenişehir Mah. Kardeşler No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kılavuz Veterinerlik", "kind": "health", "lat": 39.750747, "lon": 37.022453, "address": "Küçükminare Mah. Dikilitaş No:15A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dora Veteriner", "kind": "health", "lat": 39.738058, "lon": 37.034957, "address": "Kardeşler Mah. 51-35 No:12A-12B", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Yüzme Havuzu", "kind": "sport", "lat": 39.699787, "lon": 37.020755, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:97/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "365 Yüzme Havuzu Hamamı", "kind": "sport", "lat": 39.721577, "lon": 37.013563, "address": "Yenişehir Mah. Kayseri No:43", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Ali Bey Havuzu", "kind": "sport", "lat": 39.754034, "lon": 37.019906, "address": "Akdeğirmen Mah. Kepenek No:27/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gençlik ve Spor İl Müdürlüğü Yüzme Havuzu", "kind": "sport", "lat": 39.724133, "lon": 36.983752, "address": "Gültepe Mah. Mecnun Otyakmaz No:3/3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Şeyh Şamil Yüzme Havuzu", "kind": "sport", "lat": 39.768667, "lon": 37.062235, "address": "Şeyh Şamil Mah. M.Feyzullah Moral No:1/3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Anaokulu", "kind": "school", "lat": 39.777351, "lon": 37.027616, "address": "Alibaba Mah. 42-84 No:1/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İhsan Kanturman Anaokulu", "kind": "school", "lat": 39.752802, "lon": 37.007262, "address": "Yüceyurt Mah. Karabag No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bahçeşehir Koleji Anaokulu", "kind": "school", "lat": 39.697166, "lon": 36.998717, "address": "Esenyurt Mah. Villa 1 No:14", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Nene Hatun Anaokulu", "kind": "school", "lat": 39.734323, "lon": 36.978679, "address": "Emek Mah. 64-26 No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel İlkadım Anaokulu", "kind": "school", "lat": 39.762271, "lon": 37.051823, "address": "Şeyh Şamil Mah. Kartopu No:1/6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Melek Reşit Hanım Anaokulu", "kind": "school", "lat": 39.741735, "lon": 37.023864, "address": "Kızılırmak Mah. Reşit Akif Paşa No:2/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selçuk Anaokulu", "kind": "school", "lat": 39.737107, "lon": 36.982893, "address": "Emek Mah. Yumurta Tepe No:13/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyhşamil Anaokulu", "kind": "school", "lat": 39.756972, "lon": 37.050412, "address": "Şeyhşamil Mah. 47-78 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zübeyde Hanım Anaokulu", "kind": "school", "lat": 39.76055, "lon": 37.019162, "address": "Akdeğirmen Mah. 18-21 No:25", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Beyza Çocuk Anaokulu", "kind": "school", "lat": 39.742651, "lon": 37.017464, "address": "Üçlerbey Mah. Gökmedrese No:17A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Günay Soluk Anaokulu", "kind": "school", "lat": 39.701466, "lon": 37.016909, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:145", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TED Sivas Koleji Anaokulu", "kind": "school", "lat": 39.773429, "lon": 37.034541, "address": "Orhangazi Mah. Aşık Veysel No:100", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuzlugöl Anaokulu", "kind": "school", "lat": 39.740979, "lon": 36.982529, "address": "Emek Mah. Otopark No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mimar Sinan Anaokulu", "kind": "school", "lat": 39.730531, "lon": 36.971484, "address": "Diriliş Mah. 68-14 No:8/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Öğretmen Sadettin Şahin Anaokulu", "kind": "school", "lat": 39.743377, "lon": 37.004734, "address": "Kadı Burhanettin Mah. Türbe No:7/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Şerafettin Korkmaz Anaokulu", "kind": "school", "lat": 39.755606, "lon": 37.033211, "address": "Kılavuz Mah. 46-2 No:1/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Nuri Yazanel Anaokulu", "kind": "school", "lat": 39.760719, "lon": 37.044632, "address": "Kılavuz Mah. Başar No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Melike Turan Melek Anaokulu", "kind": "school", "lat": 39.756026, "lon": 37.052334, "address": "Şeyhşamil Mah. Hamza Yerlikaya No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İsmail Işık Anaokulu", "kind": "school", "lat": 39.701128, "lon": 37.01416, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:95/12", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Halide Edip Adıvar Anaokulu", "kind": "school", "lat": 39.743133, "lon": 37.004883, "address": "Kadı Burhanettin Mah. Türbe No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tekin Çelikbilek Özel Eğitim Anaokulu", "kind": "school", "lat": 39.745971, "lon": 37.022623, "address": "Pulur Mah. Öğretmenler No:5/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kılavuz Kılıçarslan Anaokulu", "kind": "school", "lat": 39.767155, "lon": 37.053116, "address": "Kılavuz Mah. 46-46 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bahattin-Makbule Özberk Anaokulu", "kind": "school", "lat": 39.761401, "lon": 36.987842, "address": "Fatih Mah. Ulubatlı No:19", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Reşat Şemsettin Sirer İlkokulu", "kind": "school", "lat": 39.747688, "lon": 37.011944, "address": "Örtülüpınar Mah. Reşat Şemsettin No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yavuz Selim İlkokulu", "kind": "school", "lat": 39.735524, "lon": 37.020683, "address": "Yenişehir Mah. Terminal Caddesi No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Namık Kemal İlkokulu", "kind": "school", "lat": 39.75215, "lon": 37.021459, "address": "Küçükminare Mah. Paşa Bostan No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Atatürk İlkokulu", "kind": "school", "lat": 39.760735, "lon": 37.009738, "address": "Mevlana Mah. Derman No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali Muammer Bey İlkokulu", "kind": "school", "lat": 39.75812, "lon": 37.027366, "address": "İnönü Mah. 20-19 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gazi Osman Paşa İlkokulu", "kind": "school", "lat": 39.745959, "lon": 37.012841, "address": "Örtülüpınar Mah. Tekel No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Halil Rıfat Paşa İlkokulu", "kind": "school", "lat": 39.744633, "lon": 37.00448, "address": "Ece Mah. Halil Rıfat Paşa No:60", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fevzipaşa İlkokulu", "kind": "school", "lat": 39.754527, "lon": 37.019184, "address": "Akdeğirmen Mah. Vali Varinli No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali M. Lütfullah Bilgin İlkokulu", "kind": "school", "lat": 39.742155, "lon": 37.005623, "address": "Kadı Burhanettin Mah. Lojmanlar No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karşıyaka Nuri Dönmezcan İlkokulu", "kind": "school", "lat": 39.707428, "lon": 36.969789, "address": "Karşıyaka Mah. 70-17 No:23", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hayırsever Lütfi Abay İlkokulu", "kind": "school", "lat": 39.760137, "lon": 37.04489, "address": "Kılavuz Mah. Başar No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Üsteğmen Nizamettin Songur İlkokulu", "kind": "school", "lat": 39.764144, "lon": 37.027024, "address": "Alibaba Mah. 42-18 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Talha Emre Zileligil İlkokulu", "kind": "school", "lat": 39.764304, "lon": 37.061753, "address": "Şeyhşamil Mah. 47-87 No:2/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TED Sivas Özel İlkokulu", "kind": "school", "lat": 39.773429, "lon": 37.034541, "address": "Orhangazi Mah. Aşık Veysel No:100", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali Aydın Güçlü İlkokulu", "kind": "school", "lat": 39.732935, "lon": 36.976365, "address": "Diriliş Mah. 68-4 No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muhsin Yazıcıoğlu İlkokulu", "kind": "school", "lat": 39.738132, "lon": 36.993086, "address": "Kümbet Mah. 65-8 No:15", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali Reşit Paşa İlkokulu", "kind": "school", "lat": 39.758535, "lon": 37.016731, "address": "Akdeğirmen Mah. Vali Varinli No:38", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fatih İlkokulu", "kind": "school", "lat": 39.760785, "lon": 36.993105, "address": "Fatih Mah. 60-28 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vakıfbank İlkokulu", "kind": "school", "lat": 39.772404, "lon": 37.029921, "address": "Alibaba Mah. 42-56 No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Şehit Bahattin Erturhan İlkokulu", "kind": "school", "lat": 39.727539, "lon": 37.053519, "address": "Eğriköprü Mah. 75-24 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Mahir-Sevim Özduman İlkokulu", "kind": "school", "lat": 39.701863, "lon": 37.017512, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:95/7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Necdet Şükriye Selen İlkokulu", "kind": "school", "lat": 39.729392, "lon": 36.999155, "address": "Gültepe Mah. Gültepe No:25", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Erkan Sakal İlkokulu", "kind": "school", "lat": 39.761708, "lon": 36.987063, "address": "Fatih Mah. Zerafet No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Şehit Üsteğmen Şükrü Pürlü İlkokulu", "kind": "school", "lat": 39.751098, "lon": 36.983299, "address": "Meraküm Mah. 76-1 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hale Harun Kütükde İlkokulu", "kind": "school", "lat": 39.750335, "lon": 37.005399, "address": "Aydoğan Mah. Hayri Sığırcı No:26", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Hakan Yurtoğlu İlkokulu", "kind": "school", "lat": 39.753115, "lon": 37.045015, "address": "Huzur Mah. 48-26 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Batı İlkokulu", "kind": "school", "lat": 39.752132, "lon": 37.053041, "address": "Yeşilyurt Mah. Sultanşehir No:100", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gazi Mustafa Kemal İlkokulu", "kind": "school", "lat": 39.744846, "lon": 37.043363, "address": "Yeşilyurt Mah. 50-11 No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Akademi Yeni Çizgi İlkokulu", "kind": "school", "lat": 39.724799, "lon": 37.018249, "address": "Yenişehir Mah. 52-71 No:21", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet İlkokulu", "kind": "school", "lat": 39.746919, "lon": 37.019107, "address": "Paşabey Mah. Katip No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Mba Okulları", "kind": "school", "lat": 39.754347, "lon": 37.059009, "address": "Yeşilyurt Mah. Sultanşehir No:118", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmetçik İlkokulu", "kind": "school", "lat": 39.733809, "lon": 36.984143, "address": "Selçuklu Mah. 66-9 No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Reşat Akif Paşa İlkokulu", "kind": "school", "lat": 39.741573, "lon": 37.023377, "address": "Kızılırmak Mah. Reşat Akif Paşa No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Ebubekir Ekinci İlkokulu", "kind": "school", "lat": 39.758393, "lon": 36.998059, "address": "Yenidoğan Mah. Yavuz Sultan Selim No:91", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cebecioğlu İlkokulu", "kind": "school", "lat": 39.73864, "lon": 36.987029, "address": "Emek Mah. 64-7 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Rauf Orbay İlkokulu", "kind": "school", "lat": 39.749909, "lon": 37.023371, "address": "Küçükminare Mah. Saitpaşa No:17", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Akif İlkokulu", "kind": "school", "lat": 39.754354, "lon": 36.995085, "address": "Yunusemre Mah. 59-9 No:21", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Lütfi Abay İlkokulu", "kind": "school", "lat": 39.760398, "lon": 37.044176, "address": "Kılavuz Mah. 46-24 No:10", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Danişment İlkokulu", "kind": "school", "lat": 39.748889, "lon": 37.000086, "address": "Yeni Mah. Danişmentgazi No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Malazgirt İlkokulu", "kind": "school", "lat": 39.777086, "lon": 37.027212, "address": "Alibaba Mah. 42-84 No:1/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dumlupınar İlkokulu", "kind": "school", "lat": 39.725634, "lon": 36.956239, "address": "Mimar Sinan Mah. İller No:12/20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Ahmet Yesevi İlkokulu", "kind": "school", "lat": 39.778425, "lon": 37.067584, "address": "Ahmet Turangazi Mah. 74-29 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdulvahabigazi İlkokulu", "kind": "school", "lat": 39.755822, "lon": 37.032712, "address": "Kılavuz Mah. 2.Sokak No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi İlkokulu", "kind": "school", "lat": 39.700396, "lon": 37.014013, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:97", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aşık Veysel İlkokulu", "kind": "school", "lat": 39.731724, "lon": 36.950487, "address": "Danişmentgazi Mah. Altın Başak No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel İdare İlkokulu", "kind": "school", "lat": 39.755622, "lon": 37.05198, "address": "Şeyhşamil Mah. Hamza Yerlikaya No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyh Şamil İlkokulu", "kind": "school", "lat": 39.762407, "lon": 37.056286, "address": "Şeyhşamil Mah. Dursun Gencer No:13/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Hamit Kandur İlkokulu", "kind": "school", "lat": 39.743197, "lon": 36.979774, "address": "Tuzlugöl Mah. Tabip No:60", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kanuni İlkokulu", "kind": "school", "lat": 39.746041, "lon": 36.99189, "address": "İstiklal Mah. 62-12 No:21", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Öğretmenler İlkokulu", "kind": "school", "lat": 39.764334, "lon": 37.02053, "address": "Seyrantepe Mah. Üctepe No:20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali Bekir Aksoy İlkokulu", "kind": "school", "lat": 39.75511, "lon": 37.005581, "address": "Yüceyurt Mah. Meraküm No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kongre İlkokulu", "kind": "school", "lat": 39.741425, "lon": 36.994149, "address": "Dörteylül Mah. Şirinevler Cad No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cahit Zarifoğlu İlkokulu", "kind": "school", "lat": 39.759968, "lon": 36.985927, "address": "Fatih Mah. Al Sancak No:20/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mimar Sinan İlkokulu", "kind": "school", "lat": 39.730526, "lon": 36.971094, "address": "Diriliş Mah. 68-14 No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Süleyman Sami Kepenek İlkokulu", "kind": "school", "lat": 39.741712, "lon": 37.000008, "address": "Dörteylül Mah. 55-4 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İnönü İlkokulu", "kind": "school", "lat": 39.747699, "lon": 37.034771, "address": "Mehmet Akif Ersoy Mah. 49-59 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kızılırmak İlkokulu", "kind": "school", "lat": 39.752696, "lon": 37.013842, "address": "Mevlana Mah. Rahmi Günay No:10", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Adem Koç İlkokulu", "kind": "school", "lat": 39.700544, "lon": 36.984153, "address": "Esenyurt Mah. Esenyurt No:105", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kazım Karabekir Paşa İlkokulu", "kind": "school", "lat": 39.753351, "lon": 37.030391, "address": "Gülyurt Mah. 45-11.Sokak No:7/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muzaffer Sarısözen Ortaokulu", "kind": "school", "lat": 39.737009, "lon": 36.983442, "address": "Emek Mah. Yumurtatepe No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kazım Karabekir Paşa İmam Hatip Ortaokulu", "kind": "school", "lat": 39.753153, "lon": 37.030534, "address": "Gülyurt Mah. 45-11 No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel İdare Ortaokulu", "kind": "school", "lat": 39.75941, "lon": 37.054955, "address": "Şeyhşamil Mah. 47-63 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Süleyman Demirel Ortaokulu", "kind": "school", "lat": 39.755632, "lon": 36.995712, "address": "Yunusemre Mah. Hayri Sığırcı No:133", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Osman Yurt Ortaokulu", "kind": "school", "lat": 39.731035, "lon": 36.966643, "address": "Diriliş Mah. 68-28 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Uluslararsı Şehit Münir Murat Ertekin Ortaokulu", "kind": "school", "lat": 39.758382, "lon": 37.050397, "address": "Şeyhşamil Mah. 47-45 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yavuz Selim Ortaokulu", "kind": "school", "lat": 39.735524, "lon": 37.020683, "address": "Yenişehir Mah. Terminal No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Adnan Saka Ortaokulu", "kind": "school", "lat": 39.755868, "lon": 37.024131, "address": "İnönü Mah. 20-1 No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yunus Emre Ortaokulu", "kind": "school", "lat": 39.748108, "lon": 37.039186, "address": "Mehmet Akif Ersoy Mah. 49-68 No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Onbaşı Ramazan Nayır İmam Hatip Ortaokulu", "kind": "school", "lat": 39.773478, "lon": 37.026303, "address": "Alibaba Mah. Türkmen No:22/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gazipaşa Ortaokulu", "kind": "school", "lat": 39.737126, "lon": 36.992755, "address": "Kümbet Mah. 65-3 No:34/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ziya Gökalp Ortaokulu", "kind": "school", "lat": 39.755636, "lon": 37.018767, "address": "Akdeğirmen Mah. Vali Varinli No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mustafa Taki İmam Hatip Ortaokulu", "kind": "school", "lat": 39.745519, "lon": 37.019836, "address": "Yahyabey Mah. Yahyabey No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alparslan Ortaokulu", "kind": "school", "lat": 39.758323, "lon": 37.024843, "address": "İnönü Mah. Sakin No:2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Akif İnan Ortaokulu", "kind": "school", "lat": 39.759788, "lon": 36.986772, "address": "Fatih Mah. Alsancak No:20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İhramcızade İmam Hatip Ortaokulu", "kind": "school", "lat": 39.768521, "lon": 37.053306, "address": "Kılavuz Mah. Şehit Emin Alaca No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Bahçeşehir Koleji Ortaokulu", "kind": "school", "lat": 39.697166, "lon": 36.998717, "address": "Esenyurt Mah. Villa 1 No:14", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Votorantim Sivas Çimento Ortaokulu", "kind": "school", "lat": 39.729782, "lon": 37.000292, "address": "Gültepe Mah. Gültepe No:20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Seyrantepe Borsa İstanbul Ortaokulu", "kind": "school", "lat": 39.766525, "lon": 37.019388, "address": "Seyrantepe Mah. Yeditepe No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hamza Yerlikaya Ortaokulu", "kind": "school", "lat": 39.744994, "lon": 36.983095, "address": "Tuzlugöl Mah. 63-47 No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Üsteğmen Nizamettin Songur Ortaokulu", "kind": "school", "lat": 39.764144, "lon": 37.027024, "address": "Alibaba Mah. 42-18 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vali Zübeyir Kemelek Ortaokulu", "kind": "school", "lat": 39.764028, "lon": 37.009802, "address": "Mevlana Mah. 16-28 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Talha Emre Zileligil Ortaokulu", "kind": "school", "lat": 39.764304, "lon": 37.061753, "address": "Şeyhşamil Mah. 47-87 No:2/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Başöğretmen Atatürk Ortaokulu", "kind": "school", "lat": 39.749333, "lon": 37.025953, "address": "Demircilerardı Mah. Sait Paşa No:30", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TED Sivas Özel Ortaokulu", "kind": "school", "lat": 39.773429, "lon": 37.034541, "address": "Orhangazi Mah. Aşık Veysel No:100", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Celal Bayar Ortaokulu", "kind": "school", "lat": 39.730041, "lon": 36.975819, "address": "Mimar Sinan Mah. Mimar Sinan No:7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Faruk Aydoğdu Ortaokulu", "kind": "school", "lat": 39.734352, "lon": 37.033178, "address": "Kardeşler Mah. Purutçu No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Şehit Uzman Çavuş Bahaddin Erturhan Ortaokulu", "kind": "school", "lat": 39.727539, "lon": 37.053519, "address": "Eğriköprü Mah. 75-24 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Vakfı Özel Mahir-Sevim Özduman Ortaokulu", "kind": "school", "lat": 39.701863, "lon": 37.017512, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:95/7", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Asım Şahin İmam Hatip Ortaokulu", "kind": "school", "lat": 39.742081, "lon": 37.014115, "address": "Kaleardı Mah. Turgut Özal No:15", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Şehit Üsteğmen Şükrü Pürlü Ortaokulu", "kind": "school", "lat": 39.751098, "lon": 36.983299, "address": "Meraküm Mah. 76-1 No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Batı Ortaokulu", "kind": "school", "lat": 39.752132, "lon": 37.053041, "address": "Yeşilyurt Mah. Sultanşehir No:100", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gazi Mustafa Kemal Ortaokulu", "kind": "school", "lat": 39.744846, "lon": 37.043363, "address": "Yeşilyurt Mah. 50-11 No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Akademi Yeni Çizgi Ortaokulu", "kind": "school", "lat": 39.724799, "lon": 37.018249, "address": "Yenişehir Mah. 52-71 No:21", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "27 Haziran Ortaokulu", "kind": "school", "lat": 39.707565, "lon": 36.961381, "address": "Karşıyaka Mah. 70-74 No:15", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Mba Ortaokulu", "kind": "school", "lat": 39.754347, "lon": 37.059009, "address": "Yeşilyurt Mah. Sultanşehir No:118", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Elçibey İmam Hatip Ortaokulu", "kind": "school", "lat": 39.755359, "lon": 36.996655, "address": "Yunusemre Mah. Hayri Sığırcı No:131", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ülkü İmam Hatip Ortaokulu", "kind": "school", "lat": 39.755448, "lon": 37.020605, "address": "Gökçebostan Mah. Höllüklük No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Lütfi Abay Ortaokulu", "kind": "school", "lat": 39.760398, "lon": 37.044176, "address": "Kılavuz Mah. 46-24 No:10", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Danişment Ortaokulu", "kind": "school", "lat": 39.748889, "lon": 37.000086, "address": "Yeni Mah. Danişmentgazi No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zeki Hayran İmam Hatip Ortaokulu", "kind": "school", "lat": 39.772222, "lon": 37.069551, "address": "Şeyh Şamil Mah. Bayrak No:5/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Cüneyt Erkan Ortaokulu", "kind": "school", "lat": 39.734317, "lon": 36.978375, "address": "Emek Mah. 64-26 No:3/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Ahmet Yesevi Ortaokulu", "kind": "school", "lat": 39.778425, "lon": 37.067584, "address": "Ahmet Turangazi Mah. 74-29 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selçuk Ortaokulu", "kind": "school", "lat": 39.745561, "lon": 37.022048, "address": "Pulur Mah. Öğretmenler No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Ortaokulu", "kind": "school", "lat": 39.700396, "lon": 37.014013, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:97", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "A. Samed Bal İmam Hatip Ortaokulu", "kind": "school", "lat": 39.73218, "lon": 36.979582, "address": "Selçuklu Mah. 66-23 No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aşık Veysel Ortaokulu", "kind": "school", "lat": 39.731724, "lon": 36.950487, "address": "Danişmentgazi Mah. Altın Başak No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Behrampaşa Ortaokulu", "kind": "school", "lat": 39.751037, "lon": 37.010088, "address": "Mehmetpaşa Mah. Behram No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Başarı Yorum Ortaokulu", "kind": "school", "lat": 39.734699, "lon": 37.020683, "address": "Yenişehir Mah. Şeyh Erzurumi No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fatih Sultan Mehmet Ortaokulu", "kind": "school", "lat": 39.777603, "lon": 37.027082, "address": "Alibaba Mah. 42-84 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Huzur İmam Hatip Ortaokulu", "kind": "school", "lat": 39.761929, "lon": 37.055536, "address": "Şeyhşamil Mah. Dursun Gencer No:13", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Özel Sivas Kavram Ortaokulu", "kind": "school", "lat": 39.730642, "lon": 37.010542, "address": "Gültepe Mah. Sultanşehir No:17", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kadıburhaneddin İmam Hatip Ortaokulu", "kind": "school", "lat": 39.743401, "lon": 37.003977, "address": "Kadı Burhanettin Mah. Stadyum No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şemsi Sivasi İmam Hatip Ortaokulu", "kind": "school", "lat": 39.741373, "lon": 36.984839, "address": "Emek Mah. Hekim No:1/1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yahya Kemal Ortaokulu", "kind": "school", "lat": 39.741949, "lon": 36.997449, "address": "Dörteylül Mah. 55-10 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Recep Handan Ortaokulu", "kind": "school", "lat": 39.754793, "lon": 37.003487, "address": "Yenidoğan Mah. 40-2 No:5", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Adem Koç Ortaokulu", "kind": "school", "lat": 39.700544, "lon": 36.984153, "address": "Esenyurt Mah. Esenyurt No:105", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dörteylül Ortaokulu", "kind": "school", "lat": 39.743096, "lon": 37.004091, "address": "Kadı Burhanettin Mah. Stadyum No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Taha Akgül Spor Salonu", "kind": "sport", "lat": 39.711844, "lon": 37.034853, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:49/11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Taha Akgül Kapalı Spor Salonu", "kind": "sport", "lat": 39.724731, "lon": 36.98196, "address": "Gültepe Mah. Mecnun Otyakmaz No:3/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mecnun Otyakmaz Spor Salonu", "kind": "sport", "lat": 39.725215, "lon": 36.984067, "address": "Gültepe Mah. Mecnun Otyakmaz No:3/4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Spor Salonu", "kind": "sport", "lat": 39.704391, "lon": 37.02189, "address": "Yenişehir Mah. Cumhuriyet Üni. Yerleşkesi No:93", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "4 Eylül Spor Salonu", "kind": "sport", "lat": 39.74125, "lon": 37.001256, "address": "Kadı Burhanettin Mah. Necip Fazıl Kısakürek No:2/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Emniyet Taksi", "kind": "transit", "lat": 39.741143, "lon": 37.029829, "address": "Mehmet Akif Ersoy Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yüce Taksi", "kind": "transit", "lat": 39.754675, "lon": 37.009799, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Stad Taksi", "kind": "transit", "lat": 39.74165, "lon": 37.000571, "address": "Dörteylül Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Lise Taksi", "kind": "transit", "lat": 39.748884, "lon": 37.009943, "address": "Aydoğan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "CÜ Taksi", "kind": "transit", "lat": 39.711032, "lon": 37.028794, "address": "Yenişehir Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Adliye Taksi", "kind": "transit", "lat": 39.729737, "lon": 36.99327, "address": "Gültepe Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Meydan Taksi", "kind": "transit", "lat": 39.749921, "lon": 37.020784, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Otogar Taksi", "kind": "transit", "lat": 39.733794, "lon": 37.01703, "address": "Yenişehir Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sigorta Taksi", "kind": "transit", "lat": 39.744625, "lon": 37.010691, "address": "Örtülüpınar Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cevher Taksi", "kind": "transit", "lat": 39.746366, "lon": 37.008859, "address": "Halil Rıfatpaşa Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ulu Taksi", "kind": "transit", "lat": 39.745846, "lon": 37.017622, "address": "Gökmedrese Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Büyük Otel Taksi", "kind": "transit", "lat": 39.74648, "lon": 37.011496, "address": "Örtülüpınar Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Numune Hastanesi Taksi", "kind": "transit", "lat": 39.741773, "lon": 37.038942, "address": "Yeşilyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Numune Taksi", "kind": "transit", "lat": 39.753782, "lon": 37.013769, "address": "Mevlana Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esen Taksi", "kind": "transit", "lat": 39.752737, "lon": 37.018599, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeni Camii", "kind": "sight", "lat": 39.748365, "lon": 37.019024, "address": "Pasabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Örtmeli Cami", "kind": "sight", "lat": 39.74634, "lon": 37.018877, "address": "Gokmedrese Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abadan Cami", "kind": "sight", "lat": 39.754191, "lon": 37.009517, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İmaret Cami", "kind": "sight", "lat": 39.742037, "lon": 37.02284, "address": "Kızılırmak Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Serçeli Cami", "kind": "sight", "lat": 39.743817, "lon": 37.01807, "address": "Üçlerbey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Meydan Cami", "kind": "sight", "lat": 39.749503, "lon": 37.020376, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şems Camii", "kind": "sight", "lat": 39.751324, "lon": 37.024058, "address": "Küçükminare Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fertelli Zade Yiğitler Camii", "kind": "sight", "lat": 39.753626, "lon": 37.02672, "address": "Yiğitler Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdulvahabi Gazi Camii", "kind": "sight", "lat": 39.757407, "lon": 37.033259, "address": "Kılavuz Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esenyurt Camii", "kind": "sight", "lat": 39.699169, "lon": 36.984012, "address": "Esenyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aliağa Camii", "kind": "sight", "lat": 39.751203, "lon": 37.016603, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Mehmet Ağa Camii", "kind": "sight", "lat": 39.755597, "lon": 37.028773, "address": "Mısmılırmak Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sofuhimmet Camii", "kind": "sight", "lat": 39.754863, "lon": 37.026162, "address": "Yiğitler Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Uzun Hacıoğlu Camii", "kind": "sight", "lat": 39.747074, "lon": 37.010313, "address": "Örtülüpınar Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ulu Camii", "kind": "sight", "lat": 39.747321, "lon": 37.017679, "address": "Cami-i Kebir Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zincirli Minare Camii", "kind": "sight", "lat": 39.74963, "lon": 37.023894, "address": "Küçükminare Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hoca İmam Camii", "kind": "sight", "lat": 39.748834, "lon": 37.01808, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Camii", "kind": "sight", "lat": 39.757588, "lon": 37.024331, "address": "İnönü Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ece Camii", "kind": "sight", "lat": 39.747583, "lon": 37.007911, "address": "Ece Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kerim Çavuş Camii", "kind": "sight", "lat": 39.743746, "lon": 37.015028, "address": "Kaleardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kale Camii", "kind": "sight", "lat": 39.749034, "lon": 37.014446, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Mescitli Camii", "kind": "sight", "lat": 39.749346, "lon": 37.007781, "address": "Aydoğan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Atölye Camii", "kind": "sight", "lat": 39.742568, "lon": 37.009608, "address": "Kadı Burhanettin Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tarihi Meydan Hamamı", "kind": "sight", "lat": 39.749993, "lon": 37.020979, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kurşunlu Hamamı", "kind": "sight", "lat": 39.746783, "lon": 37.020907, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Ali Bey Hamamı", "kind": "sight", "lat": 39.75394, "lon": 37.019704, "address": "Akdeğirmen Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hamamcıoğlu Hamamı", "kind": "sight", "lat": 39.746359, "lon": 37.008991, "address": "Halil Rıfatpaşa Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Arap Şeyh Türbesi", "kind": "sight", "lat": 39.74652, "lon": 37.019648, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şemsi Sivasi Türbesi", "kind": "sight", "lat": 39.749545, "lon": 37.020337, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sarılık Türbesi", "kind": "sight", "lat": 39.744993, "lon": 37.022841, "address": "Pulur Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ağbaba Türbesi", "kind": "sight", "lat": 39.748554, "lon": 37.025334, "address": "Demircilerardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Süt Evliyası Türbesi", "kind": "sight", "lat": 39.747789, "lon": 37.026994, "address": "Demircilerardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kadı Burhanettin Türbesi", "kind": "sight", "lat": 39.742351, "lon": 37.005466, "address": "Kadı Burhanettin Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyh Çoban Türbesi", "kind": "sight", "lat": 39.742629, "lon": 37.014989, "address": "Kaleardı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Güdük Minare (Şeyh Hasan Türbesi)", "kind": "sight", "lat": 39.751375, "lon": 37.022559, "address": "Küçükminare Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ahi Emir Türbesi", "kind": "sight", "lat": 39.74647, "lon": 37.020546, "address": "Pulur Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Subaşı Hanı", "kind": "sight", "lat": 39.749105, "lon": 37.019228, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çorapçı Hanı", "kind": "sight", "lat": 39.748471, "lon": 37.019685, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Taşhan", "kind": "sight", "lat": 39.74965, "lon": 37.019155, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Behrampaşa Hanı", "kind": "sight", "lat": 39.747132, "lon": 37.021493, "address": "Paşabey Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yukarı Tekke Mezarlığı", "kind": "place", "lat": 39.763912, "lon": 37.038912, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çayboyu Mezarlığı", "kind": "place", "lat": 39.791981, "lon": 37.048183, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esenyurt Mezarlığı", "kind": "place", "lat": 39.701483, "lon": 36.98089, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Mezarlığı", "kind": "place", "lat": 39.753134, "lon": 37.004827, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Halfelik Mezarlığı", "kind": "place", "lat": 39.743265, "lon": 37.029117, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuğut Kardeşler Camii", "kind": "place", "lat": 39.738652, "lon": 37.016872, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ay Yıldız Camii", "kind": "place", "lat": 39.767394, "lon": 37.043184, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Vişneli Camii", "kind": "place", "lat": 39.752317, "lon": 37.02095, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Mahmut Ağa Camii", "kind": "place", "lat": 39.754741, "lon": 37.028053, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Yusuf Yörükoğlu Camii", "kind": "place", "lat": 39.745768, "lon": 37.04415, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Evciler Camii", "kind": "place", "lat": 39.739918, "lon": 36.979376, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Furkan Camii", "kind": "place", "lat": 39.755455, "lon": 37.054304, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çırakoğlu Camii", "kind": "place", "lat": 39.762059, "lon": 36.996261, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Gazioğlu Camii", "kind": "place", "lat": 39.710493, "lon": 36.957247, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dedebalı Camii", "kind": "place", "lat": 39.754953, "lon": 37.029891, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Mahmut Camii", "kind": "place", "lat": 39.747916, "lon": 37.000903, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ensar Camii", "kind": "place", "lat": 39.742594, "lon": 36.982479, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ferhatbostan Yeşil Camii", "kind": "place", "lat": 39.751394, "lon": 37.027159, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Ahmet Topgül Camii", "kind": "place", "lat": 39.720207, "lon": 36.985168, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ulu Camii", "kind": "place", "lat": 39.747321, "lon": 37.017679, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Keziban Hatun İstiklal Camii", "kind": "place", "lat": 39.760202, "lon": 37.045959, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Rasathane Camii", "kind": "place", "lat": 39.743498, "lon": 37.00274, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Anadolu Camii", "kind": "place", "lat": 39.731472, "lon": 36.948379, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyh Şamil Camii", "kind": "place", "lat": 39.727254, "lon": 36.96861, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Mehmet Ağa Cami", "kind": "place", "lat": 39.755597, "lon": 37.028773, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esenyurt Camii", "kind": "place", "lat": 39.699169, "lon": 36.984012, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Dedebalı Fahri Cami", "kind": "place", "lat": 39.752985, "lon": 37.027674, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İhramcızade Hanımın Cami", "kind": "place", "lat": 39.752029, "lon": 37.04801, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gazi Osman Paşa Camii", "kind": "place", "lat": 39.762465, "lon": 36.991089, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Mehmet Arslan Camii", "kind": "place", "lat": 39.742785, "lon": 37.034982, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şahaboğulları Camii", "kind": "place", "lat": 39.73193, "lon": 37.035224, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Akif Ersoy Camii", "kind": "place", "lat": 39.752613, "lon": 37.033766, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdulhamithan Camii", "kind": "place", "lat": 39.732904, "lon": 37.032942, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Ahmet Yesevi Cami", "kind": "place", "lat": 39.778899, "lon": 37.066985, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehitler Camii", "kind": "place", "lat": 39.747712, "lon": 37.027289, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yunusemre Camii", "kind": "place", "lat": 39.735362, "lon": 36.979773, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çayboyu Camii", "kind": "place", "lat": 39.793752, "lon": 37.053215, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeni Şeyh Çoban Camii", "kind": "place", "lat": 39.743156, "lon": 37.016114, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kumlutarla Camii", "kind": "place", "lat": 39.764212, "lon": 37.011608, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gülnaz-Fahri Ataman Camii", "kind": "place", "lat": 39.742451, "lon": 37.031035, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yenidoğan Fatih Camii", "kind": "place", "lat": 39.757321, "lon": 36.995653, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hakan Ateş Camii", "kind": "place", "lat": 39.702901, "lon": 36.954378, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yayla Camii", "kind": "place", "lat": 39.744687, "lon": 36.994647, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Süleymaniye Cami", "kind": "place", "lat": 39.729545, "lon": 36.976685, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ahmet Emmioğlu Camii", "kind": "place", "lat": 39.755519, "lon": 37.040365, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İmaret Cami", "kind": "place", "lat": 39.742037, "lon": 37.02284, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fertellizade Camii", "kind": "place", "lat": 39.753626, "lon": 37.02672, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ulubatlı Camii", "kind": "place", "lat": 39.757952, "lon": 36.985747, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ak Evler Camii", "kind": "place", "lat": 39.699698, "lon": 36.997933, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kümbet Camii", "kind": "place", "lat": 39.732557, "lon": 36.984231, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mescid'İ Aksa Cami", "kind": "place", "lat": 39.743157, "lon": 36.992488, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Deveci Camii", "kind": "place", "lat": 39.744827, "lon": 37.026053, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hatice Şaşmaz Camii", "kind": "place", "lat": 39.746402, "lon": 37.008377, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hz. Ömer Camii", "kind": "place", "lat": 39.763202, "lon": 37.057649, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Berat Camii", "kind": "place", "lat": 39.758405, "lon": 37.040774, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yıldırım Beyazıt Camii", "kind": "place", "lat": 39.754243, "lon": 37.005491, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bekir Baba Camii", "kind": "place", "lat": 39.758884, "lon": 37.064298, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karşıyaka Merkez Camii", "kind": "place", "lat": 39.705614, "lon": 36.963184, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Salimbey Cami", "kind": "place", "lat": 39.765504, "lon": 37.030642, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Mescitli Camii", "kind": "place", "lat": 39.749346, "lon": 37.007781, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hoca Ahmet Yesevi Camii", "kind": "place", "lat": 39.735457, "lon": 37.036246, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mustafa Kütükde Camii", "kind": "place", "lat": 39.752242, "lon": 37.003026, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kerim Çavuş Cami", "kind": "place", "lat": 39.743746, "lon": 37.015028, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdulvahabi Gazi Camii", "kind": "place", "lat": 39.757407, "lon": 37.033259, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdulvahabi Gazi Camii", "kind": "place", "lat": 39.757407, "lon": 37.033259, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selen Camii", "kind": "place", "lat": 39.729751, "lon": 36.999117, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Eyüp Sultan Camii", "kind": "place", "lat": 39.731813, "lon": 36.968571, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Kardeşler Camii", "kind": "place", "lat": 39.727091, "lon": 37.054099, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "TOKİ Kardeşler Camii", "kind": "place", "lat": 39.727091, "lon": 37.054099, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Akif Ersoy Camii", "kind": "place", "lat": 39.746696, "lon": 37.032215, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "H. Mehmet Çifçi Cami", "kind": "place", "lat": 39.723488, "lon": 36.957702, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Miraç Camii", "kind": "place", "lat": 39.706235, "lon": 36.971968, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Zeki Hayran Camii", "kind": "place", "lat": 39.771581, "lon": 37.070095, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gülbeyaz Topgül Camii", "kind": "place", "lat": 39.792434, "lon": 36.998788, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şems Camii", "kind": "place", "lat": 39.751324, "lon": 37.024058, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "4 Eylül Camii", "kind": "place", "lat": 39.739509, "lon": 36.994678, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Azizoğulları Camii", "kind": "place", "lat": 39.756026, "lon": 37.050181, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hayırsever Camii", "kind": "place", "lat": 39.741485, "lon": 37.000536, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aziz Baba Kabalı Camii", "kind": "place", "lat": 39.740836, "lon": 37.021218, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abdurrahim Reyhan Camii", "kind": "place", "lat": 39.74255, "lon": 36.976512, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Hasan Camii", "kind": "place", "lat": 39.775674, "lon": 37.028567, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bülbüller Camii", "kind": "place", "lat": 39.753048, "lon": 36.99852, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bahçeli Evler Camii", "kind": "place", "lat": 39.74762, "lon": 37.037228, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kahyalıoğlu Cami", "kind": "place", "lat": 39.764549, "lon": 37.046255, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karahaliloğlu Camii", "kind": "place", "lat": 39.735397, "lon": 36.990419, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kazancılar Camii", "kind": "place", "lat": 39.754769, "lon": 37.023389, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selçuklu Yeşil Camii", "kind": "place", "lat": 39.735186, "lon": 36.984515, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyazıt Camii", "kind": "place", "lat": 39.748746, "lon": 37.042239, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gülyurt Camii", "kind": "place", "lat": 39.754047, "lon": 37.03173, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çimento Camii", "kind": "place", "lat": 39.720507, "lon": 36.93441, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tayyar Efendi Camii", "kind": "place", "lat": 39.750876, "lon": 37.0398, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Et Balık Camii", "kind": "place", "lat": 39.724675, "lon": 36.911841, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bezirci Yeni Camii", "kind": "place", "lat": 39.757551, "lon": 37.019411, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hayırlı Evler Cami", "kind": "place", "lat": 39.74613, "lon": 36.987143, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kayaş Camii", "kind": "place", "lat": 39.739075, "lon": 36.989986, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yıldız Cami", "kind": "place", "lat": 39.753956, "lon": 36.989767, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Zahit Camii", "kind": "place", "lat": 39.75263, "lon": 37.024947, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Uzun Hacıoğlu Camii", "kind": "place", "lat": 39.747074, "lon": 37.010313, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Huzur Camii", "kind": "place", "lat": 39.742657, "lon": 36.986272, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muhsin Yazıcıoğlu Camii", "kind": "place", "lat": 39.75195, "lon": 36.98344, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Uhud Camii", "kind": "place", "lat": 39.752061, "lon": 37.043436, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Uhud Camii", "kind": "place", "lat": 39.752061, "lon": 37.043436, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Emin Camii", "kind": "place", "lat": 39.745987, "lon": 36.991113, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hasan Aksu Camii", "kind": "place", "lat": 39.730084, "lon": 36.98974, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Seyran Camii", "kind": "place", "lat": 39.766993, "lon": 37.026214, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hacı Molla Mehmet Camii", "kind": "place", "lat": 39.757871, "lon": 37.031122, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İbadullah Camii", "kind": "place", "lat": 39.748736, "lon": 36.989798, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şemsi Sivasi Camii", "kind": "place", "lat": 39.765752, "lon": 37.062429, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Esentepe Camii", "kind": "place", "lat": 39.748498, "lon": 36.995262, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Üçlerbey Serçeli Camii", "kind": "place", "lat": 39.743817, "lon": 37.01807, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Harmanbaşı Cami", "kind": "place", "lat": 39.750675, "lon": 37.002761, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Abadan Camii", "kind": "place", "lat": 39.754191, "lon": 37.009517, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Terminal Mahmut Dökmetaş Camii", "kind": "place", "lat": 39.735191, "lon": 37.018358, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gültepe Camii", "kind": "place", "lat": 39.732408, "lon": 36.99756, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Durna Cenik Camii", "kind": "place", "lat": 39.779244, "lon": 37.071118, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mescid'İ Aksa Cami", "kind": "place", "lat": 39.741128, "lon": 36.994771, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mescidi Küba Camii", "kind": "place", "lat": 39.760741, "lon": 36.997535, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bulut Camii", "kind": "place", "lat": 39.751225, "lon": 37.031201, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mevlana Cami", "kind": "place", "lat": 39.757043, "lon": 37.012536, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mukaddes Camii", "kind": "place", "lat": 39.761255, "lon": 36.978823, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Beyazıt Camii", "kind": "place", "lat": 39.710718, "lon": 36.967517, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Toptancılar Sitesi Seba Camii", "kind": "place", "lat": 39.732135, "lon": 37.006838, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyh Çoban Camii", "kind": "place", "lat": 39.742554, "lon": 37.015353, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çayboyu Camii", "kind": "place", "lat": 39.79334, "lon": 37.053631, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Birlik Evler Camii", "kind": "place", "lat": 39.761195, "lon": 37.027429, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yavuz Sultan Selim Camii", "kind": "place", "lat": 39.754678, "lon": 37.00167, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kevser Cami", "kind": "place", "lat": 39.733804, "lon": 36.971347, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hicret Camii", "kind": "place", "lat": 39.733571, "lon": 36.977762, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Fahri Camii", "kind": "place", "lat": 39.750895, "lon": 37.005583, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Altuntabak Yeraltı Camii", "kind": "place", "lat": 39.746485, "lon": 36.998049, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Osman Paşa Camii", "kind": "place", "lat": 39.747144, "lon": 37.013701, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Asrı Saadet Camii", "kind": "place", "lat": 39.741755, "lon": 37.037285, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kale Camii", "kind": "place", "lat": 39.749034, "lon": 37.014446, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İmaret Köyü Camii", "kind": "place", "lat": 39.696969, "lon": 37.005745, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumhuriyet Üniversitesi Camii", "kind": "place", "lat": 39.711623, "lon": 37.028292, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Örtmeli Camii", "kind": "place", "lat": 39.74634, "lon": 37.018877, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kütüklü Camii", "kind": "place", "lat": 39.743668, "lon": 36.998484, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Adem Camii", "kind": "place", "lat": 39.737798, "lon": 36.985792, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Hüdai Camii", "kind": "place", "lat": 39.737751, "lon": 36.971471, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Merve Camii", "kind": "place", "lat": 39.755066, "lon": 36.994251, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Ertan Yerliyurt Keresteciler Camii", "kind": "place", "lat": 39.728199, "lon": 37.006383, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yemenlioğlu Camii", "kind": "place", "lat": 39.754001, "lon": 37.014527, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Bilali Habeşi Camii", "kind": "place", "lat": 39.755678, "lon": 37.043511, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ekin Camii", "kind": "place", "lat": 39.736389, "lon": 36.99469, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ali Çavuş Camii", "kind": "place", "lat": 39.743124, "lon": 37.019367, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeşil Camii", "kind": "place", "lat": 39.757176, "lon": 37.006389, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sofuhimmet Camii", "kind": "place", "lat": 39.754863, "lon": 37.026162, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yeğinler Camii", "kind": "place", "lat": 39.773289, "lon": 37.023214, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Ethem Sarılar Camii", "kind": "place", "lat": 39.703232, "lon": 37.017858, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sancak Cami", "kind": "place", "lat": 39.744255, "lon": 37.041452, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şakirbey Camii", "kind": "place", "lat": 39.756531, "lon": 37.015241, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Seher Camii", "kind": "place", "lat": 39.743546, "lon": 36.988408, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selim Ağa Camii", "kind": "place", "lat": 39.744039, "lon": 37.010882, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Selçuklu Camii", "kind": "place", "lat": 39.731792, "lon": 36.980538, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kılavuz Baba Cami", "kind": "place", "lat": 39.755564, "lon": 37.035034, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kırklar Camii", "kind": "place", "lat": 39.737011, "lon": 37.020256, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "İhramcızade Camii", "kind": "place", "lat": 39.758909, "lon": 37.051503, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Camii", "kind": "place", "lat": 39.757588, "lon": 37.024331, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yıldız Evler Camii", "kind": "place", "lat": 39.77315, "lon": 37.03044, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Arafat Camii", "kind": "place", "lat": 39.752289, "lon": 36.993235, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mimar Sinan Camii", "kind": "place", "lat": 39.729765, "lon": 36.972124, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Regaip Camii", "kind": "place", "lat": 39.760312, "lon": 37.055305, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Muhammet Reşit Cami", "kind": "place", "lat": 39.730114, "lon": 36.969447, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Belediye Yemekevi", "kind": "food", "lat": 39.749602, "lon": 37.015777, "address": "Eskikale Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "346 Cafe Restaurant", "kind": "food", "lat": 39.752998, "lon": 37.011639, "address": "Yüceyurt Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Yenişehir)", "kind": "groceries", "lat": 39.737363, "lon": 37.017822, "address": "Yenişehir Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Esentepe)", "kind": "groceries", "lat": 39.750886, "lon": 36.9919, "address": "Esentepe Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Şeyhşamil)", "kind": "groceries", "lat": 39.759011, "lon": 37.051839, "address": "Şeyhşamil Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (İstiklal)", "kind": "groceries", "lat": 39.748268, "lon": 36.995772, "address": "İstiklal Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Ahmet Turangazi)", "kind": "groceries", "lat": 39.779955, "lon": 37.066594, "address": "Ahmet Turangazi Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Alibaba)", "kind": "groceries", "lat": 39.762796, "lon": 37.022827, "address": "Alibaba Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Mehmetpaşa)", "kind": "groceries", "lat": 39.751554, "lon": 37.013803, "address": "Mehmetpaşa Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Karşıyaka)", "kind": "groceries", "lat": 39.70545, "lon": 36.963152, "address": "Karşıyaka Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Emek)", "kind": "groceries", "lat": 39.738134, "lon": 36.989066, "address": "Emek Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Tuzlugöl)", "kind": "groceries", "lat": 39.742109, "lon": 36.977491, "address": "Tuzlugöl Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Yenidoğan)", "kind": "groceries", "lat": 39.755316, "lon": 36.997713, "address": "Yenidoğan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Abdulvahabigazi)", "kind": "groceries", "lat": 39.760608, "lon": 37.02663, "address": "Abdulvahabigazi Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Çarşıbaşı)", "kind": "groceries", "lat": 39.750272, "lon": 37.019393, "address": "Çarşıbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Mevlana)", "kind": "groceries", "lat": 39.756851, "lon": 37.013022, "address": "Mevlana Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Meraküm)", "kind": "groceries", "lat": 39.74973, "lon": 36.982784, "address": "Meraküm Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Fatih)", "kind": "groceries", "lat": 39.761726, "lon": 36.991965, "address": "Fatih Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Ekmek Büfesi (Şeyhşamil)", "kind": "groceries", "lat": 39.765863, "lon": 37.062685, "address": "Şeyhşamil Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Fatih Şükrü Beyazıt Aile Sağlığı Merkezi", "kind": "health", "lat": 39.760483, "lon": 36.987303, "address": "Fatih Mah. Ulubatlı No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyh Şamil 1 Nolu Aile Sağlığı Merkezi", "kind": "health", "lat": 39.760125, "lon": 37.058069, "address": "Şeyhşamil Mah. Hamza Yerlikaya No:70A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çayyurt Muhittin Altınok Aile Sağlığı Merkezi", "kind": "health", "lat": 39.762128, "lon": 37.01441, "address": "Mevlana Mah. 16-15 No:9", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Alibaba Aile Sağlığı Merkezi", "kind": "health", "lat": 39.760147, "lon": 37.022522, "address": "Gökçebostan Mah. Ruhsati Baba No:63A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Aydoğan Aile Sağlığı Merkezi", "kind": "health", "lat": 39.754355, "lon": 37.004652, "address": "Yenidoğan Mah. 40-1 No:3", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Gültepe Aile Sağlığı Merkezi", "kind": "health", "lat": 39.729652, "lon": 36.999531, "address": "Gültepe Mah. Gültepe No:22", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mehmet Akif Aile Sağlığı Merkezi", "kind": "health", "lat": 39.745396, "lon": 37.037043, "address": "Mehmet Akif Ersoy Mah. 49-27 No:6", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "4 Eylül Aile Sağlığı Merkezi", "kind": "health", "lat": 39.744423, "lon": 36.993832, "address": "Dörteylül Mah. 55-16 No:53", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "10 Nolu Acil Sağlık Hizmetleri İstasyonu", "kind": "health", "lat": 39.761343, "lon": 36.99358, "address": "Fatih Mah. Merakum No:109/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çarşıbaşı Aile Sağlığı Merkezi", "kind": "health", "lat": 39.752277, "lon": 37.012279, "address": "Yüceyurt Mah. Hastane No:4", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kılavuz Aile Sağlığı Merkezi", "kind": "health", "lat": 39.75203, "lon": 37.037723, "address": "Huzur Mah. 48-9 No:1A", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kızılırmak Aile Sağlığı Merkezi", "kind": "health", "lat": 39.740851, "lon": 37.023453, "address": "Kızılırmak Mah. Morali Baba No:33", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şeyhşamil Aile Sağlığı Merkezi", "kind": "health", "lat": 39.759303, "lon": 37.051426, "address": "Şeyhşamil Mah. A.Rauf Sarısözen No:8", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Karşıyaka Aile Sağlığı Merkezi", "kind": "health", "lat": 39.70438, "lon": 36.959662, "address": "Karşıyaka Mah. 70-110 No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Şehit Ömer Güney Aile Sağlığı Merkezi", "kind": "health", "lat": 39.734979, "lon": 36.983923, "address": "Selçuklu Mah. Buhara No:51", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Kadıburhanettin Aile Sağlığı Merkezi", "kind": "health", "lat": 39.744089, "lon": 37.005995, "address": "Kadı Burhanettin Mah. Demiryolu No:7/2", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mimar Sinan Aile Sağlığı Merkezi", "kind": "health", "lat": 39.733098, "lon": 36.971142, "address": "Diriliş Mah. Derya No:20", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Demircilerardı Aile Sağlığı Merkezi", "kind": "health", "lat": 39.752302, "lon": 37.025309, "address": "Yiğitler Mah. Ferhat Bostan No:1", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Tuzlugöl Aile Sağlığı Merkezi", "kind": "health", "lat": 39.741052, "lon": 36.981371, "address": "Tuzlugöl Mah. Plevne No:42", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Yunusemre Aile Sağlığı Merkezi", "kind": "health", "lat": 39.75472, "lon": 36.993293, "address": "Yunusemre Mah. Şehit Ebubekir Ekinci No:11", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Pazartesi Pazarı", "kind": "groceries", "lat": 39.757512, "lon": 37.01445, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Pazar Pazarı", "kind": "groceries", "lat": 39.742867, "lon": 36.976908, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Salı Pazarı (Kümbet)", "kind": "groceries", "lat": 39.731445, "lon": 36.975113, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Salı Pazarı (Mehmet Akif)", "kind": "groceries", "lat": 39.747486, "lon": 37.037691, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Çarşamba Pazarı", "kind": "groceries", "lat": 39.760484, "lon": 37.053493, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Perşembe Pazarı (Fatih)", "kind": "groceries", "lat": 39.761512, "lon": 36.991677, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Perşembe Pazarı (Orhangazi)", "kind": "groceries", "lat": 39.760809, "lon": 37.029527, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Perşembe Pazarı", "kind": "groceries", "lat": 39.760809, "lon": 37.029527, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cuma Pazarı", "kind": "groceries", "lat": 39.740339, "lon": 36.993177, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Cumartesi Pazarı", "kind": "groceries", "lat": 39.755879, "lon": 36.997267, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Perakende Sebze Hali", "kind": "groceries", "lat": 39.750256, "lon": 37.020061, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Toptan Meyve-Sebze Hali", "kind": "groceries", "lat": 39.734036, "lon": 36.999549, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Mimar Sinan Sağlık Ocağı Durağı", "kind": "transit", "lat": 39.733409, "lon": 36.971318, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Kurtuluş Durağı", "kind": "transit", "lat": 39.743977, "lon": 36.989458, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Abdulvahabi Gazi Durağı", "kind": "transit", "lat": 39.757689, "lon": 37.029255, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Terminal Durağı", "kind": "transit", "lat": 39.734474, "lon": 37.015552, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "İ.İ.B.F Durağı", "kind": "transit", "lat": 39.708054, "lon": 37.032723, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Hastane Önü Durağı", "kind": "transit", "lat": 39.708992, "lon": 37.028608, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Fatih Şükrü Beyazıt Aile Sağlığı Merkezi Durağı", "kind": "transit", "lat": 39.761394, "lon": 36.994081, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Ahmet Gazioğlu Camii Durağı", "kind": "transit", "lat": 39.709363, "lon": 36.957931, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "C.Ü. TOKİ Öğrenci Yurdu & Pansiyonu Durağı", "kind": "transit", "lat": 39.727207, "lon": 37.051826, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Sivas Ağız ve Diş Sağlığı Hastanesi Durağı", "kind": "transit", "lat": 39.736186, "lon": 37.033534, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Yenişehir Şehirler Arası Otobüs Terminali Sefer Kapatma Durağı", "kind": "transit", "lat": 39.734041, "lon": 37.015582, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "R.T.E. 1 Durağı", "kind": "transit", "lat": 39.711757, "lon": 37.033026, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Gökkaya İnşaat Durağı", "kind": "transit", "lat": 39.747856, "lon": 36.975393, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Turanoğlu Antique Durağı", "kind": "transit", "lat": 39.732273, "lon": 37.041714, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "River City Durağı", "kind": "transit", "lat": 39.733783, "lon": 37.042357, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Sakarya Kor Park Durağı", "kind": "transit", "lat": 39.737711, "lon": 37.044224, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Numune Hastanesi Arka Kısım Durağı", "kind": "transit", "lat": 39.740681, "lon": 37.044458, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Hastane Manav Durağı", "kind": "transit", "lat": 39.742607, "lon": 37.042915, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Turanoğlu Country Durağı", "kind": "transit", "lat": 39.723702, "lon": 37.047552, "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr", "fame": -1}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Mehmet Akif Ersoy)", "kind": "office", "lat": 39.747204, "lon": 37.034096, "address": "Mehmet Akif Ersoy Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Sularbaşı)", "kind": "office", "lat": 39.750822, "lon": 37.016274, "address": "Sularbaşı Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Danişmentgazi)", "kind": "office", "lat": 39.729239, "lon": 36.949881, "address": "Danişmentgazi Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Kardeşler)", "kind": "office", "lat": 39.736226, "lon": 37.033531, "address": "Kardeşler Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Şeyh Şamil)", "kind": "office", "lat": 39.765082, "lon": 37.055186, "address": "Şeyh Şamil Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Orhangazi)", "kind": "office", "lat": 39.767887, "lon": 37.030709, "address": "Orhangazi Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Meraküm)", "kind": "office", "lat": 39.74972, "lon": 36.982952, "address": "Meraküm Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Fatih)", "kind": "office", "lat": 39.761712, "lon": 36.992008, "address": "Fatih Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Emek)", "kind": "office", "lat": 39.738308, "lon": 36.988763, "address": "Emek Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Akdeğirmen)", "kind": "office", "lat": 39.760597, "lon": 37.014364, "address": "Akdeğirmen Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Mimar Sinan)", "kind": "office", "lat": 39.728593, "lon": 36.972414, "address": "Mimar Sinan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Huzur)", "kind": "office", "lat": 39.756485, "lon": 37.04706, "address": "Huzur Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}
+{"name": "Sivas Belediyesi Su Ödeme Noktası (Yenidoğan)", "kind": "office", "lat": 39.753706, "lon": 37.000307, "address": "Yenidoğan Mah.", "town": "Merkez/Sivas", "source": "acikveri.sivas.bel.tr"}

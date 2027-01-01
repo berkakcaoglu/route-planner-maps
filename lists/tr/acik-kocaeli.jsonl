@@ -6075,7 +6075,7 @@
 {"name": "Kopark Eskihisar Parkı", "kind": "transit", "lat": 40.76933, "lon": 29.428708, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
 {"name": "Kopark Gebze Belediyesi", "kind": "office", "lat": 40.805459, "lon": 29.439891, "town": "Gebze/Kocaeli", "source": "veri.kocaeli.bel.tr"}
 {"name": "Kopark Karamürsel Belediyesi", "kind": "office", "lat": 40.692085, "lon": 29.616802, "town": "Karamürsel/Kocaeli", "source": "veri.kocaeli.bel.tr"}
-{"name": "Kopark Balık Adası", "kind": "transit", "lat": 40.693542, "lon": 29.61207, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
+{"name": "Kopark Balık Adası", "kind": "place", "lat": 40.693542, "lon": 29.61207, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
 {"name": "Kobis Tütünçiftlik Sahil", "kind": "park", "lat": 40.745763, "lon": 29.789423, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
 {"name": "Kobis Eskihisar Sahil", "kind": "park", "lat": 40.769414, "lon": 29.428373, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
 {"name": "Kobis Outlet Center", "kind": "park", "lat": 40.755321, "lon": 29.946634, "town": "Kocaeli", "source": "veri.kocaeli.bel.tr"}
