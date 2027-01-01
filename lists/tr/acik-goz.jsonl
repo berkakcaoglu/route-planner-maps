@@ -127,3 +127,7 @@
 {"name": "Başak Fırını", "kind": "food", "lat": 37.748972, "lon": 39.318738, "town": "Siverek/Şanlıurfa", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Ayaz İletişim", "kind": "shop", "lat": 37.19243, "lon": 40.584239, "town": "Kızıltepe/Mardin", "fame": 0, "source": "Foursquare OS Places"}
 {"name": "Kıbrıs Meydanı", "kind": "place", "lat": 38.19818, "lon": 37.190228, "town": "Elbistan/Kahramanmaraş", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "İtimat Av Bayii", "kind": "shop", "lat": 37.911361, "lon": 28.323462, "town": "Nazilli/Aydın", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Turkcell İletişim Merkezi", "kind": "shop", "lat": 38.485504, "lon": 28.137845, "town": "Salihli/Manisa", "fame": 0, "source": "Foursquare OS Places"}
+{"name": "Atatürk Anıtı", "kind": "sight", "lat": 36.592094, "lon": 36.172501, "town": "İskenderun/Hatay", "fame": 0, "source": "Overture Maps"}
+{"name": "Bosch Bayisi Azat", "kind": "shop", "lat": 36.589408, "lon": 36.172321, "town": "İskenderun/Hatay", "fame": 0, "source": "Foursquare OS Places"}
