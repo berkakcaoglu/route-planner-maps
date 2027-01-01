@@ -19,7 +19,7 @@ import plug
 
 SOURCE = 'https://alltheplaces-data.openaddresses.io/runs'
 # Tarama bazen boş döner; o zaman bir önceki haftanınki alınır.
-RUNS = ('2026-12-19-13-33-01', '2026-11-28-13-32-35')
+RUNS = ('2026-12-26-13-32-33', '2026-12-19-13-33-01', '2026-11-28-13-32-35')  # yeniden eskiye
 LISTS = {'tr': 'bim_tr a101_tr sok_tr migros_tr ekomini_tr ptt_tr ziraat_bankasi_tr garanti_bbva_tr halkbank_tr yapi_kredi_tr turkiye_is_bankasi qnb_tr denizbank_tr vakifbank_tr kuveyt_turk_tr teb_tr vakif_katilim_tr arcelik_global_tr erciyes_anadolu_holding_tr '
                'turk_telekom_tr gratis_tr rossmann_tr defacto_tr burger_king_tr popeyes_tr mcdonalds_tr tavuk_dunyasi_tr usta_donerci_tr baydoner_tr hd_iskender_tr carls_jr_tr kadoil_tr bpet_tr teco_tr moil_tr lukoil_tr five_sarj_tr pudo_tr '
                'network_tr beymen_tr desa_tr decathlon_tr ikea_tr bauhaus_tr mazda_tr mitsubishi_tr'}
@@ -55,11 +55,17 @@ LEGAL = re.compile(r'\b(limited|ltd|anonim|a ?s|as|sirketi|sirket|sti|san|sanayi
 
 def download(folder, country):
     os.makedirs(folder, exist_ok=True)
+    count = lambda p: len(json.load(open(p))['features']) if os.path.exists(p) and os.path.getsize(p) else 0
     for name in LISTS[country].split():
-        path = f'{folder}/{name}.geojson'
-        for run in RUNS:
-            if os.path.exists(path) and os.path.getsize(path): break
-            subprocess.run(['curl', '-sf', '--max-time', '240', '--retry', '3', '-A', 'map-pack-builder/1.0', '-o', path, f'{SOURCE}/{run}/output/{name}.geojson'])
+        # Bir zincirin toplayıcısı o hafta bozuk olabilir: en dolu listenin %95'inden az satırı olan yeni liste yerine bir öncekine bakılır.
+        path = f'{folder}/{name}.geojson'; found = []
+        for i, run in enumerate(RUNS):
+            part = f'{path}.{i}'
+            subprocess.run(['curl', '-sf', '--max-time', '240', '--retry', '3', '-A', 'map-pack-builder/1.0', '-o', part, f'{SOURCE}/{run}/output/{name}.geojson']); found.append((count(part), part))
+        best = next((p for n, p in found if n and n >= .95 * max(found)[0]), None)
+        if best: os.replace(best, path)
+        for _, part in found:
+            if os.path.exists(part): os.remove(part)
         print(name, len(json.load(open(path))['features']) if os.path.exists(path) and os.path.getsize(path) else 'yok')
 
 
