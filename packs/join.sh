@@ -21,6 +21,8 @@ there = dict(l.split() for l in open('assets.txt')); wrong = [f['name'] for f in
 print('yüklenmemiş ya da boyu tutmayan dosya:', wrong or 'yok'); sys.exit(bool(wrong))
 PY
 put "maps-$day" site/index.json.gz; put "maps-$day" site/world.json
+# hold.txt içindeki gün birleştirilir ama yayına geçmez: telefonların yeni tarihe geçişi önce elle sınanır.
+if [ -f hold.txt ] && grep -qx "$day" hold.txt; then echo "$day yayına geçirilmedi (hold.txt)"; exit; fi
 if [ "${PARTIAL:-}" != yes ]; then gh release edit "maps-$day" --prerelease=false --latest; fi
 # Yeni dizinde adı geçmeyen dosyalar iki hafta daha durur: eski dizini kullanan telefonlar onlardan indiriyor olabilir.
 [ "${PARTIAL:-}" = yes ] || gh release view "maps-$day" --json assets --jq '.assets[] | select(.name | endswith(".bin")) | "\(.name) \(.updatedAt)"' | python3 -I -c '

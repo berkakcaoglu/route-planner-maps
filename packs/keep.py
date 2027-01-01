@@ -41,6 +41,15 @@ def blocks(day, continent, folder):
     return [b['name'] for b in json.loads(python('roads.py', 'plan', LIMIT, *cuts))]
 
 
+def raw(day):
+    """O günün ham dosyaları çıktı mı? Geofabrik bölgeleri saatler içinde sırayla yayımlar; iki kıtadan altı örnek hazırsa başlanır (eksik kalan bölge yeniden denenir)."""
+    for i in ('turkey', 'hessen', 'wales', 'us-delaware', 'us-wyoming', 'new-brunswick'):
+        url = python('regions.py', 'url', 'regions.json', i).strip()
+        code = subprocess.run(['curl', '-sIL', '--max-time', '60', '-o', '/dev/null', '-w', '%{http_code}', '-A', 'map-pack-builder/1.0', f'{url}-{day}.osm.pbf'], capture_output=True, text=True).stdout
+        if code != '200': print(f'ham dosya daha yok: {i} ({code})'); return False
+    return True
+
+
 def main(day):
     parts = assets(f'parts-{day}'); folder = tempfile.mkdtemp(); regions = [i for c in ('america', 'europe') for i in python('regions.py', 'ids', 'regions.json', c).split()]
     runs = json.loads(gh('run', 'list', '--limit', '200', '--json', 'databaseId,status,conclusion,displayTitle,workflowName,createdAt,updatedAt')); mine = lambda flow: [r for r in runs if r['workflowName'].startswith(flow)]
@@ -67,6 +76,7 @@ def main(day):
         gh('workflow', 'run', file, *(x for k, v in {'day': day, 'only': ' '.join(lacking), **inputs}.items() for x in ('-f', f'{k}={v}'))); print(f'  {file} yeniden açıldı')
 
     cuts = assets(f'cut-{day}'); uncut = [i for i in regions if f'cut-{i}.json' not in cuts]; left += len(uncut); print(f'kesit {len(regions) - len(uncut)}/{len(regions)}, eksik {" ".join(uncut)}')
+    if len(uncut) == len(regions) and not raw(day): return
     if uncut:
         again = idle('1', uncut, f'cut-{day}', 'cut-')
         if again: start('cut.yml', '1', again)
