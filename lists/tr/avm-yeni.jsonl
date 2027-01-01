@@ -52,7 +52,6 @@
 {"name": "Adore Mobilya", "kind": "shop", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Adore Mobilya Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
 {"name": "Atagöz Optik", "kind": "shop", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Atagöz Optik Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
 {"name": "Daynightgo Cafe", "kind": "coffee", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Daynightgo Cafe Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
-{"name": "Dry", "kind": "park", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Dry Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
 {"name": "Powerkids Gymantic", "kind": "sport", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Powerkids Gymantic Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
 {"name": "Reeder", "kind": "shop", "lat": 38.31284, "lon": 27.14353, "address": "", "hall": "Gaziemir Kipa AVM", "town": "Gaziemir/İzmir", "also": ["Reeder Gaziemir Kipa AVM"], "source": "kipaavm.com.tr"}
 {"name": "Adore Mobilya", "kind": "shop", "lat": 40.7577, "lon": 29.8495, "address": "", "hall": "Derince Kipa AVM", "town": "Derince/Kocaeli", "also": ["Adore Mobilya Derince Kipa AVM"], "source": "kipaavm.com.tr"}
@@ -138,7 +137,7 @@
 {"name": "Battalbey Çiğköfte", "kind": "food", "lat": 39.5982, "lon": 26.9727, "address": "", "hall": "Akın AVM", "town": "Edremit/Balıkesir", "also": ["Battalbey Çiğköfte Akın AVM"], "source": "akinavm.com.tr"}
 {"name": "Breeze", "kind": "shop", "lat": 39.5982, "lon": 26.9727, "address": "", "hall": "Akın AVM", "town": "Edremit/Balıkesir", "also": ["Breeze Akın AVM"], "source": "akinavm.com.tr"}
 {"name": "Vizyon Sigorta", "kind": "office", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Vizyon Sigorta Home City"], "source": "homecity.com.tr"}
-{"name": "Vadi garden", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Vadi garden Home City"], "source": "homecity.com.tr"}
+{"name": "Vadi Garden", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Vadi Garden Home City"], "source": "homecity.com.tr"}
 {"name": "Vivense", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Vivense Home City"], "source": "homecity.com.tr"}
 {"name": "Elze Home", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Elze Home Home City"], "source": "homecity.com.tr"}
 {"name": "X Prime", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["X Prime Home City"], "source": "homecity.com.tr"}
@@ -166,7 +165,7 @@
 {"name": "CK Home", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["CK Home Home City"], "source": "homecity.com.tr"}
 {"name": "Yatsan", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Yatsan Home City"], "source": "homecity.com.tr"}
 {"name": "Yataş Bedding", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Yataş Bedding Home City"], "source": "homecity.com.tr"}
-{"name": "Puffy Yatak", "kind": "office", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Puffy Yatak Home City"], "source": "homecity.com.tr"}
+{"name": "Puffy Yatak", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Puffy Yatak Home City"], "source": "homecity.com.tr"}
 {"name": "Norissa", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Norissa Home City"], "source": "homecity.com.tr"}
 {"name": "Moda Life", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Moda Life Home City"], "source": "homecity.com.tr"}
 {"name": "Metta Mobilya", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Metta Mobilya Home City"], "source": "homecity.com.tr"}
@@ -180,12 +179,6 @@
 {"name": "Bambi Yatak", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Bambi Yatak Home City"], "source": "homecity.com.tr"}
 {"name": "Alfemo Yatak", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Alfemo Yatak Home City"], "source": "homecity.com.tr"}
 {"name": "Alfemo Çocuk Genç", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Alfemo Çocuk Genç Home City"], "source": "homecity.com.tr"}
-{"name": "Sanayi Mahallesi", "kind": "place", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Sanayi Mahallesi Home City"], "source": "homecity.com.tr"}
-{"name": "E-80 Bağlantı Yolu Bulvarı", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["E-80 Bağlantı Yolu Bulvarı Home City"], "source": "homecity.com.tr"}
-{"name": "Kurumsal", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Kurumsal Home City"], "source": "homecity.com.tr"}
-{"name": "Kiralama Formu", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Kiralama Formu Home City"], "source": "homecity.com.tr"}
-{"name": "Powered By", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Powered By Home City"], "source": "homecity.com.tr"}
-{"name": "Könger Bilişim", "kind": "shop", "lat": 40.88735, "lon": 29.3249, "address": "", "hall": "Home City", "town": "Pendik/İstanbul", "also": ["Könger Bilişim Home City"], "source": "homecity.com.tr"}
 {"name": "Watsons", "kind": "shop", "lat": 41.02, "lon": 28.6876, "address": "", "hall": "City Center Outlet", "town": "Esenyurt/İstanbul", "also": ["Watsons City Center Outlet"], "source": "citycenteroutlet.com"}
 {"name": "Value Emlak", "kind": "office", "lat": 41.02, "lon": 28.6876, "address": "", "hall": "City Center Outlet", "town": "Esenyurt/İstanbul", "also": ["Value Emlak City Center Outlet"], "source": "citycenteroutlet.com"}
 {"name": "Trambolin", "kind": "sport", "lat": 41.02, "lon": 28.6876, "address": "", "hall": "City Center Outlet", "town": "Esenyurt/İstanbul", "also": ["Trambolin City Center Outlet"], "source": "citycenteroutlet.com"}
